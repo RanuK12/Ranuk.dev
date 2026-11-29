@@ -150,18 +150,18 @@
         </div>
     </header>
 
-    <!-- CHECKER INSTANTÁNEO — imán del canal entrante (backend: scan.ranuk.dev) -->
+    <!-- CHECKER INSTANTÁNEO — conectado en vivo a audit.ranuk.dev v3 -->
     <section id="checker" class="rk-checker">
         <div class="container">
-            <p class="rkc-eyebrow">Chequeo gratis e instantáneo</p>
-            <h2 class="rkc-h">¿Tu web cumple con ADA y WCAG 2.1 AA?</h2>
-            <p class="rkc-sub">Pegá tu sitio y obtené un escaneo de accesibilidad al instante: los problemas principales, ahora mismo. Sin registrarte para ver tu puntaje.</p>
-            <div class="rkc-box">
-                <input id="rkc-url" type="url" placeholder="https://tusitio.com" aria-label="URL de tu sitio">
-                <button id="rkc-go" class="btn btn-primary">Escanear gratis →</button>
-            </div>
-            <p class="rkc-hint">Tarda ~20–40s. Corremos un chequeo real WCAG 2.1 AA (axe-core). No guardamos tus datos.</p>
-            <div id="rkc-out"></div>
+            <p class="rkc-eyebrow">Escáner en vivo · Directiva UE 2019/882 (EAA) &amp; ADA WCAG 2.1 AA</p>
+            <h2 class="rkc-h">¿Tu web cumple con EAA 2025 y WCAG 2.1 AA?</h2>
+            <p class="rkc-sub">Ingresá tu dominio y mirá en 4 segundos tu puntaje real y las primeras barreras extraídas del HTML de tu sitio, gratis y sin registrarte.</p>
+            <form action="https://audit.ranuk.dev/" method="GET" class="rkc-box">
+                <input name="lang" type="hidden" value="es">
+                <input id="rkc-url" name="domain" type="text" placeholder="tu-empresa.com" aria-label="Dominio de tu sitio" required>
+                <button type="submit" class="btn btn-primary">Analizar en vivo gratis →</button>
+            </form>
+            <p class="rkc-hint">Respuesta en ~4 segundos en Cloudflare Edge · <a href="https://audit.ranuk.dev/sample" target="_blank" rel="noopener" style="color:#00d4ff;">Ver Dossier PDF de Ejemplo Completo</a></p>
         </div>
     </section>
 
@@ -190,43 +190,40 @@
 
     <section id="pricing" class="pricing">
         <div class="container">
-            <h2 style="text-align: center; margin-bottom: 3rem; color: #ffffff;">Planes y Precios</h2>
+            <h2 style="text-align: center; margin-bottom: 3rem; color: #ffffff;">Planes Transparentes y Entrega Inmediata</h2>
             <div class="pricing-grid">
                 <div class="pricing-card">
-                    <h3>Básico</h3>
-                    <p class="price">USD $800</p>
+                    <h3>Dossier Completo PDF + Código</h3>
+                    <p class="price">9 € / $9 USD</p>
                     <ul>
-                        <li>Revisión inicial de 10-15 páginas clave</li>
-                        <li>Informe ejecutivo con hallazgos</li>
-                        <li>Checklist de remediación priorizada</li>
-                        <li>Entrega en 5 días hábiles</li>
+                        <li>Desbloqueo instantáneo de todas las barreras detectadas</li>
+                        <li>Snippets Antes/Después listos para copiar y pegar</li>
+                        <li>Reporte oficial imprimible en PDF en menos de 60s</li>
+                        <li>Factura fiscal automática vía Stripe</li>
                     </ul>
-                    <a href="#contact" class="btn btn-secondary">Agendar →</a>
+                    <a href="https://audit.ranuk.dev/" class="btn btn-primary">Analizar y Desbloquear ($9) →</a>
+                </div>
+                <div class="pricing-card" style="border: 2px solid #00d4ff;">
+                    <h3>Plan Agencia Marca Blanca</h3>
+                    <p class="price">29 € / $29 / mes</p>
+                    <ul>
+                        <li>Hasta 20 auditorías PDF al mes sin marca Ranuk</li>
+                        <li>Encabezado con el nombre de tu Agencia SEO / Web</li>
+                        <li>Ideal para vender adecuaciones EAA de 400–1.500 €</li>
+                        <li>Cancelación libre en 1 clic sin permanencia</li>
+                    </ul>
+                    <a href="https://audit.ranuk.dev/checkout?domain=agencia-partner.com&tier=agency29&lang=es&currency=eur" class="btn btn-primary">Activar Plan Agencia →</a>
                 </div>
                 <div class="pricing-card">
-                    <h3>Completo</h3>
-                    <p class="price">USD $1500</p>
+                    <h3>Remediación Llave en Mano (48h)</h3>
+                    <p class="price">190 € / $199 USD</p>
                     <ul>
-                        <li>Revisión completa de todo el sitio</li>
-                        <li>Informe detallado con 10+ métricas</li>
-                        <li>Pruebas con screen readers (NVDA, JAWS)</li>
-                        <li>Priorización por impacto (crítico/grave/moderado/menor)</li>
-                        <li>Recomendaciones técnicas específicas</li>
-                        <li>Entrega en 7 días hábiles</li>
+                        <li>Incluye Dossier Técnico Completo</li>
+                        <li>Ingeniero senior asignado hoy mismo</li>
+                        <li>Pull Request en GitHub o ajuste en WordPress / Shopify</li>
+                        <li>Garantía de score ≥ 92/100 o reembolso del 100%</li>
                     </ul>
-                    <a href="#contact" class="btn btn-primary">Agendar →</a>
-                </div>
-                <div class="pricing-card">
-                    <h3>Completo + Remediación</h3>
-                    <p class="price">USD $2500</p>
-                    <ul>
-                        <li>Incluye plan Completo</li>
-                        <li>Implementación de correcciones técnicas</li>
-                        <li>Pruebas de regresión post-remediación</li>
-                        <li>Declaración de conformidad WCAG 2.1 AA con el informe de pruebas</li>
-                        <li>Entrega en 10 días hábiles</li>
-                    </ul>
-                    <a href="#contact" class="btn btn-primary">Agendar →</a>
+                    <a href="https://audit.ranuk.dev/" class="btn btn-secondary">Encargar Implementación →</a>
                 </div>
             </div>
         </div>
