@@ -1,22 +1,22 @@
 {
-  "version": "3.3.1",
-  "notes": "v3.3.1: Aggiornamento profilo Emilio Ranucoli (nuovo PIN 5984 e turni registrati settimana 24-29 Nov 2026 = 40.5h).",
+  "version": "3.4.0",
+  "notes": "v3.4.0: Nuova modalita Timbratura Live (Sto Entrando / Sto Uscendo con conteggio automatico ore e minuti + integrazione Excel ORARI) affiancata all'inserimento manuale, supporto 2a fascia/Sci Notturno, precisione 2 decimali + colonna durata Hh Mm su Excel, e aggiornamento turno Emilio 29/11 (19:30-21:30).",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.3.1/RanukShiftPOS-win64.exe",
-      "sha256": "756238b2d1555b7f8cb36638391f55b7f23dc8fc930b056a1d59c2f022e41e2c"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.4.0/RanukShiftPOS-win64.exe",
+      "sha256": "cc0c7ed1939b4184e0b507332aafb0622ae5b2057f94f6f2b31f882a9a71ffe0"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.3.1/RanukShiftPOS-win32.exe",
-      "sha256": "8f7df7b7c50da703de1b49778b40232a8926a23748c9b1fffe13592d19700553"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.4.0/RanukShiftPOS-win32.exe",
+      "sha256": "1c11e73fe788ae209723e6dc5be28a62482e1066694130e217e168338e77f792"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.3.1/RanukShiftPOS-darwin-arm64",
-      "sha256": "49345b964c1b6988870801dae83d6f17d21cbea94caa6044e518f2dfc66f248a"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.4.0/RanukShiftPOS-darwin-arm64",
+      "sha256": "88508dcf6ef317b4c5b7d29b20643be219c0e1f3bf590959d9769c445b995998"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.3.1/RanukShiftPOS-darwin-amd64",
-      "sha256": "6856186d5acb1c281452ba51885cc40a24cae622e00da8a7ed8abb73efc64636"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.4.0/RanukShiftPOS-darwin-amd64",
+      "sha256": "c1b5946955bc9140f288da9a28bf534d0722dc4268dbb4a3d87c9d007abbe824"
     }
   }
 }
