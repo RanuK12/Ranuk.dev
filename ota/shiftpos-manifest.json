@@ -1,22 +1,22 @@
 {
-  "version": "3.5.2",
-  "notes": "v3.5.2: (1) Avviso 'Ieri non hai registrato il tuo orario \u00b7 Eri di Riposo?' limitato esclusivamente ai dipendenti FISSI (mai mostrato ai Weekendisti / Part-Time); (2) Installer Windows Chalet Paradiso rinforzato (CRLF + test connessione + zero parentesi CMD).",
+  "version": "3.5.3",
+  "notes": "v3.5.3: Pausa di legge 30 min (>6h, D.Lgs. 66/2003) esplicitamente visibile in Excel (nuova colonna PAUSA 30' INCLUSA in DETTAGLIO TIMBRATURE + note ufficiali Studio Paghe in GENERALE, CONTABILITA MESE e schede FISSI) e nel pannello Timbratura Live.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.2/RanukShiftPOS-win64.exe",
-      "sha256": "2583cba5832052f63713fb1d63e0f57c9107df5d3e39a0e69ae96486cad67581"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.3/RanukShiftPOS-win64.exe",
+      "sha256": "7cffa797efcaebb885538824f8da3e4e6e7e9833f202a0d1c8d9f4a9c32e3e66"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.2/RanukShiftPOS-win32.exe",
-      "sha256": "a02f69805713711b92d1a8405c955e00e12d62feb68b1f95d420a3ed2b7ff1b2"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.3/RanukShiftPOS-win32.exe",
+      "sha256": "3fa0a0d64517ad200ce8d88c7802df72105b1c8c9d5aec3d290484a53a6021a8"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.2/RanukShiftPOS-darwin-arm64",
-      "sha256": "5e70c0f098e553ef7bc61672b83289a8daebd20b2b09fb56c7d867153fd2fb37"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.3/RanukShiftPOS-darwin-arm64",
+      "sha256": "ea73075bd037a77bc7ec21ee50b0cc01a87615a55803fcea22f7b19e2fc56bca"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.2/RanukShiftPOS-darwin-amd64",
-      "sha256": "ae9beba3dabdc8d903cdb1984646945d368bdecd336bc4ecb6033da375d42202"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.3/RanukShiftPOS-darwin-amd64",
+      "sha256": "6757b839a07f63487b873401e5276d3e99cfa889a81132c45c04e4d63055b6c0"
     }
   }
 }
