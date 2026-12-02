@@ -159,7 +159,7 @@ function bakeAllDataI18n(html, lang) {
     const val = dict[key];
     if (typeof val !== 'string' || !val) return m;
     if (/\bplaceholder="[^"]*"/i.test(inner)) {
-      return '<' + inner.replace(/\bplaceholder="[^"]*"/i, `placeholder="${esc(val)}"`) + '>';
+      return '<' + inner.replace(/\bplaceholder="[^"]*"/i, () => `placeholder="${esc(val)}"`) + '>';
     }
     return `<${inner} placeholder="${esc(val)}">`;
   });
@@ -237,25 +237,27 @@ function localizeJsonLd(html, lang) {
 /** Reescribe head y pre-renderiza estaticamente el body para el idioma objetivo. */
 function localize(html, { lang, url, path }) {
   const [title, desc] = META[path][lang];
+  const eTitle = esc(title);
+  const eDesc = esc(desc);
+  const canon = canonicalFor(lang, url);
+  const loc = { es: 'es_ES', en: 'en_US', it: 'it_IT' }[lang];
 
-  html = html.replace(/<html([^>]*)\slang="[^"]*"/i, `<html$1 lang="${lang}"`);
+  html = html.replace(/<html([^>]*)\slang="[^"]*"/i, (_, a) => `<html${a} lang="${lang}"`);
   html = bakeAllDataI18n(html, lang);
   html = localizeJsonLd(html, lang);
-  html = html.replace(/<title([^>]*)>[\s\S]*?<\/title>/i, `<title$1>${esc(title)}</title>`);
-  html = html.replace(/(<meta\s+name="description"\s+content=")[^"]*(")/i, `$1${esc(desc)}$2`);
-  html = html.replace(/(<meta\s+property="og:title"\s+content=")[^"]*(")/i, `$1${esc(title)}$2`);
-  html = html.replace(/(<meta\s+property="og:description"\s+content=")[^"]*(")/i, `$1${esc(desc)}$2`);
-  html = html.replace(/(<meta\s+(?:name|property)="twitter:title"\s+content=")[^"]*(")/i, `$1${esc(title)}$2`);
-  html = html.replace(/(<meta\s+(?:name|property)="twitter:description"\s+content=")[^"]*(")/i, `$1${esc(desc)}$2`);
-  html = html.replace(/(<meta\s+property="og:url"\s+content=")[^"]*(")/i, `$1${canonicalFor(lang, url)}$2`);
-  html = html.replace(/(<meta\s+property="og:locale"\s+content=")[^"]*(")/i,
-    `$1${{ es: 'es_ES', en: 'en_US', it: 'it_IT' }[lang]}$2`);
+  html = html.replace(/<title([^>]*)>[\s\S]*?<\/title>/i, (_, a) => `<title${a}>${eTitle}</title>`);
+  html = html.replace(/(<meta\s+name="description"\s+content=")[^"]*(")/i, (_, a, b) => `${a}${eDesc}${b}`);
+  html = html.replace(/(<meta\s+property="og:title"\s+content=")[^"]*(")/i, (_, a, b) => `${a}${eTitle}${b}`);
+  html = html.replace(/(<meta\s+property="og:description"\s+content=")[^"]*(")/i, (_, a, b) => `${a}${eDesc}${b}`);
+  html = html.replace(/(<meta\s+(?:name|property)="twitter:title"\s+content=")[^"]*(")/i, (_, a, b) => `${a}${eTitle}${b}`);
+  html = html.replace(/(<meta\s+(?:name|property)="twitter:description"\s+content=")[^"]*(")/i, (_, a, b) => `${a}${eDesc}${b}`);
+  html = html.replace(/(<meta\s+property="og:url"\s+content=")[^"]*(")/i, (_, a, b) => `${a}${canon}${b}`);
+  html = html.replace(/(<meta\s+property="og:locale"\s+content=")[^"]*(")/i, (_, a, b) => `${a}${loc}${b}`);
 
   // canonical + alternates
   html = html.replace(/[ \t]*<link[^>]*rel="canonical"[^>]*>\n?/gi, '');
   html = html.replace(/[ \t]*<link[^>]*hreflang="[^"]*"[^>]*>\n?/gi, '');
-  html = html.replace(/<\/head>/i,
-    `    <link rel="canonical" href="${canonicalFor(lang, url)}">\n${altLinks(url)}\n</head>`);
+  html = html.replace(/<\/head>/i, () => `    <link rel="canonical" href="${canon}">\n${altLinks(url)}\n</head>`);
   return html;
 }
 
