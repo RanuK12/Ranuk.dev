@@ -129,7 +129,7 @@
     voicePrompt: "NATM1.pt",
     speaking: false,
     listening: false,
-    apiBase: window.RANUK_VOICE_API_URL || "http://127.0.0.1:8999",
+    apiBase: window.RANUK_VOICE_API_URL || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? "http://127.0.0.1:8999" : ""),
   };
 
   function injectStyles() {
@@ -161,6 +161,12 @@
         transform: translateY(-2px);
         box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65), 0 0 24px rgba(100, 255, 218, 0.38);
       }
+      @media (max-width: 800px) {
+        .rvc-launcher { bottom: 14px; left: 14px; width: 48px; height: 48px; padding: 0; justify-content: center; font-size: 19px; }
+        .rvc-launcher #rvc-launcher-label { display: none; }
+        .rvc-launcher .rvc-dot { position: absolute; top: 2px; right: 2px; }
+      }
+      .rvc-launcher.rvc-away { opacity: 0; pointer-events: none; visibility: hidden; }
       .rvc-dot {
         width: 10px;
         height: 10px;
@@ -392,6 +398,7 @@
     const metaEl = document.getElementById("rvc-transcript-meta");
 
     try {
+      if (!state.apiBase) throw new Error("sin servidor de voz");
       const resp = await fetch(state.apiBase + "/api/voice/respond", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -450,8 +457,9 @@
     const launcher = document.createElement("button");
     launcher.className = "rvc-launcher";
     launcher.id = "rvc-launcher-btn";
-    launcher.setAttribute("aria-label", "Speak Live with AI Specialist (ES / EN)");
-    launcher.innerHTML = `<span class="rvc-dot"></span><span id="rvc-launcher-label">🎙️ Speak Live with AI Specialist (ES / EN)</span>`;
+    const label = { es: "Hablá con la IA", en: "Talk to the AI", it: "Parla con l'IA" }[document.documentElement.lang.slice(0, 2)] || "Talk to the AI";
+    launcher.setAttribute("aria-label", label);
+    launcher.innerHTML = `<span class="rvc-dot"></span><span aria-hidden="true">🎙️</span><span id="rvc-launcher-label">${label}</span>`;
 
     const modal = document.createElement("div");
     modal.className = "rvc-modal";
@@ -500,6 +508,14 @@
 
     document.body.appendChild(launcher);
     document.body.appendChild(modal);
+
+    // En el celular no tapa los botones de la portada: aparece al bajar.
+    const cta = document.querySelector(".hero-cta");
+    if (cta && window.IntersectionObserver && matchMedia("(max-width: 800px)").matches) {
+      launcher.classList.add("rvc-away");
+      const hero = cta.closest("section") || cta;
+      new IntersectionObserver((e) => launcher.classList.toggle("rvc-away", e[0].isIntersecting)).observe(hero);
+    }
 
     function syncView(speakGreeting) {
       const persona = PERSONAS[state.personaId];

@@ -56,7 +56,7 @@
             const btnOriginalHTML = submitBtn?.innerHTML;
             if (submitBtn) {
                 submitBtn.disabled = true;
-                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando…';
+                submitBtn.innerHTML = `<i class="fas fa-spinner fa-spin"></i> ${window.i18n.get('form.sending')}`;
             }
 
             try {
@@ -70,8 +70,8 @@
                     form.innerHTML = `
                         <div class="form-success">
                             <i class="fas fa-check-circle"></i>
-                            <h3>¡Mensaje enviado!</h3>
-                            <p>Te respondo personalmente en menos de 24h.</p>
+                            <h3>${window.i18n.get('form.sent')}</h3>
+                            <p>${window.i18n.get('form.reply')}</p>
                         </div>`;
                 } else {
                     throw new Error('Form submission failed');

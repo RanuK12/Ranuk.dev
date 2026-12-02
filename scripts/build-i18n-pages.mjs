@@ -109,7 +109,7 @@ const ASSET = /^(css|js|assets|data|vendor)\/|\.(css|js|mjs|png|jpe?g|svg|webp|g
 const isAsset = (path) => ASSET.test(path.split('?')[0].replace(/^(\.\.\/)+/, ''));
 
 function reroot(html) {
-  return html.replace(/\b(href|src|content)="((?!https?:|\/\/|\/|#|mailto:|tel:|data:)[^"]+)"/g,
+  return html.replace(/\b(href|src|content|poster|srcset)="((?!https?:|\/\/|\/|#|mailto:|tel:|data:)[^"]+)"/g,
     (m, attr, path) => isAsset(path) ? `${attr}="../${path}"` : m);
 }
 

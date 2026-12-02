@@ -5332,3 +5332,13 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
     box-shadow: 0 6px 24px rgba(0, 240, 255, 0.5);
     transform: translateY(-1px);
 }
+
+/* Transición nativa entre páginas e idiomas */
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+    .navbar { view-transition-name: barra; }
+    ::view-transition-old(root) { animation: vt-sale .18s ease both; }
+    ::view-transition-new(root) { animation: vt-entra .32s ease both; }
+    @keyframes vt-sale { to { opacity: 0; } }
+    @keyframes vt-entra { from { opacity: 0; filter: blur(6px); } }
+}

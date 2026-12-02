@@ -1,36 +1,36 @@
 {
   "user": "RanuK12",
-  "generated_at": "2026-11-13T02:59:36.076Z",
+  "generated_at": "2026-12-02T17:49:05.273Z",
   "stats": {
-    "public_repos": 124,
+    "public_repos": 125,
     "total_stars": 8,
     "languages_count": 19,
-    "last_push": "2026-11-12T23:14:33Z"
+    "last_push": "2026-11-29T21:47:42Z"
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 77918995,
-      "pct": 88.9
+      "bytes": 77984334,
+      "pct": 87.4
     },
     {
       "name": "HTML",
-      "bytes": 3632623,
-      "pct": 4.1
+      "bytes": 4924725,
+      "pct": 5.5
     },
     {
       "name": "JavaScript",
-      "bytes": 2799141,
-      "pct": 3.2
+      "bytes": 2993290,
+      "pct": 3.4
     },
     {
       "name": "TypeScript",
       "bytes": 2160520,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "CSS",
-      "bytes": 586847,
+      "bytes": 599554,
       "pct": 0.7
     },
     {
@@ -86,7 +86,7 @@
         "scraping",
         "telegram-bot"
       ],
-      "updated": "2026-11-12T23:33:51Z"
+      "updated": "2026-12-02T17:47:23Z"
     },
     {
       "name": "ranuk-browser-bridge",
@@ -157,7 +157,7 @@
         "wcag",
         "web3"
       ],
-      "updated": "2026-11-11T18:58:12Z"
+      "updated": "2026-12-02T10:53:03Z"
     },
     {
       "name": "ranuk-ai-debate-studio",
@@ -169,7 +169,7 @@
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "updated": "2026-11-12T21:01:28Z"
+      "updated": "2026-11-28T15:31:56Z"
     },
     {
       "name": "rk-mcp-datacanvas",
@@ -204,7 +204,7 @@
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "updated": "2026-11-13T00:41:10Z"
+      "updated": "2026-12-02T09:06:19Z"
     }
   ]
 }

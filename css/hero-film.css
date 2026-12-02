@@ -1,0 +1,114 @@
+/* hero-film.css — portada "Todo es código" (ver js/hero-film.js) */
+#hero-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+
+.hero:after{display:none}
+.hero{padding-bottom:4rem!important}
+.hero .hero-content{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);column-gap:clamp(1.5rem,3vw,3.5rem);align-items:center;text-align:left;width:100%;max-width:1320px;padding:0 clamp(1.25rem,4vw,2.5rem)}
+.hero-lead{position:relative;z-index:2}
+.hero-lead .hero-intro{align-items:flex-start;margin-bottom:1.4rem}
+.hero-lead .hero-headline{font-size:clamp(2.7rem,5vw,5.1rem)!important;line-height:.98!important;letter-spacing:-.05em!important;margin-bottom:1.5rem;text-shadow:0 0 26px rgba(8,11,18,.85)}
+.hero-lead .headline-line{white-space:nowrap}
+.hero-lead .hero-subline{margin:0 0 2rem;text-shadow:0 0 16px rgba(8,11,18,.9)}
+.hero-lead .hero-cta{justify-content:flex-start;margin-bottom:0}
+.hero .tri-modal-container,.hero .hero-stats{grid-column:1/-1}
+.hero .hero-stats{margin:2.5rem 0 0}
+.hero .tri-modal-container{margin-top:clamp(2rem,5vh,4rem)}
+
+.hero-stage{position:relative;width:100%;aspect-ratio:960/900}
+.hero-stage video,.hero-stage .hero-poster{position:absolute;inset:-14%;width:128%;height:128%;object-fit:cover;-webkit-mask-image:radial-gradient(closest-side,#000 58%,transparent 98%);mask-image:radial-gradient(closest-side,#000 58%,transparent 98%);mix-blend-mode:screen;pointer-events:none;transition:opacity .9s ease}
+.hero-stage video{opacity:0}
+.hero-film-plain .hero-stage video{opacity:1}
+.hero-film-plain .hero-poster,.hero-film-gl .hero-poster{opacity:0}
+
+.film-open-btn{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;gap:.6rem;min-height:44px;padding:.55rem 1.1rem;border-radius:999px;border:1px solid rgba(111,255,209,.38);background:rgba(8,11,18,.58);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--refresh-ink);font:500 .82rem/1 var(--font-mono);letter-spacing:.02em;white-space:nowrap;transition:border-color .25s,background .25s}
+.film-open-btn:hover{border-color:var(--refresh-mint);background:rgba(16,40,40,.75)}
+.film-open-btn:focus-visible,.film-close:focus-visible{outline:2px solid var(--refresh-lime);outline-offset:3px}
+.film-open-btn svg{width:13px;height:13px;fill:var(--refresh-mint)}
+
+#film-dialog{position:fixed;inset:0;margin:auto;padding:0;border:1px solid var(--refresh-line);border-radius:22px;background:#05070c;overflow:hidden;width:min(94vw,calc(88dvh*.8));aspect-ratio:4/5;max-width:none;max-height:none;box-shadow:0 40px 140px rgba(0,0,0,.7)}
+#film-dialog video{display:block;width:100%;height:100%;object-fit:contain}
+#film-dialog::backdrop{background:rgba(4,6,10,.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+#film-dialog[open]{animation:filmIn .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes filmIn{from{opacity:0;transform:translateY(18px) scale(.97)}}
+.film-close{position:absolute;top:.8rem;right:.8rem;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--refresh-line);background:rgba(8,11,18,.65);color:var(--refresh-ink);font-size:1.25rem;line-height:1}
+/* el <dialog> vive en la capa superior: ahí manda el cursor del sistema */
+html.film-open,html.film-open *{cursor:auto!important}
+html.film-open{overflow:hidden}
+
+/* El anillo del cursor se vuelve { } sobre el film: la llave del emblema */
+.cursor-follower::before,.cursor-follower::after{position:absolute;top:50%;font:500 26px/1 var(--font-mono);color:var(--refresh-mint);opacity:0;transform:translateY(-54%) scale(.6);transition:opacity .2s,transform .25s}
+.cursor-follower::before{content:"{";right:55%}
+.cursor-follower::after{content:"}";left:55%}
+.cursor-follower.on-film{border-color:transparent!important;background:transparent!important}
+.cursor-follower.on-film::before{opacity:1;transform:translate(-5px,-54%)}
+.cursor-follower.on-film::after{opacity:1;transform:translate(5px,-54%)}
+
+@media(max-width:900px){
+.hero .hero-content{display:flex;flex-direction:column;align-items:stretch}
+.hero-lead{display:contents}
+.hero-lead .hero-intro{order:1;align-items:center;text-align:center;margin-bottom:0}
+.hero-lead .hero-headline{order:2;text-align:center;margin:1.1rem 0 0;font-size:clamp(2.2rem,10.2vw,4rem)!important}
+.hero-stage{order:3;margin:-.4rem auto 0;max-width:560px}
+.hero-lead .hero-subline{order:4;text-align:center;margin:.6rem auto 1.5rem}
+.hero-lead .hero-cta{order:5;justify-content:center}
+.hero .tri-modal-container{order:6}.hero .hero-stats{order:7}
+.hero-stage video,.hero-stage .hero-poster{inset:-4%;width:108%;height:108%}
+}
+@media(prefers-reduced-motion:reduce){#hero-canvas{display:none}#film-dialog[open]{animation:none}}
+@media print{#hero-canvas,.hero-stage{display:none}}
+
+/* Ajuste fino de la primera pantalla */
+.hero .tri-modal-container{width:100%;max-width:none;margin-left:0;margin-right:0}
+@media(min-width:901px){
+.hero-lead .hero-cta{flex-wrap:nowrap}
+.hero-lead .hero-cta .btn{font-size:clamp(.74rem,.92vw,.9rem);padding-left:1.15em;padding-right:1.15em;white-space:nowrap}
+.hero-lead .hero-cta .btn-ghost{padding-left:.4em;padding-right:.4em}
+}
+@media(min-width:1101px) and (max-width:1560px){
+.navbar{padding-left:1.25rem;padding-right:1.25rem}
+.nav-container{max-width:none;gap:.5rem}
+.nav-menu{gap:.1rem}
+.nav-menu .nav-link{padding-left:.55rem;padding-right:.55rem;white-space:nowrap}
+}
+.hero .hero-stats{width:100%;max-width:none}
+@media(max-width:900px){.hero-lead .hero-headline{font-size:clamp(1.45rem,7.2vw,4rem)!important}}
+
+/* ---- Orden general de la home ---- */
+.hero .scroll-indicator{position:static;transform:none;width:max-content;margin:2.2rem auto 0;animation:none}
+#services .pricing-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;max-width:none}
+#services .pricing-card{padding:3rem 1.4rem 1.8rem}
+@media(max-width:1180px){#services .pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){#services .pricing-grid{grid-template-columns:1fr}}
+.open-lab-header .section-title,.book-content .section-title{text-align:left;margin-left:0;margin-right:0;justify-content:flex-start}
+.book-content .book-eyebrow{align-self:flex-start}
+@media(max-width:800px){.book-content .section-title{text-align:center;align-self:center}.book-content .book-eyebrow{align-self:center}}
+
+/* ---- Movimiento atado al scroll, sin JavaScript (donde el navegador lo soporta) ---- */
+@property --luz{syntax:'<percentage>';inherits:false;initial-value:0%}
+@media(prefers-reduced-motion:no-preference){
+ @supports(animation-timeline:scroll()){
+  .navbar::after{content:"";position:absolute;inset:auto 0 -1px 0;height:2px;transform-origin:0 50%;background:linear-gradient(90deg,#6fffd1,#ff8a5c,#d4ff5c);animation:avance linear both;animation-timeline:scroll(root)}
+  @keyframes avance{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .section-rule{animation:abrir linear both;animation-timeline:view();animation-range:entry 0% cover 35%}
+  @keyframes abrir{from{clip-path:inset(0 50%)}to{clip-path:inset(0 0)}}
+  .story-act img{animation:paralaje linear both;animation-timeline:view()}
+  @keyframes paralaje{from{scale:1.12}to{scale:1}}
+  .story-act{overflow:clip;overflow-clip-margin:40px}
+ }
+ .section-title.decodificando{font-variant-ligatures:none}
+}
+/* Luz que sigue al cursor en las tarjetas */
+@media(hover:hover){
+ .project-card,.pricing-card,.experience-card,.tri-modal-card,.skill-card{--cx:50%;--cy:50%;background-image:radial-gradient(340px circle at var(--cx) var(--cy),rgba(111,255,209,var(--brillo,0)),transparent 70%),linear-gradient(145deg,rgba(19,27,40,.88),rgba(10,14,23,.82))!important}
+ .project-card:hover,.pricing-card:hover,.experience-card:hover,.tri-modal-card:hover,.skill-card:hover{--brillo:.13}
+}
+/* Cierre: el nombre hecho de letras */
+#finale{display:block;width:100%;max-width:1000px;height:clamp(120px,20vw,240px);margin:0 auto 1.6rem;touch-action:pan-y}
+.section-title{text-wrap:balance}
+#enterprise-products .section-title{font-size:clamp(2.1rem,4.6vw,4.2rem)!important}
+#services .pricing-card__desc{min-height:8.4em}
+#services .pricing-card__features{flex-grow:0;margin-top:0}
+#services .pricing-card__cta{margin-top:auto}
+.open-lab-header .section-title .title-number{font-size:inherit;margin-right:.1em}
+#lab-footnote{color:#94a3b8;opacity:1}
