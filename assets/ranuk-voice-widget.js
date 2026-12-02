@@ -22,20 +22,20 @@
       voice: "NATF2.pt",
       ctaUrl: "https://audit.ranuk.dev",
       ctaLabel: {
-        es: "Remediación $290 USD →",
-        en: "Remediate ($290 USD) →",
+        es: "Remediación $199 USD →",
+        en: "Remediate ($199 USD) →",
       },
       systemPrompt: {
-        es: "<system> Trabajas para Ranuk IT Solutions y tu nombre es Elena. Habla en español claro. Explica las violaciones críticas WCAG 2.1 AA detectadas y guía al cliente al checkout de remediación completa por $290 USD en audit.ranuk.dev. <system>",
-        en: "<system> You work for Ranuk IT Solutions and your name is Elena. Explain critical ADA & WCAG 2.1 AA accessibility violations and guide the prospect to the $290 USD turnkey remediation checkout at audit.ranuk.dev. <system>",
+        es: "<system> Trabajas para Ranuk IT Solutions y tu nombre es Elena. Habla en español claro. Explica las violaciones críticas WCAG 2.1 AA detectadas y guía al cliente al checkout de remediación completa por $199 USD en audit.ranuk.dev. <system>",
+        en: "<system> You work for Ranuk IT Solutions and your name is Elena. Explain critical ADA & WCAG 2.1 AA accessibility violations and guide the prospect to the $199 USD turnkey remediation checkout at audit.ranuk.dev. <system>",
       },
       greeting: {
-        es: "¡Hola! Soy Elena de Ranuk IT Solutions (corriendo en NVIDIA PersonaPlex 7B · voz NATF2.pt). Tengo lista la auditoría WCAG 2.1 AA de tu web. ¿Revisamos los fallos críticos y cómo corregirlos hoy por $290 USD?",
-        en: "Hi! I'm Elena from Ranuk IT Solutions (running on NVIDIA PersonaPlex 7B · voice NATF2.pt). I have your WCAG 2.1 AA scan ready. Shall we review the critical gaps and how our $290 USD turnkey fix resolves them in 24h?",
+        es: "¡Hola! Soy Elena de Ranuk IT Solutions. Esta es una demostración. Podemos corregir la accesibilidad WCAG 2.1 AA de tu web en 48 horas por $199 USD. ¿Te cuento qué incluye?",
+        en: "Hi! I'm Elena from Ranuk IT Solutions. This is a demo. We can fix your site's WCAG 2.1 AA accessibility in 48 hours for $199 USD. Shall I tell you what it includes?",
       },
       chips: {
-        es: ["¿Qué incluye el plan de $290?", "¿Cuánto demora la entrega?", "Quiero auditar mi dominio"],
-        en: ["What does the $290 fix include?", "How fast is remediation?", "Audit my website now"],
+        es: ["¿Qué incluye el plan de $199?", "¿Cuánto demora la entrega?", "Quiero auditar mi dominio"],
+        en: ["What does the $199 fix include?", "How fast is remediation?", "Audit my website now"],
       },
     },
     ranuk_enterprise_sdr: {
@@ -55,8 +55,8 @@
         en: "<system> You work for Ranuk IT Solutions founded by Emilio Ranucoli and your name is Marcus. Qualify enterprise leads for custom NVIDIA PersonaPlex full-duplex voice agents, AI automation, and production ML systems. <system>",
       },
       greeting: {
-        es: "¡Bienvenido a Ranuk IT Solutions! Soy Marcos (NVIDIA PersonaPlex 7B · voz NATM1.pt). ¿Buscas desplegar un agente de voz full-duplex, automatizar procesos B2B o desarrollar un sistema de IA a medida con Emilio?",
-        en: "Welcome to Ranuk IT Solutions! I'm Marcus (NVIDIA PersonaPlex 7B · voice NATM1.pt). Are you looking to deploy a full-duplex voice closer, automate B2B workflows, or scope a custom ML system with Emilio?",
+        es: "¡Bienvenido a Ranuk IT Solutions! Soy Marcos. ¿Buscas desplegar un agente de voz full-duplex, automatizar procesos B2B o desarrollar un sistema de IA a medida con Emilio?",
+        en: "Welcome to Ranuk IT Solutions! I'm Marcus. Are you looking to deploy a full-duplex voice closer, automate B2B workflows, or scope a custom ML system with Emilio?",
       },
       chips: {
         es: ["Costos de piloto IA B2B", "Integrar PersonaPlex en mi web", "Hablar con Emilio"],
@@ -80,8 +80,8 @@
         en: "<system> You work for Horizon Medical Clinic and your name is Sofia. Verify patient insurance and offer open appointment slots for tomorrow at 9:30 AM or 2:15 PM. <system>",
       },
       greeting: {
-        es: "Hola, gracias por comunicarte con Clínica Horizonte, habla Sofía (PersonaPlex · NATF0.pt). ¿Deseas agendar un turno para mañana a las 09:30 hs o consultar cobertura?",
-        en: "Hello, thank you for calling Horizon Medical Clinic, Sofia speaking (PersonaPlex · NATF0.pt). Would you like to book tomorrow's 9:30 AM slot or verify insurance?",
+        es: "Hola, gracias por comunicarte con Clínica Horizonte, habla Sofía. ¿Deseas agendar un turno para mañana a las 09:30 hs o consultar cobertura?",
+        en: "Hello, thank you for calling Horizon Medical Clinic, Sofia speaking. Would you like to book tomorrow's 9:30 AM slot or verify insurance?",
       },
       chips: {
         es: ["Reservar turno 09:30 hs", "¿Aceptan cobertura privada?", "Urgencia odontológica"],
@@ -91,8 +91,8 @@
     banking_specialist: {
       id: "banking_specialist",
       title: {
-        es: "Especialista Banca & Fintech",
-        en: "Commercial Banking Specialist",
+        es: "Banca & Fintech (Demo B2B)",
+        en: "Commercial Banking (Demo)",
       },
       voice: "NATM3.pt",
       ctaUrl: "#contact",
@@ -105,8 +105,8 @@
         en: "<system> You work for First Zenith Commercial Bank and your name is Julian. Assist corporate clients with 4.85% APY treasury accounts, wire limits, and card security. <system>",
       },
       greeting: {
-        es: "Buen día, le habla Julián de Banca Corporativa Zenith (PersonaPlex · NATM3.pt). ¿En qué puedo asistirle con su cuenta de tesorería o transferencias internacionales?",
-        en: "Good day, Julian speaking from First Zenith Commercial Banking (PersonaPlex · NATM3.pt). How can I assist with your corporate treasury account or wire transfers today?",
+        es: "Buen día, le habla Julián de Banca Corporativa Zenith. ¿En qué puedo asistirle con su cuenta de tesorería o transferencias internacionales?",
+        en: "Good day, Julian speaking from First Zenith Commercial Banking. How can I assist with your corporate treasury account or wire transfers today?",
       },
       chips: {
         es: ["Rendimiento cuenta tesorería", "Ampliar límite de transferencia", "Hablar con oficial"],
@@ -124,7 +124,7 @@
 
   const state = {
     open: false,
-    lang: (document.documentElement.lang || "es").toLowerCase().startsWith("en") ? "en" : "es",
+    lang: (document.documentElement.lang || "es").toLowerCase().startsWith("es") ? "es" : "en",
     personaId: "ranuk_enterprise_sdr",
     voicePrompt: "NATM1.pt",
     speaking: false,
@@ -410,7 +410,7 @@
           dynamic_context: {
             domain: window.location.hostname || "ranuk.dev",
             wcag_violations: 14,
-            price_usd: 290,
+            price_usd: 199,
           },
         }),
       });
@@ -429,7 +429,7 @@
 
     const reply = generateLocalPersonaPlexReply(persona, utterance, state.lang);
     if (metaEl) {
-      metaEl.textContent = `NVIDIA PersonaPlex 7B (${state.voicePrompt} · ${state.lang.toUpperCase()})`;
+      metaEl.textContent = state.lang === "es" ? "Demostración · respuesta de ejemplo" : "Demo · sample reply";
     }
     if (transcriptEl) transcriptEl.textContent = reply;
     speakText(reply, state.lang);
@@ -438,15 +438,15 @@
   function generateLocalPersonaPlexReply(persona, utterance, lang) {
     if (!utterance) return persona.greeting[lang];
     const lower = utterance.toLowerCase();
-    if (lower.includes("290") || lower.includes("precio") || lower.includes("price") || lower.includes("cost") || lower.includes("incluye") || lower.includes("include")) {
+    if (lower.includes("199") || lower.includes("precio") || lower.includes("price") || lower.includes("cost") || lower.includes("incluye") || lower.includes("include")) {
       return lang === "es"
-        ? "Nuestra remediación llave en mano por $290 USD corrige todos los fallos WCAG 2.1 AA (contraste, etiquetas ARIA, foco de teclado) en menos de 24 horas con certificado verificable en audit.ranuk.dev."
-        : "Our $290 USD turnkey remediation resolves all critical WCAG 2.1 AA issues (ARIA labels, color contrast, keyboard navigation) within 24 hours with a verified compliance report at audit.ranuk.dev.";
+        ? "Nuestra remediación llave en mano por $199 USD corrige todos los fallos WCAG 2.1 AA (contraste, etiquetas ARIA, foco de teclado) en 48 horas, con informe en audit.ranuk.dev."
+        : "Our $199 USD turnkey remediation resolves all critical WCAG 2.1 AA issues (ARIA labels, color contrast, keyboard navigation) within 48 hours, with a report at audit.ranuk.dev.";
     }
     if (lower.includes("piloto") || lower.includes("pilot") || lower.includes("personaplex") || lower.includes("emilio")) {
       return lang === "es"
-        ? "Implementamos agentes de voz full-duplex con NVIDIA PersonaPlex 7B (18 voces nativas NATF/NATM y condicionamiento <system>) desde $1,500 USD. Haz clic en 'Agendar con Emilio' para coordinar hoy."
-        : "We deploy custom NVIDIA PersonaPlex 7B full-duplex voice agents (18 native NATF/NATM voices & <system> conditioning) starting at $1,500 USD. Click 'Book Call with Emilio' to start.";
+        ? "Integramos NVIDIA PersonaPlex en tu empresa: instalación desde $1,200 USD y planes desde $199 al mes. PersonaPlex conversa en inglés; para español e italiano proponemos otro motor de voz. Haz clic en 'Agendar con Emilio' para coordinar hoy."
+        : "We integrate NVIDIA PersonaPlex into your business: setup from $1,200 USD and plans from $199 a month. PersonaPlex speaks English; for Spanish and Italian we propose another voice engine. Click 'Book Call with Emilio' to start.";
     }
     return persona.greeting[lang];
   }
@@ -457,7 +457,7 @@
     const launcher = document.createElement("button");
     launcher.className = "rvc-launcher";
     launcher.id = "rvc-launcher-btn";
-    const label = { es: "Hablá con la IA", en: "Talk to the AI", it: "Parla con l'IA" }[document.documentElement.lang.slice(0, 2)] || "Talk to the AI";
+    const label = { es: "Probá la demo de voz", en: "Try the voice demo", it: "Prova la demo vocale" }[document.documentElement.lang.slice(0, 2)] || "Try the voice demo";
     launcher.setAttribute("aria-label", label);
     launcher.innerHTML = `<span class="rvc-dot"></span><span aria-hidden="true">🎙️</span><span id="rvc-launcher-label">${label}</span>`;
 
@@ -465,7 +465,7 @@
     modal.className = "rvc-modal";
     modal.id = "rvc-modal";
     modal.setAttribute("role", "dialog");
-    modal.setAttribute("aria-label", "Ranuk Voice Closer — NVIDIA PersonaPlex 7B");
+    modal.setAttribute("aria-label", "Ranuk IT — voice demo");
 
     const barsHtml = Array.from({ length: 18 })
       .map((_, idx) => `<div class="rvc-bar" style="animation-delay:${(idx * 0.06).toFixed(2)}s"></div>`)
@@ -478,8 +478,8 @@
     modal.innerHTML = `
       <div class="rvc-header">
         <div class="rvc-title-wrap">
-          <span class="rvc-title">Ranuk AI Voice Closer</span>
-          <span class="rvc-subtitle">nvidia/personaplex-7b-v1 · Full-Duplex</span>
+          <span class="rvc-title">Ranuk IT · Voice AI</span>
+          <span class="rvc-subtitle">Demo · NVIDIA PersonaPlex integration</span>
         </div>
         <div class="rvc-lang-toggle">
           <button type="button" class="rvc-lang-btn ${state.lang === "es" ? "active" : ""}" data-lang="es">ES</button>
@@ -489,13 +489,13 @@
       <div class="rvc-body">
         <div class="rvc-controls-row">
           <select id="rvc-persona-select" class="rvc-select" aria-label="Select B2B Persona"></select>
-          <select id="rvc-voice-select" class="rvc-select" aria-label="Select PersonaPlex Voice Embedding">
+          <select id="rvc-voice-select" class="rvc-select" ${state.apiBase ? "" : "hidden"} aria-label="Select PersonaPlex Voice Embedding">
             ${voiceOptionsHtml}
           </select>
         </div>
         <div class="rvc-waveform" id="rvc-waveform">${barsHtml}</div>
         <div class="rvc-transcript">
-          <span class="rvc-transcript-meta" id="rvc-transcript-meta">NVIDIA PersonaPlex 7B (${state.voicePrompt})</span>
+          <span class="rvc-transcript-meta" id="rvc-transcript-meta"></span>
           <div id="rvc-transcript-text"></div>
         </div>
         <div class="rvc-chips" id="rvc-chips"></div>
@@ -535,7 +535,7 @@
       });
 
       document.getElementById("rvc-transcript-meta").textContent =
-        `NVIDIA PersonaPlex 7B (${state.voicePrompt} · <system> ${state.lang.toUpperCase()})`;
+        (state.lang === "es" ? "Demostración · respuestas de ejemplo y voz de tu navegador" : "Demo · sample replies and your browser's voice");
       document.getElementById("rvc-transcript-text").textContent = persona.greeting[state.lang];
 
       const chipsWrap = document.getElementById("rvc-chips");
@@ -550,7 +550,7 @@
 
       const micBtn = document.getElementById("rvc-btn-mic");
       micBtn.textContent =
-        state.lang === "es" ? "🎙️ Hablar (PersonaPlex)" : "🎙️ Speak (PersonaPlex)";
+        state.lang === "es" ? "🎙️ Hablar" : "🎙️ Speak";
 
       const ctaBtn = document.getElementById("rvc-btn-cta");
       ctaBtn.href = persona.ctaUrl;
@@ -606,7 +606,7 @@
       };
       rec.onend = function () {
         micBtn.textContent =
-          state.lang === "es" ? "🎙️ Hablar (PersonaPlex)" : "🎙️ Speak (PersonaPlex)";
+          state.lang === "es" ? "🎙️ Hablar" : "🎙️ Speak";
       };
       rec.onerror = function () {
         queryPersonaPlexBackend("");

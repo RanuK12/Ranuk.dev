@@ -112,3 +112,6 @@ html.film-open{overflow:hidden}
 #services .pricing-card__cta{margin-top:auto}
 .open-lab-header .section-title .title-number{font-size:inherit;margin-right:.1em}
 #lab-footnote{color:#94a3b8;opacity:1}
+.ag-nota{margin-top:1rem;font-size:.78rem;line-height:1.5;color:#94a3b8}
+.rvc-select[hidden]{display:none!important}
+#services .pricing-amount{letter-spacing:-.04em}
