@@ -154,26 +154,30 @@
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&family=Fraunces:wght@400;600;800&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g" crossorigin="anonymous"></noscript>
-    <link rel="stylesheet" href="../css/styles.css?v=d1650d6b">
+    <link rel="stylesheet" href="../css/styles.css?v=ded6e533">
     <style>/* Critical CSS — above-the-fold styles inlined to eliminate render-blocking */
 :root{--bg-primary:#0a0a1a;--bg-secondary:#0f0f23;--accent:#64ffda;--text-primary:#ccd6f6;--text-secondary:#8892b0;--text-bright:#e6f1ff;--nav-height:70px;--font-main:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;--transition:0.3s cubic-bezier(0.4,0,0.2,1)}*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--font-main);background:var(--bg-primary);color:var(--text-primary);line-height:1.7;overflow-x:hidden}.navbar{position:fixed;top:0;width:100%;z-index:1000;padding:1rem 2rem;transition:var(--transition)}.container{max-width:1200px;margin:0 auto;padding:0 2rem}#preloader{position:fixed;top:0;left:0;width:100%;height:100%;background:var(--bg-primary);display:flex;align-items:center;justify-content:center;z-index:99999;color:var(--accent);font-family:var(--font-mono,'Fira Code',monospace);font-size:.875rem}
 </style>
     <link rel="stylesheet" href="../css/visual-refresh.css?v=46e845e0">
-    <link rel="stylesheet" href="../css/antigravity.css?v=3e876a2f">
+    <link rel="stylesheet" href="../css/antigravity.css?v=1df49fc3">
+    <link rel="stylesheet" href="../css/hero-film.css?v=2b04a05c">
     <!-- GSAP + ScrollTrigger (SRI hashes applied) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" defer></script>
     <!-- Main Scripts -->
     <script src="../js/tech-showcase.js" defer></script>
-    <script src="../js/i18n.js?v=767f12f4" defer></script>
-    <script src="../js/particles.js?v=bf98b210" defer></script>
+    <script src="../js/i18n.js?v=362bcf84" defer></script>
+    <script src="../js/hero-film.js?v=a4ad929d" defer></script>
+    <script src="../js/finale.js?v=36f32a7f" defer></script>
     <script src="../js/animations.js?v=2c905d71" defer></script>
-    <script src="../js/cursor.js?v=28ea6674" defer></script>
+    <script src="../js/cursor.js?v=a57d23e7" defer></script>
     <script src="../js/typed-header.js?v=56db3a49" defer></script>
     <script src="../js/ml-playground.js?v=66d897a6" defer></script>
-    <script src="../js/github-feed.js?v=8cb9e6a4" defer></script>
+    <script src="../js/github-feed.js?v=0f07e1b5" defer></script>
     <script src="../js/antigravity.js?v=2836264e" defer></script>
-    <script src="../js/app.js?v=d21c4c3b" defer></script>
+    <script src="../js/app.js?v=33819144" defer></script>
+    <!-- Precarga las paginas internas al acercar el cursor -->
+    <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/analytics/*"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
     <link rel="canonical" href="https://ranuk.dev/en/">
     <link rel="alternate" hreflang="es" href="https://ranuk.dev/">
     <link rel="alternate" hreflang="en" href="https://ranuk.dev/en/">
@@ -181,7 +185,7 @@
     <link rel="alternate" hreflang="x-default" href="https://ranuk.dev/">
 </head>
 <body>
-    <a href="#main" class="skip-link">Skip to content</a>
+    <a href="#main" class="skip-link" data-i18n="home.001">Skip to content</a>
     <!-- ============ PRELOADER ============ -->
     <div id="preloader">
         <div class="loader">
@@ -193,7 +197,7 @@
                 </div>
                 <div class="terminal-body">
                     <p class="loader-line" style="--delay: 0"><span class="prompt">$</span> initializing portfolio...</p>
-                    <p class="loader-line" style="--delay: 1"><span class="prompt">$</span> loading projects <span class="success">[85 repos found]</span></p>
+                    <p class="loader-line" style="--delay: 1"><span class="prompt">$</span> loading projects <span class="success">[125 repos found]</span></p>
                     <p class="loader-line" style="--delay: 2"><span class="prompt">$</span> compiling skills <span class="success">[done]</span></p>
                     <p class="loader-line" style="--delay: 3"><span class="prompt">$</span> deploying experience <span class="success">[ready]</span></p>
                     <p class="loader-line" style="--delay: 4"><span class="prompt">$</span> launching ranuk.dev <span class="blink">_</span></p>
@@ -201,6 +205,8 @@
             </div>
         </div>
     </div>
+    <!-- ============ LIENZO WEBGL: film de portada + campo de letras ============ -->
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
     <!-- ============ CURSOR ============ -->
     <div class="custom-cursor"></div>
     <div class="cursor-follower"></div>
@@ -257,42 +263,42 @@
                                 <div class="card-icon" style="color: #00f0ff;"><i class="fas fa-headset"></i></div>
                                 <div class="card-content">
                                     <span class="card-title">Voice Closer (180ms)</span>
-                                    <span class="card-desc">Ventas Inbound Speech-to-Speech</span>
+                                    <span class="card-desc" data-i18n="home.002">Inbound speech-to-speech sales</span>
                                 </div>
                             </a>
                             <a href="../arena/" class="dropdown-link-card">
                                 <div class="card-icon" style="color: #f43f5e;"><i class="fas fa-bolt"></i></div>
                                 <div class="card-content">
                                     <span class="card-title">Pitch Arena (Sparring)</span>
-                                    <span class="card-desc">Simulador VC con x402 Base USDC</span>
+                                    <span class="card-desc" data-i18n="home.003">VC simulator with x402 Base USDC</span>
                                 </div>
                             </a>
                             <a href="../debates/" class="dropdown-link-card">
                                 <div class="card-icon" style="color: #10eb9b;"><i class="fas fa-microphone-lines"></i></div>
                                 <div class="card-content">
                                     <span class="card-title">AI Debate Studio</span>
-                                    <span class="card-desc">Debates autónomos a 24kHz</span>
+                                    <span class="card-desc" data-i18n="home.004">Autonomous 24kHz debates</span>
                                 </div>
                             </a>
                             <a href="portfolio/" class="dropdown-link-card">
                                 <div class="card-icon" style="color: #38bdf8;"><i class="fas fa-layer-group"></i></div>
                                 <div class="card-content">
                                     <span class="card-title">Portfolio ($400 USD)</span>
-                                    <span class="card-desc">Landings nativas &lt;1s y SEO</span>
+                                    <span class="card-desc" data-i18n="home.005">Native landings &lt;1s and SEO</span>
                                 </div>
                             </a>
                             <a href="ranuk-it/ada/" class="dropdown-link-card">
                                 <div class="card-icon" style="color: #a78bfa;"><i class="fas fa-universal-access"></i></div>
                                 <div class="card-content">
-                                    <span class="card-title">Auditorías ADA/WCAG</span>
-                                    <span class="card-desc">Cumplimiento legal y remediación</span>
+                                    <span class="card-title" data-i18n="home.006">ADA/WCAG audits</span>
+                                    <span class="card-desc" data-i18n="home.007">Legal compliance and remediation</span>
                                 </div>
                             </a>
                             <a href="ranuk-it/trading-bots/" class="dropdown-link-card">
                                 <div class="card-icon" style="color: #f59e0b;"><i class="fas fa-chart-line"></i></div>
                                 <div class="card-content">
-                                    <span class="card-title">Trading Bots Cuantitativos</span>
-                                    <span class="card-desc">Estrategias algorítmicas 24/7</span>
+                                    <span class="card-title" data-i18n="home.008">Quantitative Trading Bots</span>
+                                    <span class="card-desc" data-i18n="home.009">24/7 algorithmic strategies</span>
                                 </div>
                             </a>
                         </div>
@@ -309,9 +315,6 @@
                     <button class="lang-btn" data-lang="es" aria-pressed="false" lang="es">ES</button>
                     <button class="lang-btn" data-lang="it" aria-pressed="false" lang="it">IT</button>
                 </div>
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
-                    <i class="fas fa-moon"></i>
-                </button>
                 <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
                     <span></span>
                     <span></span>
@@ -326,8 +329,8 @@
          Tres líneas, tres identidades (código/cyan, empresa/naranja, historia/oro).
          El nombre glitched se mantiene como firma sub-heading, no como H1. -->
     <section id="hero" class="hero">
-        <canvas id="particles-canvas"></canvas>
         <div class="hero-content">
+            <div class="hero-lead">
             <div class="hero-intro">
                 <span class="hero-label" data-i18n="hero.label">Engineer · Data Scientist · Founder · Author</span>
                 <span class="hero-name-mini glitch" data-text="EMILIO RANUCOLI">EMILIO RANUCOLI</span>
@@ -339,52 +342,56 @@
             </h1>
             <p class="hero-subline" data-i18n="hero.subline">From the first commit to the client's invoice. I build systems with Python and ML, and write about everything else.</p>
             <div class="hero-cta">
-                <a href="#enterprise-products" class="btn btn-primary" style="background: linear-gradient(135deg, #00f0ff, #10eb9b); color: #050811; border: none; font-weight: 800;"><i class="fas fa-layer-group"></i> Landings $400 USD &amp; Agentes de IA</a>
+                <a href="#enterprise-products" class="btn btn-primary" style="background: linear-gradient(135deg, #00f0ff, #10eb9b); color: #050811; border: none; font-weight: 800;"><i class="fas fa-layer-group"></i> <span data-i18n="home.010">$400 USD Landings &amp; AI Agents</span></a>
                 <a href="#projects" class="btn btn-outline" data-i18n="hero.cta1">See my work</a>
                 <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Let's talk</a>
+            </div>
+
+            </div>
+            <div class="hero-stage" data-cursor-film>
+                <img class="hero-poster" src="../assets/videos/hero-film-poster.webp" alt="" width="960" height="900" fetchpriority="high">
+                <video muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+                <button type="button" id="film-open" class="film-open-btn">
+                    <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>
+                    <span data-i18n="hero.film_open">Watch the film with sound</span>
+                </button>
             </div>
 
             <!-- Tri-Modal Combo Strip ("El Combo de Todo"): Viajero + Empresarial + Python/ML -->
             <div class="tri-modal-container">
                 <article class="tri-modal-card tri-card-traveler scroll-reveal">
                     <div class="tri-modal-head">
-                        <span class="tri-modal-badge"><i class="fas fa-globe-americas"></i> PERFIL VIAJERO · NÓMADA</span>
+                        <span class="tri-modal-badge"><i class="fas fa-globe-americas"></i> <span data-i18n="home.011">TRAVELER · NOMAD</span></span>
                         <span style="font-size: 1.1rem;">✈️</span>
                     </div>
-                    <h3 class="tri-modal-title">Cine Aéreo &amp; Perspectiva Global</h3>
-                    <p class="tri-modal-desc">
-                        De Córdoba a los Alpes Italianos, Ámsterdam (Booking.com) y Barcelona. Documentando paisajes con drone en <strong>Ranuk Orbit</strong> y autor de <em>"Y así voy tejiendo mi camino"</em>.
-                    </p>
+                    <h2 class="tri-modal-title" data-i18n="home.012">Aerial Film &amp; Global Perspective</h2>
+                    <p class="tri-modal-desc" data-i18n="home.013">From Córdoba to the Italian Alps, Amsterdam (Booking.com) and Barcelona. Documenting landscapes by drone on <strong>Ranuk Orbit</strong> and author of <em>"Y así voy tejiendo mi camino"</em>.</p>
                     <a href="https://ranukorbit.com/" target="_blank" rel="noopener" class="tri-modal-link">
-                        <span>Explorar Ranuk Orbit</span> <i class="fas fa-arrow-right"></i>
+                        <span data-i18n="home.014">Explore Ranuk Orbit</span> <i class="fas fa-arrow-right"></i>
                     </a>
                 </article>
 
                 <article class="tri-modal-card tri-card-enterprise scroll-reveal">
                     <div class="tri-modal-head">
-                        <span class="tri-modal-badge"><img src="../assets/brand/ranuk-it-emblem-round-64.png" alt="Ranuk IT" style="width: 20px; height: 20px; border-radius: 50%; vertical-align: middle; margin-right: 6px; box-shadow: 0 0 8px rgba(0,240,255,0.4);"> ESTUDIO · RANUK IT SOLUTIONS</span>
+                        <span class="tri-modal-badge"><img src="../assets/brand/ranuk-it-emblem-round-64.png" alt="Ranuk IT" style="width: 20px; height: 20px; border-radius: 50%; vertical-align: middle; margin-right: 6px; box-shadow: 0 0 8px rgba(0,240,255,0.4);"> <span data-i18n="home.015">STUDIO · RANUK IT SOLUTIONS</span></span>
                         <span style="font-size: 1.1rem;">💼</span>
                     </div>
-                    <h3 class="tri-modal-title">Software a Medida &amp; Modernización</h3>
-                    <p class="tri-modal-desc">
-                        Landings de conversión ultra-rápida en 48h ($400 USD), agentes de voz neuronal a 180ms, auditorías de accesibilidad ADA y micropagos descentralizados x402 sin intermediarios.
-                    </p>
+                    <h2 class="tri-modal-title" data-i18n="home.016">Custom Software &amp; Modernization</h2>
+                    <p class="tri-modal-desc" data-i18n="home.017">Ultra-fast converting landings in 48h ($400 USD), 180ms neural voice agents, ADA accessibility audits and decentralized x402 micropayments with no middlemen.</p>
                     <a href="ranuk-it/" class="tri-modal-link">
-                        <span>Entrar al Portal Ranuk IT</span> <i class="fas fa-arrow-right"></i>
+                        <span data-i18n="home.018">Enter the Ranuk IT Portal</span> <i class="fas fa-arrow-right"></i>
                     </a>
                 </article>
 
                 <article class="tri-modal-card tri-card-ml scroll-reveal">
                     <div class="tri-modal-head">
-                        <span class="tri-modal-badge"><i class="fab fa-python"></i> STACK CENTRAL · PYTHON &amp; ML</span>
+                        <span class="tri-modal-badge"><i class="fab fa-python"></i> <span data-i18n="home.019">CORE STACK · PYTHON &amp; ML</span></span>
                         <span style="font-size: 1.1rem;">⚡</span>
                     </div>
-                    <h3 class="tri-modal-title">Sistemas &amp; Modelos a Escala</h3>
-                    <p class="tri-modal-desc">
-                        90% del stack en Python (77M+ bytes). Inferencia en tiempo real con PyTorch, vLLM, debates full-duplex a 24kHz con NVIDIA PersonaPlex 7B y bots cuantitativos 24/7.
-                    </p>
+                    <h2 class="tri-modal-title" data-i18n="home.020">Systems &amp; Models at Scale</h2>
+                    <p class="tri-modal-desc" data-i18n="home.021">87% of the stack in Python (77M+ bytes). Real-time inference with PyTorch, vLLM, full-duplex 24kHz debates with NVIDIA PersonaPlex 7B and 24/7 quantitative bots.</p>
                     <a href="#open-lab" class="tri-modal-link">
-                        <span>Ver Open Lab &amp; Telemetría</span> <i class="fas fa-arrow-right"></i>
+                        <span data-i18n="home.022">See Open Lab &amp; Telemetry</span> <i class="fas fa-arrow-right"></i>
                     </a>
                 </article>
             </div>
@@ -395,16 +402,16 @@
                     <span class="stat-label" data-i18n="hero.stat1">Years of experience</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number" data-target="90">90</span><span class="stat-plus">%</span>
-                    <span class="stat-label">Stack en Python (77M+ bytes)</span>
+                    <span class="stat-number" data-target="87">87</span><span class="stat-plus">%</span>
+                    <span class="stat-label" data-i18n="home.023">Python stack (77M+ bytes)</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number" data-target="85">85</span><span class="stat-plus">+</span>
+                    <span class="stat-number" data-target="125" id="hero-repos">125</span><span class="stat-plus">+</span>
                     <span class="stat-label" data-i18n="hero.stat2">GitHub repos</span>
                 </div>
                 <div class="stat-item">
                     <span class="stat-number" data-target="4">4</span>
-                    <span class="stat-label">Países &amp; 3 Idiomas</span>
+                    <span class="stat-label" data-i18n="home.024">Countries &amp; 3 Languages</span>
                 </div>
             </div>
         </div>
@@ -415,6 +422,10 @@
             <span data-i18n="hero.scroll">Keep scrolling</span>
         </a>
     </section>
+    <dialog id="film-dialog" aria-label="Todo es código — Ranuk IT Solutions">
+        <button type="button" class="film-close" aria-label="Cerrar">×</button>
+        <video controls playsinline preload="none"></video>
+    </dialog>
     <!-- ============ ABOUT ============ -->
     <!-- ============ EL TEJIDO (Historia en 3 actos) ============
          La metáfora del libro hecha estructura: urdimbre / hilos cruzados / telar propio.
@@ -448,7 +459,7 @@
                         <h3 class="story-act-title" data-i18n="story.act1_title">Stage I — Foundation</h3>
                         <p data-i18n="story.act1">I was born in Córdoba with an Italian surname and the early sense that things turn out better when you build them with your hands. I studied Systems Engineering at UTN because I cared less about theory than about watching what I built actually run. In 2024 I graduated as a Systems Engineer. The foundation: discipline, logic, and the idea that a well-designed system holds itself up.</p>
                         <div class="story-tags">
-                            <span>UTN</span><span>Systems Engineering</span><span>Primer commit</span>
+                            <span>UTN</span><span data-i18n="home.025">Systems Engineering</span><span data-i18n="home.026">First commit</span>
                         </div>
                         </div>
                     </div>
@@ -461,12 +472,12 @@
                         <div class="story-card-copy">
                         <div class="story-act-meta">
                             <span class="story-year">2024 → 2025</span>
-                            <span class="story-place"><i class="fas fa-globe-europe"></i> Italia · Países Bajos</span>
+                            <span class="story-place"><i class="fas fa-globe-europe"></i> <span data-i18n="home.027">Italy · Netherlands</span></span>
                         </div>
                         <h3 class="story-act-title" data-i18n="story.act2_title">Stage II — Systems at scale</h3>
                         <p data-i18n="story.act2">I crossed the ocean in 2024. I settled in Italy and dove in from day one: I learned real Italian — not the family-table kind, the technical-meeting kind. In 2025 I moved to the Netherlands to work at <strong>Booking.com</strong>, where I built dynamic pricing systems over millions of records, ran standups in English, and met a quality bar I didn’t know existed. That same year I finished writing my book, <strong>“Y así voy tejiendo mi camino”</strong>.</p>
                         <div class="story-tags">
-                            <span>Pipelines · Italia</span><span>Booking.com</span><span>ML a escala</span><span>EN · ES · IT</span>
+                            <span data-i18n="home.028">Pipelines · Italy</span><span>Booking.com</span><span data-i18n="home.029">ML at scale</span><span>EN · ES · IT</span>
                         </div>
                         </div>
                     </div>
@@ -478,13 +489,13 @@
                         <div class="story-card-media"><img src="../assets/story-hoy.webp" alt="Emilio Ranucoli en Barcelona, 2026" loading="lazy"></div>
                         <div class="story-card-copy">
                         <div class="story-act-meta">
-                            <span class="story-year">2025 → presente</span>
-                            <span class="story-place"><i class="fas fa-compass"></i> Barcelona, España · Ranuk IT</span>
+                            <span class="story-year" data-i18n="home.030">2025 → present</span>
+                            <span class="story-place"><i class="fas fa-compass"></i> <span data-i18n="home.031">Barcelona, Spain · Ranuk IT</span></span>
                         </div>
                         <h3 class="story-act-title" data-i18n="story.act3_title">Stage III — My own impact</h3>
                         <p data-i18n="story.act3">In 2026 I founded <strong>Ranuk IT Solutions</strong> and certified that same year as a Software and Machine Learning Engineer. It came from a simple idea: ship software the client actually understands, maintainable, no shortcuts. Today I build products for clients across four countries and I still believe the same thing: doing things well is worth the extra time.</p>
                         <div class="story-tags">
-                            <span>Ranuk IT</span><span>Software &amp; ML Engineer</span><span>Autor</span>
+                            <span>Ranuk IT</span><span>Software &amp; ML Engineer</span><span data-i18n="home.032">Author</span>
                         </div>
                         </div>
                     </div>
@@ -519,7 +530,7 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="experience" class="section experience">
         <div class="container">
-            <h2 class="section-title" data-i18n="experience.title"><span class="title-number">03.</span> Experience</h2>
+            <h2 class="section-title" data-i18n="experience.title"><span class="title-number">02.</span> Experience</h2>
             <div class="timeline">
                 <div class="timeline-item" data-aos="fade-right">
                     <div class="timeline-marker"></div>
@@ -527,8 +538,8 @@
                         <div class="timeline-header">
                             <h3>Machine Learning Engineer</h3>
                             <span class="timeline-company">Booking.com</span>
-                            <span class="timeline-location">Amsterdam, Netherlands</span>
-                            <span class="timeline-date">May 2025 - Oct 2025</span>
+                            <span class="timeline-location" data-i18n="home.033">Amsterdam, Netherlands</span>
+                            <span class="timeline-date" data-i18n="home.034">May 2025 – Oct 2025</span>
                         </div>
                         <ul class="timeline-details">
                             <li data-i18n="exp.booking1">Led development of a dynamic pricing optimization system using Python, Scikit-learn, XGBoost, and neural networks for real-time price adjustments.</li>
@@ -547,8 +558,8 @@
                         <div class="timeline-header">
                             <h3 data-i18n="exp.acc_italy_title">Python Developer — Supply Chain Integration</h3>
                             <span class="timeline-company">Accenture</span>
-                            <span class="timeline-location">Rome, Italy</span>
-                            <span class="timeline-date">Nov 2024 - Apr 2025</span>
+                            <span class="timeline-location" data-i18n="home.035">Rome, Italy</span>
+                            <span class="timeline-date" data-i18n="home.036">Nov 2024 – Apr 2025</span>
                         </div>
                         <ul class="timeline-details">
                             <li data-i18n="exp.acc_it1">Designed and developed Python microservices for supply chain data integration across SAP, Oracle, and legacy ERP systems for a major logistics client.</li>
@@ -567,8 +578,8 @@
                         <div class="timeline-header">
                             <h3 data-i18n="exp.accenture_title">Data Science Analyst / Sr. Analyst</h3>
                             <span class="timeline-company">Accenture</span>
-                            <span class="timeline-location">Argentina (Remote)</span>
-                            <span class="timeline-date">Jun 2024 - Nov 2024</span>
+                            <span class="timeline-location" data-i18n="home.037">Argentina (Remote)</span>
+                            <span class="timeline-date" data-i18n="home.038">Jun 2024 – Nov 2024</span>
                         </div>
                         <ul class="timeline-details">
                             <li data-i18n="exp.acc1">Developed predictive and optimization models for supply chain using Python, SQL, and Power BI.</li>
@@ -587,7 +598,7 @@
                             <h3 data-i18n="exp.gov_title">Data Analyst & Power BI Specialist</h3>
                             <span class="timeline-company" data-i18n="exp.gov_company">Government of Córdoba</span>
                             <span class="timeline-location">Argentina</span>
-                            <span class="timeline-date">Nov 2023 - Jun 2024</span>
+                            <span class="timeline-date" data-i18n="home.039">Nov 2023 – Jun 2024</span>
                         </div>
                         <ul class="timeline-details">
                             <li data-i18n="exp.gov1">Designed and maintained 15+ Power BI dashboards for public works KPI tracking.</li>
@@ -595,7 +606,7 @@
                             <li data-i18n="exp.gov3">Automated certification reporting, reducing manual effort by 40%.</li>
                         </ul>
                         <div class="timeline-tags">
-                            <span>Power BI</span><span>DAX</span><span>Data Modeling</span><span>Automation</span>
+                            <span>Power BI</span><span>DAX</span><span data-i18n="home.040">Data Modeling</span><span data-i18n="home.041">Automation</span>
                         </div>
                     </div>
                 </div>
@@ -605,15 +616,15 @@
                         <div class="timeline-header">
                             <h3 data-i18n="exp.appen_title">Data Annotation & AI Evaluation</h3>
                             <span class="timeline-company">Appen</span>
-                            <span class="timeline-location">Argentina (Remote)</span>
-                            <span class="timeline-date">Jan 2023 - Apr 2024</span>
+                            <span class="timeline-location" data-i18n="home.037">Argentina (Remote)</span>
+                            <span class="timeline-date" data-i18n="home.042">Jan 2023 – Apr 2024</span>
                         </div>
                         <ul class="timeline-details">
                             <li data-i18n="exp.appen1">Annotated and evaluated data for AI projects, improving NLP model accuracy.</li>
                             <li data-i18n="exp.appen2">Collaborated with global teams to optimize data collection and quality control.</li>
                         </ul>
                         <div class="timeline-tags">
-                            <span>NLP</span><span>AI</span><span>Data Quality</span>
+                            <span>NLP</span><span>AI</span><span data-i18n="home.043">Data Quality</span>
                         </div>
                     </div>
                 </div>
@@ -624,7 +635,7 @@
                             <h3 data-i18n="exp.farma_title">Purchasing & Inventory Analyst</h3>
                             <span class="timeline-company">Farmasut</span>
                             <span class="timeline-location">C&oacute;rdoba, Argentina</span>
-                            <span class="timeline-date">Nov 2015 - Oct 2023</span>
+                            <span class="timeline-date" data-i18n="home.044">Nov 2015 – Oct 2023</span>
                         </div>
                         <ul class="timeline-details">
                             <li data-i18n="exp.farma1">Conducted inventory audits and sales analysis with Tableau, reducing losses by 15%.</li>
@@ -632,7 +643,7 @@
                             <li data-i18n="exp.farma3">Developed forecasting reports for purchasing based on historical trends.</li>
                         </ul>
                         <div class="timeline-tags">
-                            <span>Tableau</span><span>Analysis</span><span>Forecasting</span><span>Logistics</span>
+                            <span>Tableau</span><span data-i18n="home.045">Analysis</span><span data-i18n="home.046">Forecasting</span><span data-i18n="home.047">Logistics</span>
                         </div>
                     </div>
                 </div>
@@ -643,7 +654,7 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="projects" class="section projects">
         <div class="container">
-            <h2 class="section-title" data-i18n="projects.title"><span class="title-number">04.</span> Featured Projects</h2>
+            <h2 class="section-title" data-i18n="projects.title"><span class="title-number">03.</span> Featured Projects</h2>
             <div class="project-filters">
                 <button class="filter-btn active" data-filter="all" data-i18n="projects.all">All</button>
                 <button class="filter-btn" data-filter="python" data-i18n="projects.python">Python</button>
@@ -697,11 +708,11 @@
                     </div>
                     <div class="project-info">
                         <h3>AI Debate Studio — Autonomous 24kHz Arena</h3>
-                        <p>Dos IAs autónomas conectadas en una línea de voz full-duplex de 24kHz sin reglas de turnos. Interrupciones acústicas en vivo y flywheel diario para YouTube Shorts y TikTok.</p>
+                        <p data-i18n="home.048">Two autonomous AIs on a 24kHz full-duplex voice line with no turn rules. Live acoustic interruptions and a daily flywheel for YouTube Shorts and TikTok.</p>
                         <div class="project-tech">
                             <span>Python</span><span>NVIDIA PersonaPlex 7B</span><span>24kHz Stereo</span><span>Web Audio API</span><span>Autonomous Flywheel</span>
                         </div>
-                        <a href="../debates/" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;">Entrar al AI Debate Studio →</a>
+                        <a href="../debates/" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;" data-i18n="home.049">Enter the AI Debate Studio →</a>
                     </div>
                 </div>
 
@@ -718,12 +729,12 @@
                     </div>
                     <div class="project-info">
                         <h3>Ranuk Voice Closer &amp; Pitch Arena (x402)</h3>
-                        <p>Vendedor autónomo para empresas con latencia sub-180ms y gimnasio de debate adversarial con micropagos por segundo en Base USDC vía protocolo HTTP 402.</p>
+                        <p data-i18n="home.050">Autonomous salesperson for businesses with sub-180ms latency, plus an adversarial debate gym with per-second micropayments in Base USDC over HTTP 402.</p>
                         <div class="project-tech">
-                            <span>Python</span><span>180ms Latency</span><span>x402 Protocol</span><span>Base USDC</span><span>PersonaPlex 7B</span>
+                            <span>Python</span><span data-i18n="home.051">180ms Latency</span><span>x402 Protocol</span><span>Base USDC</span><span>PersonaPlex 7B</span>
                         </div>
                         <div style="display: flex; gap: 14px; margin-top: 0.5rem;">
-                            <a href="../closer/" style="color: var(--accent); font-size: 0.875rem; text-decoration: underline;">Probar Voice Closer →</a>
+                            <a href="../closer/" style="color: var(--accent); font-size: 0.875rem; text-decoration: underline;" data-i18n="home.052">Try Voice Closer →</a>
                             <a href="../arena/" style="color: #fbbf24; font-size: 0.875rem; text-decoration: underline;">Pitch Arena (x402) →</a>
                         </div>
                     </div>
@@ -771,11 +782,11 @@
                     </div>
                     <div class="project-info">
                         <h3>DataCanvas BI — ChatGPT Extension</h3>
-                        <p>Extensión MCP interactiva para ChatGPT: transforma CSVs y tablas en dashboards reactivos (DuckDB-WASM + ECharts) con reportes ejecutivos en PDF.</p>
+                        <p data-i18n="home.053">Interactive MCP extension for ChatGPT: turns CSVs and tables into reactive dashboards (DuckDB-WASM + ECharts) with executive PDF reports.</p>
                         <div class="project-tech">
                             <span>ChatGPT MCP</span><span>DuckDB-WASM</span><span>ECharts</span><span>FastAPI</span><span>Stripe</span>
                         </div>
-                        <a href="https://buy.stripe.com/4gMfZaaQf3A2e6vdjf4Ja01" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;">Probar DataCanvas Pro →</a>
+                        <a href="https://buy.stripe.com/4gMfZaaQf3A2e6vdjf4Ja01" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;" data-i18n="home.054">Try DataCanvas Pro →</a>
                     </div>
                 </div>
                 <div class="project-card" data-category="python ml automation" data-aos="fade-up">
@@ -790,11 +801,11 @@
                     </div>
                     <div class="project-info">
                         <h3>Ranuk Profit — Quantitative Bot</h3>
-                        <p>Motor algorítmico de alta frecuencia con ejecución trailing stop, WebSocket stream en tiempo real y guardia de riesgo de capital.</p>
+                        <p data-i18n="home.055">High-frequency algorithmic engine with trailing-stop execution, real-time WebSocket stream and capital risk guard.</p>
                         <div class="project-tech">
                             <span>Python</span><span>WebSockets</span><span>Binance / Bybit</span><span>Risk Guards</span>
                         </div>
-                        <a href="ranuk-it/trading-bots/" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;">Ver servicio de Trading Bots →</a>
+                        <a href="ranuk-it/trading-bots/" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;" data-i18n="home.056">See the Trading Bots service →</a>
                     </div>
                 </div>
                 <div class="project-card" data-category="web automation" data-aos="fade-up">
@@ -809,11 +820,11 @@
                     </div>
                     <div class="project-info">
                         <h3>El Revelado — Satellite Tile Engine</h3>
-                        <p>Enigma interactivo viral basado en desbloqueo diario de baldosas orbitales en alta resolución satelital, especulación colectiva y telemetría de mapa.</p>
+                        <p data-i18n="home.057">Viral interactive enigma built on daily unlocks of high-resolution satellite tiles, collective guessing and map telemetry.</p>
                         <div class="project-tech">
                             <span>Orbital Tiles</span><span>Mapbox GL</span><span>WebSockets</span><span>Viral Loop</span>
                         </div>
-                        <a href="https://github.com/RanuK12/el-revelado" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;">Explorar El Revelado →</a>
+                        <a href="https://github.com/RanuK12/el-revelado" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;" data-i18n="home.058">Explore El Revelado →</a>
                     </div>
                 </div>
                 <div class="project-card" data-category="python ml web" data-aos="fade-up">
@@ -829,7 +840,7 @@
                         <h3>JobConnect - AI Job Finder</h3>
                         <p data-i18n="projects.job_desc">AI-powered web platform that matches CVs with job opportunities across multiple platforms using NLP and web scraping.</p>
                         <div class="project-tech">
-                            <span>Flask</span><span>AI / NLP</span><span>Web Scraping</span><span>Tailwind CSS</span>
+                            <span>Flask</span><span>AI / NLP</span><span data-i18n="home.059">Web Scraping</span><span>Tailwind CSS</span>
                         </div>
                     </div>
                 </div>
@@ -846,7 +857,7 @@
                         <h3>Flight Price Alert</h3>
                         <p data-i18n="projects.flight_desc">Automated flight price monitoring system that tracks deals and sends real-time alerts when prices drop below target thresholds.</p>
                         <div class="project-tech">
-                            <span>JavaScript</span><span>APIs</span><span>Automation</span><span>Alerts</span>
+                            <span>JavaScript</span><span>APIs</span><span data-i18n="home.041">Automation</span><span data-i18n="home.060">Alerts</span>
                         </div>
                     </div>
                 </div>
@@ -863,7 +874,7 @@
                         <h3>GARYCIO Project</h3>
                         <p data-i18n="projects.garycio_desc">Full-stack WhatsApp bot system with database integration, automated PDF reports, and incident management for business operations.</p>
                         <div class="project-tech">
-                            <span>TypeScript</span><span>WhatsApp API</span><span>Database</span><span>PDF Reports</span>
+                            <span>TypeScript</span><span>WhatsApp API</span><span data-i18n="home.061">Database</span><span data-i18n="home.062">PDF Reports</span>
                         </div>
                     </div>
                 </div>
@@ -897,7 +908,7 @@
                         <h3 data-i18n="projects.sentiment_title">Review Sentiment Tool</h3>
                         <p data-i18n="projects.sentiment_desc">NLP-powered sentiment analysis tool that classifies customer reviews as positive, negative, or neutral with confidence scores.</p>
                         <div class="project-tech">
-                            <span>Python</span><span>NLP</span><span>Sentiment Analysis</span><span>ML</span>
+                            <span>Python</span><span>NLP</span><span data-i18n="home.063">Sentiment Analysis</span><span>ML</span>
                         </div>
                     </div>
                 </div>
@@ -914,7 +925,7 @@
                         <h3 data-i18n="projects.security_title">Laptop Security Cam</h3>
                         <p data-i18n="projects.security_desc">Python-based security system using computer vision for motion detection and automated alerts when unauthorized access is detected.</p>
                         <div class="project-tech">
-                            <span>Python</span><span>OpenCV</span><span>Computer Vision</span><span>Automation</span>
+                            <span>Python</span><span>OpenCV</span><span data-i18n="home.064">Computer Vision</span><span data-i18n="home.041">Automation</span>
                         </div>
                     </div>
                 </div>
@@ -931,7 +942,7 @@
                         <h3 data-i18n="projects.eurobrico_title">Eurobrico Web Redesign</h3>
                         <p data-i18n="projects.eurobrico_desc">Complete web audit and redesign prototype for a major Italian retail chain, including UX analysis and commercial proposal.</p>
                         <div class="project-tech">
-                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UX Audit</span>
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span data-i18n="home.065">UX Audit</span>
                         </div>
                     </div>
                 </div>
@@ -939,8 +950,7 @@
             <div class="projects-cta">
                 <a href="https://github.com/RanuK12?tab=repositories" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="projects.viewall">View All Projects on GitHub</a>
                 <a href="#services" class="btn btn-primary" style="margin-left: 1rem;">
-                    <i class="fas fa-briefcase"></i> Ver servicios &amp; precios
-                </a>
+                    <i class="fas fa-briefcase"></i> <span data-i18n="home.066">See services &amp; pricing</span></a>
             </div>
         </div>
     </section>
@@ -950,7 +960,7 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="ecosystem" class="section ecosystem">
         <div class="container">
-            <h2 class="section-title" data-i18n="eco.title"><span class="title-number">✦</span> Our ecosystem</h2>
+            <h2 class="section-title" data-i18n="eco.title"><span class="title-number">04.</span> Our ecosystem</h2>
             <p class="section-subtitle" data-i18n="eco.lead">Beyond client work, we build our own. Live proprietary products, with real users, built and maintained in-house.</p>
             <div class="eco-grid has-3-cards">
                 <!-- Gambeta — pieza estrella -->
@@ -1031,7 +1041,7 @@
                                 <i class="fab fa-spotify"></i> <span data-i18n="eco.autopsia_cta">Listen on Spotify</span>
                             </a>
                             <a class="eco-cta eco-cta-rss" href="https://ranuk12.github.io/autopsia-mental-feed/" target="_blank" rel="noopener" title="Feed RSS Oficial">
-                                <i class="fas fa-rss"></i> <span>Feed RSS</span>
+                                <i class="fas fa-rss"></i> <span data-i18n="home.067">RSS feed</span>
                             </a>
                         </div>
                     </div>
@@ -1044,7 +1054,7 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="enterprise-products" class="section enterprise-products antigravity-scroll-scale">
         <div class="container">
-            <h2 class="section-title" data-i18n="ent.title"><span class="title-number">✦</span> Enterprise Division &amp; AI Products</h2>
+            <h2 class="section-title" data-i18n="ent.title"><span class="title-number">05.</span> Enterprise Division &amp; AI Products</h2>
             <p class="section-subtitle" data-i18n="ent.subtitle">Beyond freelance development. At Ranuk IT Solutions, we design, deploy, and operate autonomous voice AI infrastructure and high-converting web applications.</p>
 
             <!-- Blueprint Banner Showcase -->
@@ -1060,19 +1070,17 @@
                 <div style="max-width: 680px;">
                     <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px;">
                         <img src="../assets/brand/ranuk-it-emblem-round-64.png" alt="Ranuk IT" width="32" height="32" style="border-radius: 50%; box-shadow: 0 0 10px rgba(0, 240, 255, 0.4);">
-                        <span style="font-family: var(--font-mono, monospace); font-size: 0.76rem; color: var(--ag-cyan, #00f0ff); font-weight: 700; letter-spacing: 0.06em;">ESTUDIO TÉCNICO · EX BOOKING.COM &amp; ACCENTURE</span>
+                        <span style="font-family: var(--font-mono, monospace); font-size: 0.76rem; color: var(--ag-cyan, #00f0ff); font-weight: 700; letter-spacing: 0.06em;" data-i18n="home.068">ENGINEERING STUDIO · EX BOOKING.COM &amp; ACCENTURE</span>
                     </div>
-                    <h3 style="font-size: 1.35rem; color: #fff; margin-bottom: 6px; font-weight: 800;">Ranuk IT Solutions: Software a medida &amp; Modernización</h3>
-                    <p style="color: #94a3b8; font-size: 0.9rem; line-height: 1.6; margin: 0;">
-                        Trabajás directamente con el ingeniero que escribe y despliega el código. Diseñamos plataformas web en código nativo, agentes de voz a 180ms, auditorías de accesibilidad y bots cuantitativos.
-                    </p>
+                    <h3 style="font-size: 1.35rem; color: #fff; margin-bottom: 6px; font-weight: 800;" data-i18n="home.069">Ranuk IT Solutions: Custom software &amp; Modernization</h3>
+                    <p style="color: #94a3b8; font-size: 0.9rem; line-height: 1.6; margin: 0;" data-i18n="home.070">You work directly with the engineer who writes and ships the code. We design native-code web platforms, 180ms voice agents, accessibility audits and quantitative bots.</p>
                 </div>
                 <div style="display: flex; gap: 12px; flex-wrap: wrap;">
                     <a href="ranuk-it/" class="btn btn-primary" style="background: linear-gradient(135deg, #00f0ff, #10eb9b) !important; color: #050811 !important; font-weight: 800; border: none; padding: 0.8rem 1.6rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 8px;">
-                        <i class="fas fa-building"></i> <span>Entrar al Portal Ranuk IT →</span>
+                        <i class="fas fa-building"></i> <span data-i18n="home.071">Enter the Ranuk IT Portal →</span>
                     </a>
                     <a href="ranuk-it/#contact" class="btn btn-outline" style="border-color: rgba(0, 240, 255, 0.4) !important; color: #e2e8f0; padding: 0.8rem 1.4rem; border-radius: 12px; display: inline-flex; align-items: center; gap: 6px;">
-                        <i class="fas fa-calendar-alt"></i> <span>Consulta Técnica (15m)</span>
+                        <i class="fas fa-calendar-alt"></i> <span data-i18n="home.072">Technical call (15m)</span>
                     </a>
                 </div>
             </div>
@@ -1084,7 +1092,7 @@
                     <button class="ag-tab-btn active" data-tab="ag-tab-voice" role="tab" aria-selected="true">
                         <span class="ag-tab-dot"></span>
                         <i class="fas fa-headset" style="color: #00f0ff;"></i>
-                        <span>Voice Closer (180ms)</span>
+                        <span data-i18n="home.192">Voice agents</span>
                     </button>
                     <button class="ag-tab-btn" data-tab="ag-tab-arena" role="tab" aria-selected="false">
                         <span class="ag-tab-dot"></span>
@@ -1114,27 +1122,26 @@
                     <div class="ag-tab-pane active" id="ag-tab-voice">
                         <div class="ag-pane-left">
                             <div class="ag-pane-badge-row">
-                                <span class="ag-badge ag-badge-cyan">180ms Latencia Full-Duplex</span>
+                                <span class="ag-badge ag-badge-cyan" data-i18n="home.073">Turnkey integration</span>
                                 <span class="ag-badge ag-badge-mint">NVIDIA PersonaPlex 7B</span>
-                                <span class="ag-badge ag-badge-blue">Ventas Inbound 24/7</span>
+                                <span class="ag-badge ag-badge-blue" data-i18n="home.074">Setup from USD 1,200</span>
                             </div>
-                            <h3 class="ag-pane-title">Ranuk Voice Closer</h3>
-                            <p class="ag-pane-desc">
-                                Vendedor y recepcionista de voz autónomo para empresas. Habla con audio nativo a 24kHz, permite interrupción en caliente sin pausas robóticas, supera objeciones complejas y cierra ventas con cobros en llamada vía Stripe.
-                            </p>
+                            <h3 class="ag-pane-title" data-i18n="home.190">We integrate NVIDIA PersonaPlex into your business</h3>
+                            <p class="ag-pane-desc" data-i18n="home.075">PersonaPlex is an open NVIDIA model that listens and speaks at the same time. We install it on your site or server, give it a persona and limits, and connect it to your tools. It speaks English; for Spanish and Italian we propose another voice engine.</p>
                             <ul class="ag-feature-list">
-                                <li><i class="fas fa-check-circle"></i> Integración en cualquier web con 1 línea de script</li>
-                                <li><i class="fas fa-check-circle"></i> Speech-to-Speech nativo (sin STT/TTS desacoplados lentos)</li>
-                                <li><i class="fas fa-check-circle"></i> Sincronización automática de leads con HubSpot, Notion y Telegram</li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.076">Installed on your site, server or cloud, under your brand</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.077">Speech-to-speech: callers can interrupt, like on a real call</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.078">Connected to your CRM, calendar and alerts</span></li>
                             </ul>
                             <div class="ag-btn-group">
                                 <a href="../closer/" class="ag-btn-primary">
-                                    <i class="fas fa-play"></i> <span>Probar Voice Closer en Vivo</span>
+                                    <i class="fas fa-play"></i> <span data-i18n="home.079">See how it works</span>
                                 </a>
                                 <a href="ranuk-it/" class="ag-btn-secondary">
-                                    <i class="fas fa-info-circle"></i> <span>Documentación Técnica</span>
+                                    <i class="fas fa-info-circle"></i> <span data-i18n="home.080">See services</span>
                                 </a>
                             </div>
+                            <p class="ag-nota" data-i18n="home.191">PersonaPlex is an NVIDIA model. Ranuk IT Solutions is an independent integrator, not affiliated with NVIDIA.</p>
                         </div>
                         <div class="ag-pane-right">
                             <div class="ag-mock-header">
@@ -1143,10 +1150,10 @@
                                     <span class="ag-mock-dot y"></span>
                                     <span class="ag-mock-dot g"></span>
                                 </div>
-                                <span class="ag-mock-status"><span class="nav-pulse-dot"></span> LIVE 24kHz DUPLEX</span>
+                                <span class="ag-mock-status"><span data-i18n="home.193">ILLUSTRATIVE EXAMPLE</span></span>
                             </div>
                             <!-- Live Waveform Visualizer -->
-                            <div class="ag-waveform-container" aria-label="Visualizador de Onda">
+                            <div class="ag-waveform-container" aria-hidden="true">
                                 <div class="ag-wave-bar" style="animation-delay: 0.1s;"></div>
                                 <div class="ag-wave-bar" style="animation-delay: 0.3s;"></div>
                                 <div class="ag-wave-bar" style="animation-delay: 0.2s;"></div>
@@ -1161,14 +1168,14 @@
                                 <div class="ag-wave-bar" style="animation-delay: 0.1s;"></div>
                             </div>
                             <div class="ag-terminal-text">
-                                <p><span class="cyan">agent&gt;</span> "¿Cuál es la principal fricción en tu embudo de ventas hoy?"</p>
-                                <p><span class="mint">cliente&gt;</span> "Nuestros prospectos agendan pero no asisten a la demo."</p>
-                                <p><span class="cyan">agent&gt;</span> "Voice Closer contacta al lead en los primeros 45 segundos tras el registro..."</p>
+                                <p data-i18n="home.081"><span class="cyan">agent&gt;</span> "What is the main friction in your sales funnel today?"</p>
+                                <p data-i18n="home.082"><span class="mint">client&gt;</span> "Our prospects book but don't show up to the demo."</p>
+                                <p data-i18n="home.083"><span class="cyan">agent&gt;</span> "Voice Closer calls the lead within 45 seconds of signing up..."</p>
                             </div>
                             <div class="ag-metrics-badge-row">
-                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-cyan);">180ms</span><span class="ag-metric-lbl">Latencia</span></div>
-                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-mint);">24 kHz</span><span class="ag-metric-lbl">Audio Nativo</span></div>
-                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: #93c5fd;">24/7</span><span class="ag-metric-lbl">Disponibilidad</span></div>
+                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-cyan);">180ms</span><span class="ag-metric-lbl" data-i18n="home.084">Latency</span></div>
+                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-mint);">24 kHz</span><span class="ag-metric-lbl" data-i18n="home.085">Native Audio</span></div>
+                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: #93c5fd;">24/7</span><span class="ag-metric-lbl" data-i18n="home.086">Availability</span></div>
                             </div>
                         </div>
                     </div>
@@ -1177,25 +1184,23 @@
                     <div class="ag-tab-pane" id="ag-tab-arena">
                         <div class="ag-pane-left">
                             <div class="ag-pane-badge-row">
-                                <span class="ag-badge ag-badge-rose">Voz Adversarial</span>
-                                <span class="ag-badge ag-badge-cyan">x402 Micropayments</span>
+                                <span class="ag-badge ag-badge-rose" data-i18n="home.087">Adversarial Voice</span>
+                                <span class="ag-badge ag-badge-cyan" data-i18n="home.088">x402 Micropayments</span>
                                 <span class="ag-badge ag-badge-blue">Base USDC</span>
                             </div>
                             <h3 class="ag-pane-title">Ranuk Pitch Arena</h3>
-                            <p class="ag-pane-desc">
-                                El gimnasio de combate verbal para fundadores y ejecutivos. Entrena tu pitch antes de hablar con un VC despiadado de Silicon Valley o un comprador escéptico. Paga 0.25 USDC por llamada usando el protocolo nativo x402 sin cuentas ni suscripciones.
-                            </p>
+                            <p class="ag-pane-desc" data-i18n="home.089">The verbal sparring gym for founders and executives. Train your pitch before facing a ruthless Silicon Valley VC or a skeptical buyer. Pay 0.25 USDC per call over the native x402 protocol, with no accounts or subscriptions.</p>
                             <ul class="ag-feature-list">
-                                <li><i class="fas fa-check-circle"></i> 4 Personas adversariales: VC implacable, CFO tacaño, Director de TI y Prospecto indeciso</li>
-                                <li><i class="fas fa-check-circle"></i> Evaluación instantánea de resiliencia, claridad y manejo de objeciones</li>
-                                <li><i class="fas fa-check-circle"></i> Transacciones automáticas Web3 on-chain en Base network</li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.090">4 adversarial personas: ruthless VC, stingy CFO, IT director and undecided prospect</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.091">Instant scoring of resilience, clarity and objection handling</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.092">Automatic on-chain Web3 transactions on Base network</span></li>
                             </ul>
                             <div class="ag-btn-group">
                                 <a href="../arena/" class="ag-btn-primary" style="background: linear-gradient(135deg, #f43f5e, #fb7185); color: #fff;">
-                                    <i class="fas fa-bolt"></i> <span>Entrar al Sparring en Arena</span>
+                                    <i class="fas fa-bolt"></i> <span data-i18n="home.093">Enter the Arena</span>
                                 </a>
                                 <a href="ranuk-it/" class="ag-btn-secondary">
-                                    <i class="fas fa-wallet"></i> <span>Protocolo x402</span>
+                                    <i class="fas fa-wallet"></i> <span data-i18n="home.094">x402 protocol</span>
                                 </a>
                             </div>
                         </div>
@@ -1206,16 +1211,16 @@
                                     <span class="ag-mock-dot y"></span>
                                     <span class="ag-mock-dot g"></span>
                                 </div>
-                                <span class="ag-mock-status" style="color: var(--ag-rose);"><i class="fas fa-fire"></i> HARSH VC MODE</span>
+                                <span class="ag-mock-status" style="color: var(--ag-rose);"><span data-i18n="home.193">ILLUSTRATIVE EXAMPLE</span></span>
                             </div>
                             <div class="ag-terminal-text" style="margin: 1.5rem 0;">
-                                <p><span class="rose">Peter_Thiel_AI&gt;</span> "¿Por qué tu software no es un feature que Google o OpenAI destruyen en 3 semanas?"</p>
-                                <p><span class="gold">scorecard&gt;</span> Resistencia a la presión: <strong>92/100</strong></p>
+                                <p data-i18n="home.095"><span class="rose">VC_IA&gt;</span> "Why isn't your software a feature Google or OpenAI kills in 3 weeks?"</p>
+                                <p data-i18n="home.096"><span class="gold">scorecard&gt;</span> Pressure resistance: <strong>92/100</strong></p>
                                 <p><span class="cyan">x402_protocol&gt;</span> 0.25 USDC verified on Base tx: 0x9f8c...a31b</p>
                             </div>
                             <div class="ag-metrics-badge-row">
-                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-rose);">0.25 $</span><span class="ag-metric-lbl">Por llamada</span></div>
-                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-cyan);">x402</span><span class="ag-metric-lbl">Protocolo</span></div>
+                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-rose);">0.25 $</span><span class="ag-metric-lbl" data-i18n="home.097">Per call</span></div>
+                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-cyan);">x402</span><span class="ag-metric-lbl" data-i18n="home.098">Protocol</span></div>
                                 <div class="ag-metric-card"><span class="ag-metric-val" style="color: #6ee7b7;">Base</span><span class="ag-metric-lbl">Chain L2</span></div>
                             </div>
                         </div>
@@ -1225,25 +1230,23 @@
                     <div class="ag-tab-pane" id="ag-tab-debates">
                         <div class="ag-pane-left">
                             <div class="ag-pane-badge-row">
-                                <span class="ag-badge ag-badge-mint">Estudio Multi-Agente</span>
+                                <span class="ag-badge ag-badge-mint" data-i18n="home.099">Multi-Agent Studio</span>
                                 <span class="ag-badge ag-badge-cyan">24kHz PersonaPlex</span>
-                                <span class="ag-badge ag-badge-gold">Cero Moderación Humana</span>
+                                <span class="ag-badge ag-badge-gold" data-i18n="home.100">Zero Human Moderation</span>
                             </div>
                             <h3 class="ag-pane-title">AI Debate Studio</h3>
-                            <p class="ag-pane-desc">
-                                Dos agentes de IA independientes debatiendo en tiempo real sin guión ni intervención humana. Argumentación en vivo, réplica dialéctica, interrupciones naturales y transmisión de audio a 24kHz con vídeo sincronizado.
-                            </p>
+                            <p class="ag-pane-desc" data-i18n="home.101">Two independent AI agents debating in real time with no script or human intervention. Live argument, rebuttal, natural interruptions and 24kHz audio with synchronized video.</p>
                             <ul class="ag-feature-list">
-                                <li><i class="fas fa-check-circle"></i> Modelos con personalidades divergentes y heurísticas contrapuestas</li>
-                                <li><i class="fas fa-check-circle"></i> Generación automática de resúmenes, clips verticales y podcast RSS</li>
-                                <li><i class="fas fa-check-circle"></i> Código y pipeline de agentes 100% de Ranuk IT Solutions</li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.102">Models with diverging personalities and opposing heuristics</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.103">Automatic summaries, vertical clips and podcast RSS</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.104">Code and agent pipeline 100% by Ranuk IT Solutions</span></li>
                             </ul>
                             <div class="ag-btn-group">
                                 <a href="../debates/" class="ag-btn-primary" style="background: linear-gradient(135deg, #10eb9b, #00f0ff); color: #020617;">
-                                    <i class="fas fa-play"></i> <span>Escuchar Debates en Vivo</span>
+                                    <i class="fas fa-play"></i> <span data-i18n="home.105">Listen to Live Debates</span>
                                 </a>
                                 <a href="https://github.com/RanuK12/ranuk-ai-debate-studio" target="_blank" rel="noopener" class="ag-btn-secondary">
-                                    <i class="fab fa-github"></i> <span>Ver Repositorio</span>
+                                    <i class="fab fa-github"></i> <span data-i18n="home.106">View Repository</span>
                                 </a>
                             </div>
                         </div>
@@ -1254,15 +1257,15 @@
                                     <span class="ag-mock-dot y"></span>
                                     <span class="ag-mock-dot g"></span>
                                 </div>
-                                <span class="ag-mock-status" style="color: var(--ag-mint);"><span class="nav-pulse-dot"></span> 2 AGENTS LIVE</span>
+                                <span class="ag-mock-status" style="color: var(--ag-mint);"><span data-i18n="home.193">ILLUSTRATIVE EXAMPLE</span></span>
                             </div>
                             <div class="ag-terminal-text" style="margin: 1.2rem 0;">
-                                <p><span class="mint">[Agent_Alpha]&gt;</span> "La centralización de modelos de frontera amenaza la soberanía técnica global."</p>
-                                <p><span class="cyan">[Agent_Beta]&gt;</span> "Disiento. El cómputo distribuido y la cuantización local equilibran la balanza..."</p>
+                                <p data-i18n="home.107"><span class="mint">[Agent_Alpha]&gt;</span> "Centralizing frontier models threatens global technical sovereignty."</p>
+                                <p data-i18n="home.108"><span class="cyan">[Agent_Beta]&gt;</span> "I disagree. Distributed compute and local quantization balance the scale..."</p>
                                 <p><span class="gold">[System]&gt;</span> Turn overlap: 0.12s · Damping: 0.98 · Moshi PersonaPlex 7B</p>
                             </div>
                             <div class="ag-metrics-badge-row">
-                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-mint);">2</span><span class="ag-metric-lbl">Agentes</span></div>
+                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-mint);">2</span><span class="ag-metric-lbl" data-i18n="home.109">Agents</span></div>
                                 <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-cyan);">24 kHz</span><span class="ag-metric-lbl">Broadcast</span></div>
                                 <div class="ag-metric-card"><span class="ag-metric-val" style="color: #fde047;">Live</span><span class="ag-metric-lbl">Multi-Stream</span></div>
                             </div>
@@ -1273,25 +1276,23 @@
                     <div class="ag-tab-pane" id="ag-tab-landings">
                         <div class="ag-pane-left">
                             <div class="ag-pane-badge-row">
-                                <span class="ag-badge ag-badge-blue">Entrega 48-72h</span>
+                                <span class="ag-badge ag-badge-blue" data-i18n="home.110">48-72h Delivery</span>
                                 <span class="ag-badge ag-badge-cyan">Lighthouse 98+</span>
-                                <span class="ag-badge ag-badge-mint">$400 USD All-Inclusive</span>
+                                <span class="ag-badge ag-badge-mint" data-i18n="home.111">$400 USD All-Inclusive</span>
                             </div>
-                            <h3 class="ag-pane-title">Landing Pages de Alto Impacto</h3>
-                            <p class="ag-pane-desc">
-                                Olvidate de WordPress lento y plantillas genéricas. Construimos tu sitio web en código nativo (React, Next.js, HTML5/CSS) con carga menor a 1 segundo, SEO técnico agresivo y arquitectura pensada exclusivamente para convertir visitantes en clientes.
-                            </p>
+                            <h3 class="ag-pane-title" data-i18n="home.112">High-Impact Landing Pages</h3>
+                            <p class="ag-pane-desc" data-i18n="home.113">Forget slow WordPress and generic templates. We build your site in native code (React, Next.js, HTML5/CSS) with sub-second loading, aggressive technical SEO and an architecture designed to turn visitors into clients.</p>
                             <ul class="ag-feature-list">
-                                <li><i class="fas fa-check-circle"></i> Dominio .com y hosting premium incluido por 1 año</li>
-                                <li><i class="fas fa-check-circle"></i> Copywriting B2B persuasivo redactado con criterio de negocio</li>
-                                <li><i class="fas fa-check-circle"></i> Formularios integrados a tu WhatsApp, CRM o correo directo</li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.114">.com domain and premium hosting included for 1 year</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.115">Persuasive B2B copywriting with business sense</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.116">Forms connected to your WhatsApp, CRM or email</span></li>
                             </ul>
                             <div class="ag-btn-group">
                                 <a href="portfolio/" class="ag-btn-primary">
-                                    <i class="fas fa-layer-group"></i> <span>Ver Portfolio de $400 USD</span>
+                                    <i class="fas fa-layer-group"></i> <span data-i18n="home.117">See the $400 USD Portfolio</span>
                                 </a>
                                 <a href="#contact" class="ag-btn-secondary">
-                                    <i class="fas fa-envelope"></i> <span>Pedir mi Landing</span>
+                                    <i class="fas fa-envelope"></i> <span data-i18n="home.118">Order my Landing</span>
                                 </a>
                             </div>
                         </div>
@@ -1302,7 +1303,7 @@
                                     <span class="ag-mock-dot y"></span>
                                     <span class="ag-mock-dot g"></span>
                                 </div>
-                                <span class="ag-mock-status" style="color: var(--ag-cyan);"><i class="fas fa-tachometer-alt"></i> LIGHTHOUSE AUDIT</span>
+                                <span class="ag-mock-status" style="color: var(--ag-cyan);"><span data-i18n="home.193">ILLUSTRATIVE EXAMPLE</span></span>
                             </div>
                             <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 1.5rem 0; text-align: center;">
                                 <div style="padding: 12px 6px; background: rgba(16, 235, 155, 0.08); border: 1px solid rgba(16, 235, 155, 0.3); border-radius: 12px;">
@@ -1336,18 +1337,16 @@
                                 <span class="ag-badge ag-badge-gold">Python ccxt 24/7</span>
                                 <span class="ag-badge ag-badge-cyan">Playwright + Axe-Core</span>
                             </div>
-                            <h3 class="ag-pane-title">Auditorías ADA &amp; Trading Cuantitativo</h3>
-                            <p class="ag-pane-desc">
-                                Dos especialidades de ingeniería dura: auditorías automáticas contra demandas de accesibilidad ADA Title III en EEUU / Europa, y sistemas algorítmicos de trading 24/7 con backtesting determinista en Python.
-                            </p>
+                            <h3 class="ag-pane-title" data-i18n="home.119">ADA Audits &amp; Quantitative Trading</h3>
+                            <p class="ag-pane-desc" data-i18n="home.120">Two hard-engineering specialties: automated audits against ADA Title III accessibility lawsuits in the US / Europe, and 24/7 algorithmic trading systems with deterministic Python backtesting.</p>
                             <ul class="ag-feature-list">
-                                <li><i class="fas fa-check-circle"></i> Escaneo de accesibilidad con Playwright + Axe-Core y validación con lectores de pantalla</li>
-                                <li><i class="fas fa-check-circle"></i> Bots de trading con backtesting de datos reales, paper trading y ejecución 24/7</li>
-                                <li><i class="fas fa-check-circle"></i> El código es 100% de tu empresa, sin candados propietarios</li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.121">Accessibility scans with Playwright + Axe-Core and screen reader validation</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.122">Trading bots with real-data backtesting, paper trading and 24/7 execution</span></li>
+                                <li><i class="fas fa-check-circle"></i> <span data-i18n="home.123">The code is 100% your company's, with no proprietary lock-in</span></li>
                             </ul>
                             <div class="ag-btn-group">
                                 <a href="ranuk-it/ada/" class="ag-btn-primary" style="background: linear-gradient(135deg, #a78bfa, #818cf8); color: #fff;">
-                                    <i class="fas fa-universal-access"></i> <span>Auditoría ADA / WCAG</span>
+                                    <i class="fas fa-universal-access"></i> <span data-i18n="home.124">ADA / WCAG Audit</span>
                                 </a>
                                 <a href="ranuk-it/trading-bots/" class="ag-btn-secondary">
                                     <i class="fas fa-chart-line"></i> <span>Trading Bots 24/7</span>
@@ -1361,7 +1360,7 @@
                                     <span class="ag-mock-dot y"></span>
                                     <span class="ag-mock-dot g"></span>
                                 </div>
-                                <span class="ag-mock-status" style="color: #a78bfa;"><i class="fas fa-terminal"></i> AUTOMATED AUDIT &amp; ENGINE</span>
+                                <span class="ag-mock-status" style="color: #a78bfa;"><span data-i18n="home.193">ILLUSTRATIVE EXAMPLE</span></span>
                             </div>
                             <div class="ag-terminal-text" style="margin: 1.2rem 0;">
                                 <p><span class="rose">[ADA_SCAN]&gt;</span> 42 URL nodes evaluated · 0 critical violations</p>
@@ -1371,7 +1370,7 @@
                             <div class="ag-metrics-badge-row">
                                 <div class="ag-metric-card"><span class="ag-metric-val" style="color: #a78bfa;">WCAG 2.1</span><span class="ag-metric-lbl">Standard</span></div>
                                 <div class="ag-metric-card"><span class="ag-metric-val" style="color: var(--ag-gold);">24/7</span><span class="ag-metric-lbl">Execution</span></div>
-                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: #6ee7b7;">100%</span><span class="ag-metric-lbl">Código Tuyo</span></div>
+                                <div class="ag-metric-card"><span class="ag-metric-val" style="color: #6ee7b7;">100%</span><span class="ag-metric-lbl" data-i18n="home.125">You own the code</span></div>
                             </div>
                         </div>
                     </div>
@@ -1385,106 +1384,98 @@
     <section id="services" class="section services">
         <div class="container">
             <h2 class="section-title services-title">
-                <span class="title-number">✦</span> Servicios
-            </h2>
+                <span class="title-number">06.</span> <span data-i18n="home.126">Services</span></h2>
             <p class="section-subtitle">
                 <span data-i18n="services.subtitle">Real technical solutions with transparent pricing. Choose what you need.</span>
             </p>
             <div class="pricing-grid">
                 <!-- PLAN 1: Auditorías -->
                 <div class="pricing-card pricing-card--starter">
-                    <div class="pricing-card__badge">Entrada</div>
-                    <h3 class="pricing-card__name">Auditorías</h3>
-                    <p class="pricing-card__desc">WCAG/ADA, performance, seguridad o code review. Diagnóstico claro con plan de acción.</p>
+                    <div class="pricing-card__badge" data-i18n="home.127">Starter</div>
+                    <h3 class="pricing-card__name" data-i18n="home.128">Audits</h3>
+                    <p class="pricing-card__desc" data-i18n="home.129">WCAG/ADA accessibility: diagnosis and fixes applied to your site. The first scan is free.</p>
                     <div class="pricing-card__price">
                         <span class="pricing-currency">USD</span>
-                        <span class="pricing-amount">50</span>
-                        <span class="pricing-period">desde</span>
+                        <span class="pricing-amount">199</span>
+                        <span class="pricing-period" data-i18n="home.130">from</span>
                     </div>
                     <ul class="pricing-card__features">
-                        <li><i class="fas fa-check"></i> Auditoría WCAG/ADA completa</li>
-                        <li><i class="fas fa-check"></i> Auditoría de performance</li>
-                        <li><i class="fas fa-check"></i> Code review técnico</li>
-                        <li><i class="fas fa-check"></i> Informe + roadmap accionable</li>
-                        <li><i class="fas fa-check"></i> Entrega en 48hs</li>
+                        <li><span data-i18n="home.131">Full WCAG technical report</span></li>
+                        <li><span data-i18n="home.132">Fixes in your code or CMS</span></li>
+                        <li><span data-i18n="home.133">Re-test after the changes</span></li>
+                        <li><span data-i18n="home.134">Prioritized action plan</span></li>
+                        <li><span data-i18n="home.135">48h delivery</span></li>
                     </ul>
                     <a href="ranuk-it/ada/" class="btn btn-outline pricing-card__cta">
-                        <i class="fas fa-search"></i> Ver planes →
-                    </a>
+                        <i class="fas fa-search"></i> <span data-i18n="home.136">See plans →</span></a>
                 </div>
 
                 <!-- PLAN 2: Automatizaciones -->
                 <div class="pricing-card pricing-card--pro pricing-card--featured">
-                    <div class="pricing-card__badge">Más popular</div>
-                    <h3 class="pricing-card__name">Automatizaciones</h3>
-                    <p class="pricing-card__desc">Bots, scrapers, pipelines de datos, flujos de trabajo que ahorran horas cada semana.</p>
+                    <div class="pricing-card__badge" data-i18n="home.137">Most popular</div>
+                    <h3 class="pricing-card__name" data-i18n="home.138">Automations</h3>
+                    <p class="pricing-card__desc" data-i18n="home.139">Bots, scrapers, data pipelines and workflows that save hours every week.</p>
                     <div class="pricing-card__price">
                         <span class="pricing-currency">USD</span>
-                        <span class="pricing-amount">100</span>
-                        <span class="pricing-period">desde</span>
+                        <span class="pricing-amount">290</span>
+                        <span class="pricing-period" data-i18n="home.130">from</span>
                     </div>
                     <ul class="pricing-card__features">
-                        <li><i class="fas fa-check"></i> Bots de Telegram / WhatsApp</li>
-                        <li><i class="fas fa-check"></i> Scraping + monitoreo 24/7</li>
-                        <li><i class="fas fa-check"></i> Pipelines de datos (ETL)</li>
-                        <li><i class="fas fa-check"></i> Integración entre APIs</li>
-                        <li><i class="fas fa-check"></i> Soporte 30 días incluido</li>
+                        <li><span data-i18n="home.140">Telegram / WhatsApp bots</span></li>
+                        <li><span data-i18n="home.141">Scraping + 24/7 monitoring</span></li>
+                        <li><span data-i18n="home.142">Data pipelines (ETL)</span></li>
+                        <li><span data-i18n="home.143">API integrations</span></li>
+                        <li><span data-i18n="home.144">30-day support included</span></li>
                     </ul>
                     <a href="#contact" class="btn btn-primary pricing-card__cta">
-                        <i class="fas fa-rocket"></i> Automatizar ahora
-                    </a>
+                        <i class="fas fa-rocket"></i> <span data-i18n="home.145">Automate now</span></a>
                     <a href="ranuk-it/trading-bots/" class="pricing-card__link"><span data-i18n="services.trading_link">Looking for trading bots? See specialized service →</span></a>
                 </div>
 
                 <!-- PLAN 3: Landing Factory -->
                 <div class="pricing-card pricing-card--enterprise">
-                    <div class="pricing-card__badge">⚡ Nuevo</div>
-                    <h3 class="pricing-card__name">Landing Factory</h3>
-                    <p class="pricing-card__desc">Landing page profesional en 24h. Código real (Next.js/React/Tailwind), no templates. Hosting 1 año incluido. 3 idiomas disponibles.</p>
+                    <div class="pricing-card__badge" data-i18n="home.146">Fixed price</div>
+                    <h3 class="pricing-card__name">Landing Page</h3>
+                    <p class="pricing-card__desc" data-i18n="home.147">Your professional site in 48-72h at a fixed price. Real code, no templates.</p>
                     <div class="pricing-card__price">
                         <span class="pricing-currency">USD</span>
-                        <span class="pricing-amount">147</span>
-                        <span class="pricing-period">desde</span>
+                        <span class="pricing-amount">400</span>
                     </div>
                     <ul class="pricing-card__features">
-                        <li><i class="fas fa-check"></i> Diseño profesional a medida</li>
-                        <li><i class="fas fa-check"></i> Código real: Next.js + React + Tailwind</li>
-                        <li><i class="fas fa-check"></i> SEO optimizado + performance</li>
-                        <li><i class="fas fa-check"></i> Hosting incluido 1 año</li>
-                        <li><i class="fas fa-check"></i> Entrega en 24-48 horas</li>
+                        <li><span data-i18n="home.148">Professional custom design</span></li>
+                        <li><span data-i18n="home.149">Real code, ultra-fast loading</span></li>
+                        <li><span data-i18n="home.150">Optimized SEO + performance</span></li>
+                        <li><span data-i18n="home.151">.com domain and 1-year hosting</span></li>
+                        <li><span data-i18n="home.152">50% to start, 50% on approval</span></li>
                     </ul>
-                    <a href="https://ranuk12.github.io/landing-factory/" target="_blank" class="btn btn-primary pricing-card__cta">
-                        <i class="fas fa-rocket"></i> Ver demo en vivo
-                    </a>
+                    <a href="portfolio/" class="btn btn-primary pricing-card__cta">
+                        <i class="fas fa-rocket"></i> <span data-i18n="home.153">See our work</span></a>
                 </div>
 
                 <!-- PLAN 4: SaaS Custom -->
                 <div class="pricing-card pricing-card--enterprise" style="border: 1px solid rgba(255,255,255,0.1);">
                     <div class="pricing-card__badge">Full stack</div>
-                    <h3 class="pricing-card__name">Desarrollo SaaS</h3>
-                    <p class="pricing-card__desc">Producto completo de punta a punta: frontend, backend, ML, deploy. De la idea al primer cliente.</p>
+                    <h3 class="pricing-card__name" data-i18n="home.154">Apps &amp; SaaS</h3>
+                    <p class="pricing-card__desc" data-i18n="home.155">A complete web app: design, users, database, payments and launch. From idea to first client.</p>
                     <div class="pricing-card__price">
                         <span class="pricing-currency">USD</span>
-                        <span class="pricing-amount">500</span>
-                        <span class="pricing-period">desde</span>
+                        <span class="pricing-amount">1900</span>
+                        <span class="pricing-period" data-i18n="home.130">from</span>
                     </div>
                     <ul class="pricing-card__features">
-                        <li><i class="fas fa-check"></i> Arquitectura + diseño técnico</li>
-                        <li><i class="fas fa-check"></i> Frontend + Backend + DB</li>
-                        <li><i class="fas fa-check"></i> ML / IA integrada</li>
-                        <li><i class="fas fa-check"></i> Deploy + CI/CD</li>
-                        <li><i class="fas fa-check"></i> Iteraciones según feedback</li>
+                        <li><span data-i18n="home.156">Architecture + technical design</span></li>
+                        <li>Frontend + Backend + DB</li>
+                        <li><span data-i18n="home.157">Integrated ML / AI</span></li>
+                        <li>Deploy + CI/CD</li>
+                        <li><span data-i18n="home.158">Feedback-driven iterations</span></li>
                     </ul>
                     <a href="#contact" class="btn btn-outline pricing-card__cta">
-                        <i class="fas fa-code"></i> Construir mi SaaS
-                    </a>
+                        <i class="fas fa-code"></i> <span data-i18n="home.159">Build my app</span></a>
                 </div>
             </div>
             <p class="services-note">
                 <i class="fas fa-info-circle"></i>
-                Todos los precios son orientativos. Cada proyecto se cotiza según alcance.
-                <a href="#contact">Hablemos</a> y armo una propuesta a medida.
-            </p>
+                <span data-i18n="home.160">All prices are indicative. Each project is quoted by scope. <a href="#contact">Let's talk</a> and I'll put together a tailored proposal.</span></p>
         </div>
     </section>
 
@@ -1497,9 +1488,9 @@
         <div class="container">
             <div class="open-lab-header">
                 <div>
-                    <span class="open-lab-telemetry-badge"><span class="pulse-dot"></span> LIVE GITHUB TELEMETRY · 24/7 AUTO-SYNC · ZERO RATE LIMIT</span>
-                    <h2 class="section-title" data-i18n="lab.title"><span class="title-number">~/</span> Open Lab</h2>
-                    <p class="section-subtitle" data-i18n="lab.subtitle">Live snapshot of my public GitHub. Auto-refreshed every night.</p>
+                    <span class="open-lab-telemetry-badge"><span class="pulse-dot"></span> <span data-i18n="home.161">PUBLIC GITHUB DATA</span></span>
+                    <h2 class="section-title" data-i18n="lab.title"><span class="title-number">07.</span> Open Lab</h2>
+                    <p class="section-subtitle" data-i18n="lab.subtitle">Live snapshot of my public GitHub. Refreshed periodically.</p>
                 </div>
                 <a href="https://github.com/RanuK12" target="_blank" rel="noopener" class="lab-profile-link">
                     <i class="fab fa-github"></i>
@@ -1540,14 +1531,12 @@
                         <div class="python-hero-head">
                             <i class="fab fa-python python-hero-icon"></i>
                             <div class="python-hero-titles">
-                                <span class="python-hero-name">Python Stack Principal</span>
-                                <span class="python-hero-stat">77.9 MB · 88.9% del código</span>
+                                <span class="python-hero-name" data-i18n="home.162">Python Core Stack</span>
+                                <span class="python-hero-stat" data-i18n="home.163">77.9 MB · 87.4% of the code</span>
                             </div>
                             <span class="python-hero-badge">CORE ML</span>
                         </div>
-                        <p class="python-hero-desc">
-                            FastAPI · PyTorch · asyncio · WebSockets · vLLM · Scrapy · Microservicios x402
-                        </p>
+                        <p class="python-hero-desc" data-i18n="home.164">FastAPI · PyTorch · asyncio · WebSockets · vLLM · Scrapy · x402 microservices</p>
                     </div>
                     <div class="lab-langs-list" id="lab-langs-list">
                         <div class="lab-loading" data-i18n="lab.loading">Loading data…</div>
@@ -1577,7 +1566,7 @@
                             </div>
                         </div>
                         <a href="https://x.com/ranuk_dev" target="_blank" rel="noopener" class="x-follow-btn">
-                            <i class="fab fa-x-twitter"></i> <span>Seguir</span>
+                            <i class="fab fa-x-twitter"></i> <span data-i18n="home.165">Follow</span>
                         </a>
                     </div>
                     <div class="x-tweets-container" id="x-tweets-feed" tabindex="0" aria-label="Últimos tweets de @ranuk_dev">
@@ -1585,17 +1574,10 @@
                         <article class="x-tweet-card">
                             <div class="x-tweet-top">
                                 <span class="x-tweet-author"><strong>Ranuk IT Solutions</strong> · @ranuk_dev</span>
-                                <time class="x-tweet-time">Hoy</time>
                             </div>
-                            <div class="x-tweet-body">
-                                🎙️ Nuevo hito en <strong>AI Debate Arena</strong>: pipeline autónomo a 24kHz full-duplex con latencia &lt;180ms y render 9:16 directo a YouTube Shorts &amp; TikTok. Cero intervención humana. 
-                                <br><span class="x-tweet-tag">#AI #AutonomousAgents #Python</span>
-                            </div>
+                            <div class="x-tweet-body" data-i18n="home.167">🎙️ New milestone at <strong>AI Debate Arena</strong>: autonomous 24kHz full-duplex pipeline with &lt;180ms latency and 9:16 render straight to YouTube Shorts &amp; TikTok. Zero human intervention. <br/><span class="x-tweet-tag">#AI #AutonomousAgents #Python</span></div>
                             <div class="x-tweet-metrics">
-                                <span class="x-tweet-stat"><i class="fas fa-comment"></i> 14</span>
-                                <span class="x-tweet-stat"><i class="fas fa-retweet"></i> 28</span>
-                                <span class="x-tweet-stat"><i class="fas fa-heart"></i> 142</span>
-                                <a href="../debates/" class="x-view-link">Ver stream →</a>
+                                <a href="../debates/" class="x-view-link" data-i18n="home.168">Watch stream →</a>
                             </div>
                         </article>
 
@@ -1603,17 +1585,10 @@
                         <article class="x-tweet-card">
                             <div class="x-tweet-top">
                                 <span class="x-tweet-author"><strong>Ranuk IT Solutions</strong> · @ranuk_dev</span>
-                                <time class="x-tweet-time">2d</time>
                             </div>
-                            <div class="x-tweet-body">
-                                🐍 90% de nuestro stack vive en <strong>Python</strong> (77M+ bytes de código). Concurrencia real con asyncio, WebSockets zero-copy, subprocesos herméticos con FD_CLOEXEC y microservicios x402 en Base USDC. La ingeniería seria no negocia robustez.
-                                <br><span class="x-tweet-tag">#MachineLearning #Python #Web3</span>
-                            </div>
+                            <div class="x-tweet-body" data-i18n="home.169">🐍 87% of our stack lives in <strong>Python</strong> (77M+ bytes of code). Real concurrency with asyncio, zero-copy WebSockets, hermetic subprocesses with FD_CLOEXEC and x402 microservices on Base USDC. Serious engineering doesn't trade away robustness. <br/><span class="x-tweet-tag">#MachineLearning #Python #Web3</span></div>
                             <div class="x-tweet-metrics">
-                                <span class="x-tweet-stat"><i class="fas fa-comment"></i> 9</span>
-                                <span class="x-tweet-stat"><i class="fas fa-retweet"></i> 41</span>
-                                <span class="x-tweet-stat"><i class="fas fa-heart"></i> 189</span>
-                                <a href="https://x.com/ranuk_dev" target="_blank" rel="noopener" class="x-view-link">Ver en 𝕏 →</a>
+                                <a href="https://x.com/ranuk_dev" target="_blank" rel="noopener" class="x-view-link" data-i18n="home.170">View on 𝕏 →</a>
                             </div>
                         </article>
 
@@ -1621,17 +1596,10 @@
                         <article class="x-tweet-card">
                             <div class="x-tweet-top">
                                 <span class="x-tweet-author"><strong>Ranuk IT Solutions</strong> · @ranuk_dev</span>
-                                <time class="x-tweet-time">4d</time>
                             </div>
-                            <div class="x-tweet-body">
-                                🏢 De optimizar embudos de escala en <strong>Booking.com</strong> (Ámsterdam) a fundar <strong>Ranuk IT Solutions</strong>. La clave siempre fue la misma: entender la economía unitaria antes de escribir la primera línea de código.
-                                <br><span class="x-tweet-tag">#SoftwareEngineering #Startups</span>
-                            </div>
+                            <div class="x-tweet-body" data-i18n="home.171">🏢 From optimizing funnels at scale at <strong>Booking.com</strong> (Amsterdam) to founding <strong>Ranuk IT Solutions</strong>. The key was always the same: understand the unit economics before writing the first line of code. <br/><span class="x-tweet-tag">#SoftwareEngineering #Startups</span></div>
                             <div class="x-tweet-metrics">
-                                <span class="x-tweet-stat"><i class="fas fa-comment"></i> 22</span>
-                                <span class="x-tweet-stat"><i class="fas fa-retweet"></i> 53</span>
-                                <span class="x-tweet-stat"><i class="fas fa-heart"></i> 310</span>
-                                <a href="#story" class="x-view-link">Historia →</a>
+                                <a href="#story" class="x-view-link" data-i18n="home.172">Story →</a>
                             </div>
                         </article>
 
@@ -1639,23 +1607,16 @@
                         <article class="x-tweet-card">
                             <div class="x-tweet-top">
                                 <span class="x-tweet-author"><strong>Ranuk IT Solutions</strong> · @ranuk_dev</span>
-                                <time class="x-tweet-time">6d</time>
                             </div>
-                            <div class="x-tweet-body">
-                                🌍 Vivir y programar entre los Alpes Dolomitas, Barcelona y Argentina te cambia la perspectiva. La tecnología existe para darnos libertad de crear y movernos. Próximo capítulo: cine aéreo y cartografía visual con <strong>Ranuk Orbit</strong>. 🛸✨
-                                <br><span class="x-tweet-tag">#DigitalNomad #FPV #RanukOrbit</span>
-                            </div>
+                            <div class="x-tweet-body" data-i18n="home.173">🌍 Living and coding between the Dolomites, Barcelona and Argentina changes your perspective. Technology exists to give us freedom to create and move. Next chapter: aerial film and visual cartography with <strong>Ranuk Orbit</strong>. 🛸✨ <br/><span class="x-tweet-tag">#DigitalNomad #FPV #RanukOrbit</span></div>
                             <div class="x-tweet-metrics">
-                                <span class="x-tweet-stat"><i class="fas fa-comment"></i> 18</span>
-                                <span class="x-tweet-stat"><i class="fas fa-retweet"></i> 37</span>
-                                <span class="x-tweet-stat"><i class="fas fa-heart"></i> 265</span>
-                                <a href="https://x.com/ranuk_dev" target="_blank" rel="noopener" class="x-view-link">Seguir hilo →</a>
+                                <a href="https://x.com/ranuk_dev" target="_blank" rel="noopener" class="x-view-link" data-i18n="home.174">Follow thread →</a>
                             </div>
                         </article>
                     </div>
                 </div>
             </div>
-            <p class="lab-footnote" id="lab-footnote" data-i18n="lab.footnote">Data served from <code>data/github.json</code> · regenerated nightly by GitHub Actions.</p>
+            <p class="lab-footnote" id="lab-footnote" data-i18n="lab.footnote">Data served from <code>data/github.json</code> · regenerated with GitHub Actions.</p>
         </div>
     </section>
     <!-- ============ ACCESSIBILITY AUDITS ============ -->
@@ -1664,18 +1625,16 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="skills" class="section skills">
         <div class="container">
-            <h2 class="section-title" data-i18n="skills.title"><span class="title-number">02.</span> Stack & architecture</h2>
-            <p class="section-subtitle">
-                Arquitectura de grado de producción. Desde pipelines de Machine Learning a gran escala hasta microservicios de baja latencia.
-            </p>
+            <h2 class="section-title" data-i18n="skills.title"><span class="title-number">08.</span> Stack & architecture</h2>
+            <p class="section-subtitle" data-i18n="home.175">Production-grade architecture. From large-scale Machine Learning pipelines to low-latency microservices.</p>
 
             <!-- Filter Bar -->
             <div class="radar-filter-bar" id="tech-radar-matrix">
-                <button class="radar-filter-btn active" data-filter="all">⚡ All Stacks</button>
-                <button class="radar-filter-btn" data-filter="ai">🤖 AI &amp; Machine Learning</button>
-                <button class="radar-filter-btn" data-filter="backend">⚙️ High-Performance Backend</button>
-                <button class="radar-filter-btn" data-filter="data">📊 Data &amp; Vector Infra</button>
-                <button class="radar-filter-btn" data-filter="cloud">☁️ Cloud, MLOps &amp; ADA</button>
+                <button class="radar-filter-btn active" data-filter="all" data-i18n="home.176">⚡ All Stacks</button>
+                <button class="radar-filter-btn" data-filter="ai" data-i18n="home.177">🤖 AI &amp; Machine Learning</button>
+                <button class="radar-filter-btn" data-filter="backend" data-i18n="home.178">⚙️ High-Performance Backend</button>
+                <button class="radar-filter-btn" data-filter="data" data-i18n="home.179">📊 Data &amp; Vector Infra</button>
+                <button class="radar-filter-btn" data-filter="cloud" data-i18n="home.180">☁️ Cloud, MLOps &amp; ADA</button>
                 <button class="radar-filter-btn" data-filter="agents" data-i18n="radar.f_agents">🤖 Agents & Automation</button>
                 <button class="radar-filter-btn" data-filter="frontend" data-i18n="radar.f_frontend">🧊 Product & 3D Web</button>
             </div>
@@ -1800,7 +1759,7 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="ml-lab" class="section ml-lab">
         <div class="container">
-            <h2 class="section-title" data-i18n="mllab.title"><span class="title-number">06.</span> ML Playground</h2>
+            <h2 class="section-title" data-i18n="mllab.title"><span class="title-number">09.</span> ML Playground</h2>
             <p class="section-subtitle" data-i18n="mllab.subtitle">Train a neural network right in your browser. Place points of two classes and watch the model learn the decision boundary in real time.</p>
             <div class="ml-container">
                 <div class="ml-canvas-wrapper">
@@ -1812,25 +1771,23 @@
                         <label data-i18n="mllab.class">Current Class:</label>
                         <div class="class-selector">
                             <button class="class-btn active" data-class="0" style="--class-color: #64ffda">
-                                <span class="class-dot" style="background: #64ffda"></span> Class A
-                            </button>
+                                <span class="class-dot" style="background: #64ffda"></span> <span data-i18n="home.181">Class A</span></button>
                             <button class="class-btn" data-class="1" style="--class-color: #f97316">
-                                <span class="class-dot" style="background: #f97316"></span> Class B
-                            </button>
+                                <span class="class-dot" style="background: #f97316"></span> <span data-i18n="home.182">Class B</span></button>
                         </div>
                     </div>
                     <div class="ml-control-group">
-                        <label data-i18n="mllab.lr">Learning Rate:</label>
+                        <label for="learning-rate" data-i18n="mllab.lr">Learning Rate:</label>
                         <input type="range" id="learning-rate" min="0.01" max="1" step="0.01" value="0.1">
                         <span id="lr-value">0.10</span>
                     </div>
                     <div class="ml-control-group">
-                        <label data-i18n="mllab.epochs">Epochs:</label>
+                        <label for="epochs" data-i18n="mllab.epochs">Epochs:</label>
                         <input type="range" id="epochs" min="10" max="500" step="10" value="100">
                         <span id="epochs-value">100</span>
                     </div>
                     <div class="ml-control-group">
-                        <label data-i18n="mllab.neurons">Hidden Neurons:</label>
+                        <label for="hidden-neurons" data-i18n="mllab.neurons">Hidden Neurons:</label>
                         <input type="range" id="hidden-neurons" min="2" max="16" step="1" value="8">
                         <span id="neurons-value">8</span>
                     </div>
@@ -1859,27 +1816,23 @@
             <div class="telemetry-dashboard">
                 <div class="telemetry-header">
                     <div class="telemetry-title">
-                        <span class="telemetry-dot"></span> LIVE INFERENCE &amp; TELEMETRY BENCHMARK
-                    </div>
-                    <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--refresh-muted)">
-                        Standard: Booking.com MLOps SLA
-                    </div>
+                        <span class="telemetry-dot"></span> <span data-i18n="home.183">SIMULATION · SAMPLE VALUES</span></div>
                 </div>
                 <div class="telemetry-grid">
                     <div class="telemetry-metric">
-                        <span class="telemetry-label">Avg Latency</span>
+                        <span class="telemetry-label" data-i18n="home.184">Avg Latency</span>
                         <span class="telemetry-val" id="telemetry-latency">11.4 ms</span>
                     </div>
                     <div class="telemetry-metric">
-                        <span class="telemetry-label">Throughput</span>
+                        <span class="telemetry-label" data-i18n="home.185">Throughput</span>
                         <span class="telemetry-val" id="telemetry-throughput">1,540 req/s</span>
                     </div>
                     <div class="telemetry-metric">
-                        <span class="telemetry-label">VRAM / Mem</span>
+                        <span class="telemetry-label" data-i18n="home.186">VRAM / Mem</span>
                         <span class="telemetry-val" id="telemetry-memory">1.84 GB</span>
                     </div>
                     <div class="telemetry-metric">
-                        <span class="telemetry-label">Model Accuracy</span>
+                        <span class="telemetry-label" data-i18n="home.187">Model Accuracy</span>
                         <span class="telemetry-val" id="telemetry-accuracy">99.4%</span>
                     </div>
                 </div>
@@ -1891,7 +1844,7 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="certifications" class="section certifications">
         <div class="container">
-            <h2 class="section-title" data-i18n="certs.title"><span class="title-number">07.</span> Certifications</h2>
+            <h2 class="section-title" data-i18n="certs.title"><span class="title-number">10.</span> Certifications</h2>
             <div class="certs-grid">
                 <div class="cert-card" data-aos="fade-up">
                     <div class="cert-icon"><i class="fab fa-microsoft"></i></div>
@@ -1960,7 +1913,7 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="voices" class="section voices">
         <div class="container">
-            <h2 class="section-title voices-title" data-i18n="voices.title"><span class="title-number">05.</span> Voices</h2>
+            <h2 class="section-title voices-title" data-i18n="voices.title"><span class="title-number">11.</span> Voices</h2>
             <p class="section-subtitle" data-i18n="voices.subtitle">What people who worked with me have to say.</p>
             <div class="voices-grid">
                 <!-- TESTIMONIO 1 — Delfina Bugliotti (LinkedIn, real) -->
@@ -2028,7 +1981,7 @@
                                 <div class="book-cover-eyebrow">Emilio Ranúcoli</div>
                                 <div class="book-cover-title">Y&nbsp;así voy<br>tejiendo<br>mi&nbsp;camino</div>
                                 <div class="book-cover-thread"></div>
-                                <div class="book-cover-foot">memoir · 2025</div>
+                                <div class="book-cover-foot" data-i18n="home.188">memoir · 2025</div>
                             </div>
                         </div>
                         <div class="book-spine"></div>
@@ -2037,8 +1990,8 @@
                 </div>
                 <!-- Sinopsis + CTAs -->
                 <div class="book-content">
-                    <span class="book-eyebrow" data-i18n="book.eyebrow"><i class="fas fa-feather-alt"></i> <span>The book · 2024</span></span>
-                    <h2 class="section-title book-title" data-i18n="book.title"><span class="title-number">08.</span> The Book</h2>
+                    <span class="book-eyebrow" data-i18n="book.eyebrow"><i class="fas fa-feather-alt"></i> <span>The book · 2025</span></span>
+                    <h2 class="section-title book-title" data-i18n="book.title"><span class="title-number">12.</span> The Book</h2>
                     <h3 class="book-headline" data-i18n="book.headline">A short memoir about <em>crossing oceans</em> and starting from scratch — three times.</h3>
                     <p class="book-synopsis" data-i18n="book.synopsis">Four countries, three languages, a life that took shape between Córdoba, northern Italy, the Netherlands and Spain. Conversations, small defeats, people who left a mark. If you liked the rest of this site, this book is the version without technology.</p>
                     <div class="book-actions">
@@ -2055,7 +2008,7 @@
     <div class="section-rule" aria-hidden="true"></div>
     <section id="contact" class="section contact">
         <div class="container">
-            <h2 class="section-title" data-i18n="contact.title"><span class="title-number">09.</span> Get In Touch</h2>
+            <h2 class="section-title" data-i18n="contact.title"><span class="title-number">13.</span> Get In Touch</h2>
             <div class="contact-grid">
                 <div class="contact-text">
                     <p data-i18n="contact.text">Project, job, or just to say hi — my inbox is always open. I read every message and reply personally.</p>
@@ -2119,6 +2072,7 @@
                 <div class="footer-brand">
                     <img src="../assets/brand/ranuk-it-emblem-round-256.png" alt="Ranuk IT Solutions" class="footer-badge" width="48" height="48" loading="lazy" fetchpriority="low" style="border-radius: 50%; box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);">
                 </div>
+                <canvas id="finale" aria-hidden="true"></canvas>
                 <div class="footer-social">
                     <a href="https://github.com/RanuK12" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://linkedin.com/in/emilio-ranucoli" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
@@ -2128,20 +2082,12 @@
                     <span data-i18n="footer.designed">Designed & Built by</span>
                     <a href="https://github.com/RanuK12" target="_blank" rel="noopener">Emilio Ranucoli</a>
                 </p>
-                <p class="footer-copy">
-                    &copy; 2026 Emilio Ranucoli · Ranuk IT Solutions ·
-                    <a href="projects/shiftpos/" style="color:var(--accent); text-decoration:none; font-size:0.8rem;" data-i18n="footer.shiftpos">ShiftPOS Case Study</a> ·
-                    <a href="ranuk-it/trading-bots/" style="color:var(--text-muted); text-decoration:none; font-size:0.8rem;">Trading Bots</a> ·
-                    <a href="portfolio/" style="color:var(--text-muted); text-decoration:none; font-size:0.8rem;">Portfolio $400</a> ·
-                    <a href="../privacy/" style="color:var(--text-muted); text-decoration:none; font-size:0.8rem;" data-i18n="footer.privacy">Privacy Policy</a> ·
-                    <a href="../terms/" style="color:var(--text-muted); text-decoration:none; font-size:0.8rem;" data-i18n="footer.terms">Terms of Service</a> ·
-                    <a href="analytics/" style="color:var(--text-muted); text-decoration:none; font-family:var(--font-mono); font-size:0.75rem;"><i class="fas fa-chart-line"></i> Analytics</a>
-                </p>
+                <p class="footer-copy"><span data-i18n="home.189">© 2026 Emilio Ranucoli. All rights reserved.</span> · <a href="analytics/" style="color:var(--text-muted); text-decoration:none; font-family:var(--font-mono); font-size:0.75rem;"><i class="fas fa-chart-line"></i> Analytics</a> · <a href="projects/shiftpos/" style="color:var(--accent); text-decoration:none; font-size:0.8rem;" data-i18n="footer.shiftpos">ShiftPOS Case Study</a> · <a href="ranuk-it/trading-bots/" style="color:var(--text-muted); text-decoration:none; font-size:0.8rem;">Trading Bots</a> · <a href="portfolio/" style="color:var(--text-muted); text-decoration:none; font-size:0.8rem;">Portfolio $400</a> · <a href="../privacy/" style="color:var(--text-muted); text-decoration:none; font-size:0.8rem;" data-i18n="footer.privacy">Privacy Policy</a> · <a href="../terms/" style="color:var(--text-muted); text-decoration:none; font-size:0.8rem;" data-i18n="footer.terms">Terms of Service</a></p>
             </div>
         </div>
     </footer>
     <!-- Ranuk Voice Closer (NVIDIA PersonaPlex 7B Full-Duplex AI Specialist Widget) -->
-    <script src="../assets/ranuk-voice-widget.js" defer></script>
+    <script src="../assets/ranuk-voice-widget.js?v=5ad19c67" defer></script>
     <!-- Ranuk Analytics & Traffic Counter -->
     <script src="../js/ranuk-analytics.js" defer></script>
     <script src="../js/webmcp.js" defer></script>

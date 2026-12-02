@@ -1912,14 +1912,8 @@
                 </div>
             </form>
 
-            <div class="stripe-divider">or Instant Express Checkout</div>
-
-            <a id="stripeDirectLink" href="https://buy.stripe.com/test_placeholder" target="_blank" rel="noopener" class="btn-direct-checkout">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697.545 12.879.545c-4.257 0-7.226 2.123-7.226 5.922 0 4.887 6.438 4.298 6.438 6.559 0 .993-.858 1.487-2.31 1.487-2.443 0-5.378-1.144-7.142-2.128l-.924 5.578c2.02.978 5.093 1.572 8.01 1.572 4.417 0 7.425-2.08 7.425-6.071 0-5.234-6.643-4.475-6.643-6.858z"/></svg>
-                <span>Stripe Instant Checkout / x402 Micropayment</span>
-            </a>
             <p id="modalFeedback" style="display:none;color:var(--emerald);margin-top:12px;font-weight:700;font-size:0.86rem;text-align:center;">
-                ✓ Request received! An enterprise engineer will contact you within 2 hours.
+                Your email app is opening with the request. Send it and we will reply personally.
             </p>
         </div>
     </div>
@@ -2658,6 +2652,9 @@
 
         function handleModalSubmit(e) {
             e.preventDefault();
+            const v = (id) => document.getElementById(id).value;
+            location.href = 'mailto:emilio@ranuk.dev?subject=' + encodeURIComponent('AI Debate Studio · ' + v('modalTierSelect')) +
+                '&body=' + encodeURIComponent(`${v('modalCompany')}\n${v('modalEmail')}\n\n${v('modalNotes')}`);
             document.getElementById('modalFeedback').style.display = 'block';
             setTimeout(() => {
                 closeModal();

@@ -92,6 +92,10 @@
             this.follower.classList.add('cursor-visible');
         }
 
+        // Sobre el film (y fuera de un control) el anillo se vuelve { }
+        var onFilm = !!(e.target.closest && e.target.closest('[data-cursor-film]') && !e.target.closest(HOVER_TARGETS));
+        this.follower.classList.toggle('on-film', onFilm);
+
         this.quickDotX(e.clientX);
         this.quickDotY(e.clientY);
         this.quickRingX(e.clientX);

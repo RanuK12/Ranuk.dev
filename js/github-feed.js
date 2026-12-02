@@ -108,7 +108,7 @@
     }
 
     // Update hero stat if present
-    const heroRepoStat = document.querySelector('.hero-stats [data-target="85"]');
+    const heroRepoStat = document.getElementById('hero-repos');
     if (heroRepoStat && stats.public_repos) {
       heroRepoStat.setAttribute('data-target', stats.public_repos);
       heroRepoStat.textContent = stats.public_repos;
@@ -215,7 +215,7 @@
   async function load() {
     try {
       // Fetch with origin validation and explicit CORS
-      const res = await fetch('data/github.json', {
+      const res = await fetch('/data/github.json', {
         cache: 'no-cache',
         credentials: 'same-origin'
       });

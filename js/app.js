@@ -56,7 +56,7 @@
             const btnOriginalHTML = submitBtn?.innerHTML;
             if (submitBtn) {
                 submitBtn.disabled = true;
-                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando…';
+                submitBtn.innerHTML = `<i class="fas fa-spinner fa-spin"></i> ${window.i18n.get('form.sending')}`;
             }
 
             try {
@@ -70,8 +70,8 @@
                     form.innerHTML = `
                         <div class="form-success">
                             <i class="fas fa-check-circle"></i>
-                            <h3>¡Mensaje enviado!</h3>
-                            <p>Te respondo personalmente en menos de 24h.</p>
+                            <h3>${window.i18n.get('form.sent')}</h3>
+                            <p>${window.i18n.get('form.reply')}</p>
                         </div>`;
                 } else {
                     throw new Error('Form submission failed');
@@ -201,36 +201,15 @@
         });
     }
 
+    // El sitio tiene un solo tema: oscuro.
     function initTheme() {
-        const stored = localStorage.getItem('ranuk-theme');
-        let theme = stored || 'dark';
-        document.documentElement.setAttribute('data-theme', theme);
-        const btn = document.getElementById('theme-toggle');
-        if (btn) {
-            btn.innerHTML = theme === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
-        }
-    }
-
-    function toggleTheme() {
-        const current = document.documentElement.getAttribute('data-theme');
-        const next = current === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
-        localStorage.setItem('ranuk-theme', next);
-        const btn = document.getElementById('theme-toggle');
-        if (btn) {
-            btn.innerHTML = next === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
-        }
+        document.documentElement.setAttribute('data-theme', 'dark');
     }
 
     // ---- Initialize everything on DOM ready ----
     function init() {
         initTheme();
 
-        // Theme toggle button listener
-        const themeBtn = document.getElementById('theme-toggle');
-        if (themeBtn) {
-            themeBtn.addEventListener('click', toggleTheme);
-        }
         hidePreloader();
 
         // i18n
