@@ -56,11 +56,11 @@ const META = {
   },
   'ranuk-it/ada/index.html': {
     es: ['Auditoría ADA/WCAG 2.1 AA | Ranuk IT Solutions',
-         'Auditoría ADA y WCAG 2.1 AA para sitios web: escaneo gratis con axe-core, pruebas con NVDA y JAWS, informe priorizado y remediación. Desde USD 800.'],
+         'Auditoría ADA y WCAG 2.1 AA para sitios web: escaneo gratis con axe-core, pruebas con NVDA y JAWS, informe priorizado y remediación. Informe desde USD 9, corrección por USD 199.'],
     en: ['ADA / WCAG 2.1 AA Accessibility Audit | Ranuk IT Solutions',
-         'ADA and WCAG 2.1 AA audits for websites: free axe-core scan, NVDA and JAWS testing, prioritized report and remediation. From USD 800.'],
+         'ADA and WCAG 2.1 AA audits for websites: free axe-core scan, NVDA and JAWS testing, prioritized report and remediation. Report from USD 9, fixes for USD 199.'],
     it: ['Audit di Accessibilità ADA / WCAG 2.1 AA | Ranuk IT Solutions',
-         'Audit ADA e WCAG 2.1 AA per siti web: scansione gratuita con axe-core, test con NVDA e JAWS, report prioritizzato e correzioni. Da 800 USD.'],
+         'Audit ADA e WCAG 2.1 AA per siti web: scansione gratuita con axe-core, test con NVDA e JAWS, report prioritizzato e correzioni. Report da 9 USD, correzioni a 199 USD.'],
   },
 };
 
@@ -109,7 +109,7 @@ const ASSET = /^(css|js|assets|data|vendor)\/|\.(css|js|mjs|png|jpe?g|svg|webp|g
 const isAsset = (path) => ASSET.test(path.split('?')[0].replace(/^(\.\.\/)+/, ''));
 
 function reroot(html) {
-  return html.replace(/\b(href|src|content)="((?!https?:|\/\/|\/|#|mailto:|tel:|data:)[^"]+)"/g,
+  return html.replace(/\b(href|src|content|poster|srcset)="((?!https?:|\/\/|\/|#|mailto:|tel:|data:)[^"]+)"/g,
     (m, attr, path) => isAsset(path) ? `${attr}="../${path}"` : m);
 }
 
