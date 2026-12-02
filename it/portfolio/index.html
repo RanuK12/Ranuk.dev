@@ -7,7 +7,7 @@
     <title>Landing Page Professionale su Misura in 48–72h ($400 USD) — Senza WordPress | Ranuk IT</title>
     <meta name="description" content="Landing page veloci in codice nativo per aziende a $400 USD in 48–72h. Niente WordPress lento, Lighthouse 95+, lavoro diretto con ingegnere ex Booking.com e Accenture.">
     <meta name="keywords" content="portfolio web, landing pages 400 usd, crear pagina web profesional, hacedor web, desarrollo web freelance, disenador de landing pages, sitios web rapidos, diseno web empresas, diseno web pymes, react, html5, seo optimizado">
-    
+
     <!-- OpenGraph & Twitter -->
     <meta property="og:title" content="Landing Page Professionale su Misura in 48–72h ($400 USD) — Senza WordPress | Ranuk IT">
     <meta property="og:description" content="Landing page veloci in codice nativo per aziende a $400 USD in 48–72h. Niente WordPress lento, Lighthouse 95+, lavoro diretto con ingegnere ex Booking.com e Accenture.">
@@ -72,7 +72,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <style>
         :root {
             --bg: #07090e;
@@ -536,6 +536,13 @@
         .shiftpos-metrics span{background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);color:#6ee7b7;font-family:'JetBrains Mono',monospace;font-size:.75rem;padding:5px 10px;border-radius:999px;font-weight:600}
         .shiftpos-shot{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 40px rgba(0,0,0,.5)}
         .shiftpos-shot img{width:100%;height:auto;display:block}
+        #notarobot,#bahay{scroll-margin-top:110px}
+        @media(max-width:868px){.nav-links a:not(.cta-btn){display:none}.nav-links .cta-btn span{display:none}}
+        .client-gallery{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr) .42fr;gap:14px}
+        .client-gallery a{display:block;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+        .client-gallery img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block}
+        .client-gallery .client-mobile img{aspect-ratio:auto}
+        @media(max-width:860px){.client-gallery{grid-template-columns:1fr 1fr}.client-gallery .client-mobile{max-height:260px}}
         .faq-section{margin:60px 0;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:36px}
         .faq-section h2{font-size:1.7rem;margin-bottom:20px;color:#fff}
         .faq-item{border-top:1px solid var(--border);padding:16px 0}
@@ -575,7 +582,7 @@
     </header>
 
     <main class="container">
-        
+
         <!-- Hero Section -->
         <section class="hero">
             <div class="badge">
@@ -654,53 +661,41 @@
                 </a>
             </article>
 
-            <div class="portfolio-grid">
-                
-                <!-- Project 1: NOT A ROBOT -->
-                <div class="project-card">
-                    <div class="card-header">
-                        <span class="card-tag">Productora Audiovisual · Barcelona</span>
-                        <h3 class="card-title">NOT A ROBOT</h3>
-                        <p class="card-desc">
-                            Sitio web corporativo de alta gama para productora internacional en Poblenou (Barcelona). Integración de streaming de video, tipografías personalizadas, Google Tag Manager y enlace directo a WhatsApp.
-                        </p>
-                        <div class="tech-stack">
-                            <span class="tech-pill">HTML5</span>
-                            <span class="tech-pill">CSS3 Puro</span>
-                            <span class="tech-pill">Vanilla JS</span>
-                            <span class="tech-pill">GTM / GA4</span>
-                        </div>
-                    </div>
-                    <div class="card-footer">
-                        <span class="metric-chip">100% Producción</span>
-                        <a href="https://notarobot.es/" target="_blank" rel="noopener" class="live-link">
-                            Visitar notarobot.es <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
+            <article class="shiftpos-featured" id="notarobot">
+                <div>
+                    <span class="card-tag" data-i18n="clients.nar_tag">Produzione audiovisiva · Barcellona</span>
+                    <h3 class="card-title" style="font-size:1.65rem;">NOT A ROBOT</h3>
+                    <p class="card-desc" data-i18n="clients.nar_desc">Sito di una casa di produzione internazionale a Poblenou: noleggio dello Studio A (92 m²) e dello Studio B (14 m²), pagine di streaming, podcast e produzione, in spagnolo e inglese, con misurazione Google e SEO per la Spagna.</p>
+                    <div class="shiftpos-metrics"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GA4 / GTM</span><span>Schema.org</span></div>
+                    <a href="https://notarobot.es/" target="_blank" rel="noopener" class="cta-btn" data-i18n="clients.nar_cta">Visita notarobot.es →</a>
                 </div>
+                <div class="shiftpos-shot"><video src="../../assets/clients/notarobot/promo.mp4" poster="../../assets/clients/notarobot/alquiler.webp" controls muted playsinline loop preload="none" width="1280" height="720" aria-label="NOT A ROBOT: video" style="width:100%;height:auto;display:block;"></video></div>
+                <div class="client-gallery">
+                    <a href="../../assets/clients/notarobot/alquiler.webp" target="_blank" rel="noopener"><img src="../../assets/clients/notarobot/alquiler.webp" alt="NOT A ROBOT: alquiler" loading="lazy" width="1200" height="750"></a>
+                    <a href="../../assets/clients/notarobot/estudios.webp" target="_blank" rel="noopener"><img src="../../assets/clients/notarobot/estudios.webp" alt="NOT A ROBOT: estudios" loading="lazy" width="1200" height="750"></a>
+                    <a href="../../assets/clients/notarobot/podcast.webp" target="_blank" rel="noopener"><img src="../../assets/clients/notarobot/podcast.webp" alt="NOT A ROBOT: podcast" loading="lazy" width="1200" height="750"></a>
+                    <a class="client-mobile" href="../../assets/clients/notarobot/movil.webp" target="_blank" rel="noopener"><img src="../../assets/clients/notarobot/movil.webp" alt="NOT A ROBOT: mobile" loading="lazy" width="500" height="1082"></a>
+                </div>
+            </article>
 
-                <!-- Project 2: Bahay Design -->
-                <div class="project-card">
-                    <div class="card-header">
-                        <span class="card-tag">Estudio de Arquitectura & Interiorismo</span>
-                        <h3 class="card-title">Bahay Design</h3>
-                        <p class="card-desc">
-                            Portal minimalista y elegante para estudio de diseño de interiores. Showcase visual de proyectos, estética editorial de lujo con fuentes Lora y Marmelad, y estructura modular orientada a conversiones.
-                        </p>
-                        <div class="tech-stack">
-                            <span class="tech-pill">Responsive Design</span>
-                            <span class="tech-pill">CSS Grid</span>
-                            <span class="tech-pill">Typography</span>
-                            <span class="tech-pill">GitHub Pages</span>
-                        </div>
-                    </div>
-                    <div class="card-footer">
-                        <span class="metric-chip">Diseño Editorial</span>
-                        <a href="https://github.com/RanuK12/Bahay_Web_tmp" target="_blank" rel="noopener" class="live-link">
-                            Ver Repositorio & Código <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
+            <article class="shiftpos-featured" id="bahay">
+                <div>
+                    <span class="card-tag" data-i18n="clients.bahay_tag">Architettura e interni · Italia</span>
+                    <h3 class="card-title" style="font-size:1.65rem;">Bahay Design</h3>
+                    <p class="card-desc" data-i18n="clients.bahay_desc">Sito dello studio di architettura e interior design di Cristina Cocco, a Vicenza: galleria di progetti, sei pagine di servizi, eventi e news, con un design di archi e colori tenui costruito attorno al marchio.</p>
+                    <div class="shiftpos-metrics"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div>
+                    <a href="https://bahaydesign.it/" target="_blank" rel="noopener" class="cta-btn" data-i18n="clients.bahay_cta">Visita bahaydesign.it →</a>
                 </div>
+                <div class="shiftpos-shot"><video src="../../assets/clients/bahay/promo.mp4" poster="../../assets/clients/bahay/progetti.webp" controls muted playsinline loop preload="none" width="1280" height="720" aria-label="Bahay Design: video" style="width:100%;height:auto;display:block;"></video></div>
+                <div class="client-gallery">
+                    <a href="../../assets/clients/bahay/progetti.webp" target="_blank" rel="noopener"><img src="../../assets/clients/bahay/progetti.webp" alt="Bahay Design: progetti" loading="lazy" width="1200" height="750"></a>
+                    <a href="../../assets/clients/bahay/casa-ea.webp" target="_blank" rel="noopener"><img src="../../assets/clients/bahay/casa-ea.webp" alt="Bahay Design: casa-ea" loading="lazy" width="1200" height="750"></a>
+                    <a href="../../assets/clients/bahay/servizi.webp" target="_blank" rel="noopener"><img src="../../assets/clients/bahay/servizi.webp" alt="Bahay Design: servizi" loading="lazy" width="1200" height="750"></a>
+                    <a class="client-mobile" href="../../assets/clients/bahay/movil.webp" target="_blank" rel="noopener"><img src="../../assets/clients/bahay/movil.webp" alt="Bahay Design: mobile" loading="lazy" width="500" height="1082"></a>
+                </div>
+            </article>
+
+            <div class="portfolio-grid">
 
                 <!-- Project 3: Flight Alert Public -->
                 <div class="project-card">
@@ -842,7 +837,7 @@
         </div>
     </footer>
 
-    <script src="../../js/i18n.js?v=bc4a810c" defer></script>
+    <script src="../../js/i18n.js?v=b56212b9" defer></script>
     <script>document.addEventListener('DOMContentLoaded',function(){if(window.i18n&&typeof window.i18n.init==='function')window.i18n.init();});</script>
     <script defer src="../../js/ranuk-analytics.js"></script>
 </body>
