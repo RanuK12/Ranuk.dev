@@ -1,17 +1,12 @@
 #!/usr/bin/env node
 /**
- * Genera las versiones /en/ y /it/ del sitio y regenera sitemap.xml.
- *
- * El sitio ya declaraba <link rel="alternate" hreflang="en" href="https://ranuk.dev/en/">, pero esas
- * URLs devolvian 404: el idioma vivia solo en localStorage, asi que para Google habia una sola pagina
- * en espanol y tres alternates rotos. Esto crea las paginas de verdad — mismo HTML, <html lang> propio,
- * canonical propio y rutas relativas corregidas — para que cada idioma compita por su busqueda.
- *
- * El contenido lo sigue pintando js/i18n.js en el cliente a partir de document.documentElement.lang.
+ * Genera las versiones /en/ y /it/ del sitio con PRE-RENDERIZADO ESTÁTICO COMPLETO de i18n
+ * (title, meta description, H1, todo el body con data-i18n, placeholders, lang-btn activo,
+ * JSON-LD localizado, canonical, hreflang) y regenera sitemap.xml.
  *
  * Uso: node scripts/build-i18n-pages.mjs
  */
-import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -20,97 +15,204 @@ const SITE = 'https://ranuk.dev';
 const LANGS = ['en', 'it'];          // 'es' es la raiz del sitio
 const ALL = ['es', ...LANGS];
 
-/** Paginas fuente. `path` es la URL relativa a la raiz (tambien la ruta en disco). */
+/** Paginas fuente multi-idioma. `path` es la ruta en disco relativa a la raiz. */
 const PAGES = [
   { path: 'index.html', url: '', priority: '1.0' },
   { path: 'ranuk-it/index.html', url: 'ranuk-it/', priority: '0.9' },
   { path: 'ranuk-it/trading-bots/index.html', url: 'ranuk-it/trading-bots/', priority: '0.8' },
-  { path: 'ranuk-it/ada/index.html', url: 'ranuk-it/ada/', priority: '0.8' },
+  { path: 'ranuk-it/ada/index.html', url: 'ranuk-it/ada/', priority: '0.9' },
+  { path: 'portfolio/index.html', url: 'portfolio/', priority: '0.9' },
+  { path: 'projects/shiftpos/index.html', url: 'projects/shiftpos/', priority: '0.9' },
 ];
 
-/** <title> y meta description por pagina e idioma. Lo que Google muestra en el resultado. */
+/** Paginas standalone (sin prefijo /en/ ni /it/). */
+const STANDALONE = [
+  { url: 'debates/', priority: '0.9' },
+  { url: 'closer/', priority: '0.9' },
+  { url: 'arena/', priority: '0.9' },
+  { url: 'privacy/', priority: '0.5' },
+  { url: 'terms/', priority: '0.5' },
+];
+
+/** <title> y meta description por pagina e idioma (Batch 1 SEO Factory optimizado). */
 const META = {
   'index.html': {
     es: ['Emilio Ranucoli — Desarrollo Web, Agentes de IA & Software a Medida | Ranuk IT Solutions',
-         'Desarrollador Full-Stack y ML Engineer (ex Booking.com y Accenture). Landing pages de alto impacto por $400 USD en 48h, agentes de voz IA a 180ms y desarrollo de software a medida. Calidad premium directa.'],
-    en: ['Emilio Ranucoli — Web Development, Voice AI Agents & Custom Software | Ranuk IT Solutions',
-         'Full-Stack Developer & ML Engineer (ex Booking.com, Accenture). High-converting landing pages ($400 USD / 48h), 180ms Voice AI Agents and custom enterprise software. Direct senior engineering.'],
-    it: ['Emilio Ranucoli — Sviluppo Web, Agenti IA Vocali & Software su Misura | Ranuk IT Solutions',
-         'Sviluppatore Full-Stack & ML Engineer (ex Booking.com, Accenture). Landing page ad alta conversione da $400 USD in 48h, agenti vocali IA a 180ms e software su misura.'],
+         'Desarrollador Full-Stack y ML Engineer (ex Booking.com y Accenture). Landing pages de alto impacto por $400 USD en 48–72h, agentes de voz IA a 180ms y software a medida.'],
+    en: ['Emilio Ranucoli — Senior Python, ML Engineer & Custom Software | Ranuk IT Solutions',
+         'Full-Stack Developer & ML Engineer (ex Booking.com & Accenture). Fast custom landing pages ($400 USD / 48–72h), 180ms Voice AI Agents, and mission-critical software.'],
+    it: ['Emilio Ranucoli — Sviluppatore Python, ML Engineer & Software su Misura | Ranuk IT',
+         'Full-Stack Developer e ML Engineer (ex Booking.com e Accenture Roma). Landing page da $400 USD in 48–72h, agenti vocali IA a 180ms e software su misura per PMI.'],
   },
   'ranuk-it/index.html': {
-    es: ['Ranuk IT Solutions — Software a medida, ML y automatización',
-         'Software a medida, machine learning aplicado y agentes de IA para pymes. Trabajás directo con el ingeniero que escribe el código: ex Booking.com y Accenture.'],
-    en: ['Ranuk IT Solutions — Custom Software, ML & AI Automation',
-         'Custom software, applied machine learning and AI agents for SMEs. Work directly with the engineer who writes the code: ex Booking.com and Accenture.'],
-    it: ['Ranuk IT Solutions — Software su misura, ML e automazione',
-         'Software su misura, machine learning applicato e agenti IA per PMI. Lavori direttamente con l\'ingegnere che scrive il codice: ex Booking.com e Accenture.'],
+    es: ['Ranuk IT Solutions — Software a Medida, Python y Machine Learning para Pymes',
+         'Software a medida, Machine Learning aplicado y agentes de IA para pymes. Trabajás directo con el ingeniero que escribe el código: ex Booking.com y Accenture.'],
+    en: ['Boutique Python, Machine Learning & Custom Software Studio | Ranuk IT Solutions',
+         'Work directly with a senior Python & ML Engineer (ex Booking.com & Accenture). Custom software, applied ML, AI voice agents and legacy modernization — 100% code ownership.'],
+    it: ['Sviluppo Software su Misura, Python e Machine Learning per PMI | Ranuk IT',
+         'Sviluppo software su misura, Machine Learning applicato e agenti IA per PMI. Lavori direttamente con un ingegnere ex Booking.com e Accenture (Roma): codice proprietario, zero intermediari.'],
   },
   'ranuk-it/trading-bots/index.html': {
-    es: ['Trading Bots Automatizados — Operá 24/7 sin emociones | Ranuk IT',
-         'Bots de trading a medida en Python con Backtrader y ccxt: backtesting con datos reales, paper trading y ejecución 24/7. El código es tuyo.'],
-    en: ['Automated Trading Bots — Trade 24/7 without emotions | Ranuk IT',
-         'Custom trading bots in Python with Backtrader and ccxt: backtesting on real data, paper trading and 24/7 execution. You own the code.'],
-    it: ['Trading Bot Automatizzati — Opera 24/7 senza emozioni | Ranuk IT',
-         'Trading bot su misura in Python con Backtrader e ccxt: backtesting su dati reali, paper trading ed esecuzione 24/7. Il codice è tuo.'],
+    es: ['Desarrollo de Bots de Trading en Python (Backtrader & ccxt) | Ranuk IT',
+         'Desarrollo a medida de bots de trading automatizado en Python con Backtrader y ccxt (Binance, Coinbase, Kraken). Backtesting con datos reales, paper trading y código 100% tuyo.'],
+    en: ['Custom Python Trading Bot Development (Backtrader & ccxt) | Ranuk IT',
+         'Hire a senior ML engineer (ex Booking.com & Accenture) to build custom Python trading bots with Backtrader and ccxt. Realistic backtesting, paper trading, 24/7 execution. You own 100% of the code.'],
+    it: ['Sviluppo Trading Bot Python su Misura (Backtrader & ccxt) | Ranuk IT',
+         'Sviluppo di trading bot automatizzati in Python con Backtrader e ccxt (Binance, Coinbase, Kraken). Backtesting rigoroso, paper trading ed esecuzione 24/7. Il codice resta tuo al 100%.'],
   },
   'ranuk-it/ada/index.html': {
-    es: ['Auditoría ADA/WCAG 2.1 AA | Ranuk IT Solutions',
-         'Auditoría ADA y WCAG 2.1 AA para sitios web: escaneo gratis con axe-core, pruebas con NVDA y JAWS, informe priorizado y remediación. Desde USD 800.'],
-    en: ['ADA / WCAG 2.1 AA Accessibility Audit | Ranuk IT Solutions',
-         'ADA and WCAG 2.1 AA audits for websites: free axe-core scan, NVDA and JAWS testing, prioritized report and remediation. From USD 800.'],
-    it: ['Audit di Accessibilità ADA / WCAG 2.1 AA | Ranuk IT Solutions',
-         'Audit ADA e WCAG 2.1 AA per siti web: scansione gratuita con axe-core, test con NVDA e JAWS, report prioritizzato e correzioni. Da 800 USD.'],
+    es: ['Auditoría de Accesibilidad Web ADA / WCAG 2.1 AA — Precio Fijo | Ranuk IT',
+         'Auditoría técnica ADA, EAA y WCAG 2.1 AA con precio cerrado: escáner automático en vivo (desde $9), auditoría manual con NVDA/JAWS y remediación en código ($800–$2,500 USD).'],
+    en: ['ADA & WCAG 2.1 AA Accessibility Audit (Flat Pricing) | Ranuk IT Solutions',
+         'Automated axe-core edge scan (from $9) plus manual ADA / WCAG 2.1 AA audits with keyboard & NVDA/JAWS testing and real code remediation ($800–$2,500 USD). No fake overlay widgets.'],
+    it: ['Audit Accessibilità Web WCAG 2.1 AA ed EAA per PMI | Ranuk IT Solutions',
+         'Audit tecnico WCAG 2.1 AA per adeguamento EAA (D.Lgs. 82/2022): scansione automatica live (da 9 €), test manuali da tastiera/screen reader e rimediazione reale sul codice ($800–$2,500).'],
+  },
+  'portfolio/index.html': {
+    es: ['Landing Page Profesional en 48–72h ($400 USD) — Sin WordPress | Ranuk IT Solutions',
+         'Landing page profesional a medida en código nativo por $400 USD en 48–72h. Sin WordPress inflado, Lighthouse 95+ y trato directo con Emilio Ranucoli (ex Booking.com y Accenture).'],
+    en: ['Fast Custom Landing Page in 48–72h ($400 USD) — No WordPress | Ranuk IT Solutions',
+         'Custom hand-coded landing pages for businesses in 48–72h for $400 USD flat. Zero bloated WordPress, Lighthouse 95+, direct senior engineer (ex Booking.com & Accenture).'],
+    it: ['Landing Page Professionale su Misura in 48–72h ($400 USD) — Senza WordPress | Ranuk IT',
+         'Landing page veloci in codice nativo per aziende a $400 USD in 48–72h. Niente WordPress lento, Lighthouse 95+, lavoro diretto con ingegnere ex Booking.com e Accenture.'],
+  },
+  'projects/shiftpos/index.html': {
+    es: ['Ranuk ShiftPOS™ × SkiLagorai — Caso de Éxito Enterprise (2.060 m) | Ranuk IT Solutions',
+         'Cómo diseñamos y desplegamos Ranuk ShiftPOS™ en producción diaria para SkiLagorai (Passo Brocon, Dolomitas): fichaje táctil multi-sede en Go (<15 MB RAM), Data Science <1ms y Excel 25 hojas.'],
+    en: ['Ranuk ShiftPOS™ × SkiLagorai — Enterprise Case Study (Italian Alps, 2,060m) | Ranuk IT',
+         'How Ranuk IT Solutions built and deployed Ranuk ShiftPOS™ in live daily production for Italian ski resort SkiLagorai: Go native kiosk (<15 MB RAM), multi-chalet sync, <1ms Data Science & 25-sheet Excel payroll.'],
+    it: ['Ranuk ShiftPOS™ × SkiLagorai — Case Study Enterprise (Passo Brocon, 2.060 m) | Ranuk IT',
+         'Come abbiamo progettato e messo in produzione Ranuk ShiftPOS™ per SkiLagorai · Funivie Lagorai S.p.A.: timbratura touch multi-sede in Go (<15 MB RAM), D.Lgs. 66/2003, Data Science <1ms ed Excel 25 fogli.'],
   },
 };
 
-/**
- * URLs viejas que se mudaron. GitHub Pages no tiene 301 del lado servidor, asi que se deja un stub con
- * canonical + meta refresh 0 + location.replace (Google lo trata como redirect permanente). Si algun
- * dia se agrega una Redirect Rule en Cloudflare para estas rutas, el stub queda de respaldo.
- */
 const REDIRECTS = [
-  { from: 'ranuk-it/trading-bots.html', to: 'ranuk-it/trading-bots/' },  // 2026-10-05, NEXUS
+  { from: 'ranuk-it/trading-bots.html', to: 'ranuk-it/trading-bots/' },
 ];
 
-/**
- * h1 por idioma, en el HTML estatico. Google lee el h1 sin ejecutar JS (o antes de ejecutarlo), asi
- * que /en/ mostraba el titular en castellano y /ranuk-it/ (es) en ingles. Se toma el texto de
- * js/i18n.js para los nodos data-i18n dentro de cada <h1>. Solo el h1: el resto lo sigue pintando
- * el cliente. [synapse:seo-2026-10-05]
- */
+// Cargar diccionario de traducciones js/i18n.js
 const I18N_SRC = readFileSync(join(ROOT, 'js/i18n.js'), 'utf8');
-const T = new Function(I18N_SRC.replace(/^const translations = /m, 'return ').split('\nclass I18n')[0]
-  .replace(/;\s*const LANGS[\s\S]*$/, ';'))();
-
-function bakeH1(html, lang) {
-  const dict = T[lang] || {};
-  return html.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/gi, (h1) => {
-    const own = h1.match(/^<h1\b[^>]*\bdata-i18n="([^"]+)"[^>]*>/i);
-    if (own && dict[own[1]]) {
-      return h1.replace(/^(<h1\b[^>]*>)[\s\S]*(<\/h1>)$/i, (m, open, close) => `${open}\n        ${dict[own[1]]}\n      ${close}`);
-    }
-    return h1.replace(/(<(span|em|strong)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)[\s\S]*?(<\/\2>)/gi,
-      (m, open, tag, key, close) => (dict[key] ? `${open}${dict[key]}${close}` : m));
-  });
-}
+const T = new Function(
+  I18N_SRC.replace(/^const translations = /m, 'return ').split('\nclass I18n')[0]
+    .replace(/;\s*const LANGS[\s\S]*$/, ';')
+)();
 
 const canonicalFor = (lang, url) => `${SITE}/${lang === 'es' ? '' : lang + '/'}${url}`;
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 /**
- * Prefija con ../ las rutas relativas a ARCHIVOS: css, js, assets y data viven en la raiz, y la
- * pagina baja un nivel al entrar en /en/ o /it/.
- *
- * Los links a otras PAGINAS se dejan como estan a proposito: href="ranuk-it/" desde /en/ tiene que
- * llevar a /en/ranuk-it/, no sacarte del idioma. Ese fue el bug de la primera pasada.
+ * Reemplaza en build-time TODOS los elementos HTML con data-i18n="key" respetando
+ * etiquetas anidadas del mismo tipo (ej. <div> dentro de <div> o <span> dentro de <span>).
  */
-const ASSET = /^(css|js|assets|data|vendor)\/|\.(css|js|mjs|png|jpe?g|svg|webp|gif|ico|webmanifest|json|xml|txt|pdf|woff2?)$/;
-const isAsset = (path) => ASSET.test(path.split('?')[0].replace(/^(\.\.\/)+/, ''));
+function bakeAllDataI18n(html, lang) {
+  const dict = T[lang] || {};
+  const openTagRe = /<([a-zA-Z][a-zA-Z0-9-]*)\b([^>]*?\bdata-i18n="([^"]+)"[^>]*)>/g;
+
+  let out = '';
+  let lastIndex = 0;
+  let match;
+
+  while ((match = openTagRe.exec(html)) !== null) {
+    const [fullOpen, tagName, attrs, key] = match;
+    const replacement = dict[key];
+    if (typeof replacement !== 'string' || !replacement) continue;
+
+    // Self-closing tag check
+    if (fullOpen.endsWith('/>')) continue;
+
+    // Find matching closing tag accounting for nested tags of the same tagName
+    const startInner = match.index + fullOpen.length;
+    const tagScan = new RegExp(`<(\\/?)${tagName}\\b[^>]*>`, 'gi');
+    tagScan.lastIndex = startInner;
+
+    let depth = 1;
+    let endInner = -1;
+    let endFull = -1;
+    let scanMatch;
+
+    while ((scanMatch = tagScan.exec(html)) !== null) {
+      const isClose = scanMatch[1] === '/';
+      const isSelfClose = scanMatch[0].endsWith('/>');
+      if (isClose) {
+        depth--;
+        if (depth === 0) {
+          endInner = scanMatch.index;
+          endFull = scanMatch.index + scanMatch[0].length;
+          break;
+        }
+      } else if (!isSelfClose) {
+        depth++;
+      }
+    }
+
+    if (endInner === -1) continue;
+
+    out += html.slice(lastIndex, startInner) + replacement + html.slice(endInner, endFull);
+    lastIndex = endFull;
+    openTagRe.lastIndex = endFull;
+  }
+
+  out += html.slice(lastIndex);
+
+  // data-i18n-placeholder="key"
+  out = out.replace(/<([^>]+?\bdata-i18n-placeholder="([^"]+)"[^>]*)>/g, (m, inner, key) => {
+    const val = dict[key];
+    if (typeof val !== 'string' || !val) return m;
+    if (/\bplaceholder="[^"]*"/i.test(inner)) {
+      return '<' + inner.replace(/\bplaceholder="[^"]*"/i, `placeholder="${esc(val)}"`) + '>';
+    }
+    return `<${inner} placeholder="${esc(val)}">`;
+  });
+
+  // Activar el boton de idioma correcto en el HTML estatico
+  out = out.replace(/<button\b([^>]*\bclass="[^"]*\blang-btn\b[^"]*"[^>]*)>/gi, (m, attrs) => {
+    const langMatch = attrs.match(/\bdata-lang="(en|es|it)"/i);
+    if (!langMatch) return m;
+    const isTarget = langMatch[1].toLowerCase() === lang;
+    let next = attrs;
+    if (/\bclass="([^"]*)"/i.test(next)) {
+      next = next.replace(/\bclass="([^"]*)"/i, (_, cls) => {
+        const parts = cls.split(/\s+/).filter((c) => c && c !== 'active');
+        if (isTarget) parts.push('active');
+        return `class="${parts.join(' ')}"`;
+      });
+    }
+    if (/\baria-pressed="[^"]*"/i.test(next)) {
+      next = next.replace(/\baria-pressed="[^"]*"/i, `aria-pressed="${isTarget ? 'true' : 'false'}"`);
+    }
+    return `<button${next}>`;
+  });
+
+  // Hidden lang inputs (ej. audit.ranuk.dev form en /ada/)
+  out = out.replace(/(<input\b[^>]*\bname="lang"[^>]*\bvalue=")(?:es|en|it)("[^>]*>)/gi, `$1${lang}$2`);
+  out = out.replace(/(<input\b[^>]*\bvalue=")(?:es|en|it)("[^>]*\bname="lang"[^>]*>)/gi, `$1${lang}$2`);
+
+  // Localized video src if data-video-{lang} attribute is present
+  out = out.replace(new RegExp(`(<video\\b[^>]*\\bdata-video-${lang}="([^"]+)"[^>]*>)`, 'gi'), (m, full, vidSrc) => {
+    if (/(?<![a-zA-Z0-9-])src="[^"]*"/i.test(full)) {
+      return full.replace(/(?<![a-zA-Z0-9-])src="[^"]*"/i, `src="${vidSrc}"`);
+    }
+    return full;
+  });
+
+  return out;
+}
+
+/**
+ * Prefija con ../ las rutas relativas a ARCHIVOS y a paginas STANDALONE (closer/, arena/,
+ * debates/, privacy/, terms/) cuando la pagina vive dentro de /en/ o /it/.
+ * Los links a paginas multi-idioma (ranuk-it/, portfolio/, projects/shiftpos/) se mantienen
+ * relativos para que el usuario permanezca en el mismo idioma.
+ */
+const ASSET_OR_STANDALONE = /^(?:css|js|assets|data|vendor|debates|closer|arena|privacy|terms)(?:\/|$)|\.(css|js|mjs|png|jpe?g|svg|webp|gif|ico|webmanifest|json|xml|txt|pdf|woff2?|mp4|webm|mp3|wav)$/i;
+const isRerootTarget = (path) => {
+  const clean = path.split('?')[0].split('#')[0].replace(/^(\.\.\/)+/, '');
+  return ASSET_OR_STANDALONE.test(clean);
+};
 
 function reroot(html) {
-  return html.replace(/\b(href|src|content)="((?!https?:|\/\/|\/|#|mailto:|tel:|data:)[^"]+)"/g,
-    (m, attr, path) => isAsset(path) ? `${attr}="../${path}"` : m);
+  return html.replace(/(?<![a-zA-Z0-9-])(href|src|poster|content|data-video-es|data-video-en|data-video-it|data-src)="((?!https?:|\/\/|\/|#|mailto:|tel:|data:)[^"]+)"/g,
+    (m, attr, path) => (isRerootTarget(path) ? `${attr}="../${path}"` : m));
 }
 
 function altLinks(url) {
@@ -119,23 +221,37 @@ function altLinks(url) {
     .join('\n');
 }
 
-/** Reescribe head: lang, title, description, canonical y alternates. */
+/** Localiza bloques <script type="application/ld+json" data-i18n-jsonld="key"> si existen */
+function localizeJsonLd(html, lang) {
+  const dict = T[lang] || {};
+  return html.replace(
+    /<script\b([^>]*type="application\/ld\+json"[^>]*data-i18n-jsonld="([^"]+)"[^>]*)>[\s\S]*?<\/script>/gi,
+    (m, attrs, key) => {
+      const val = dict[key];
+      if (!val) return m;
+      return `<script${attrs}>\n${val}\n    </script>`;
+    }
+  );
+}
+
+/** Reescribe head y pre-renderiza estaticamente el body para el idioma objetivo. */
 function localize(html, { lang, url, path }) {
   const [title, desc] = META[path][lang];
 
   html = html.replace(/<html([^>]*)\slang="[^"]*"/i, `<html$1 lang="${lang}"`);
-  html = bakeH1(html, lang);
+  html = bakeAllDataI18n(html, lang);
+  html = localizeJsonLd(html, lang);
   html = html.replace(/<title([^>]*)>[\s\S]*?<\/title>/i, `<title$1>${esc(title)}</title>`);
   html = html.replace(/(<meta\s+name="description"\s+content=")[^"]*(")/i, `$1${esc(desc)}$2`);
   html = html.replace(/(<meta\s+property="og:title"\s+content=")[^"]*(")/i, `$1${esc(title)}$2`);
   html = html.replace(/(<meta\s+property="og:description"\s+content=")[^"]*(")/i, `$1${esc(desc)}$2`);
+  html = html.replace(/(<meta\s+(?:name|property)="twitter:title"\s+content=")[^"]*(")/i, `$1${esc(title)}$2`);
   html = html.replace(/(<meta\s+(?:name|property)="twitter:description"\s+content=")[^"]*(")/i, `$1${esc(desc)}$2`);
-  // og:url = canonical del idioma (antes /en/ y /it/ compartian el og:url de la version es).
   html = html.replace(/(<meta\s+property="og:url"\s+content=")[^"]*(")/i, `$1${canonicalFor(lang, url)}$2`);
   html = html.replace(/(<meta\s+property="og:locale"\s+content=")[^"]*(")/i,
     `$1${{ es: 'es_ES', en: 'en_US', it: 'it_IT' }[lang]}$2`);
 
-  // canonical + alternates: se borran los que hubiera y se escribe el juego completo.
+  // canonical + alternates
   html = html.replace(/[ \t]*<link[^>]*rel="canonical"[^>]*>\n?/gi, '');
   html = html.replace(/[ \t]*<link[^>]*hreflang="[^"]*"[^>]*>\n?/gi, '');
   html = html.replace(/<\/head>/i,
@@ -147,19 +263,23 @@ function localize(html, { lang, url, path }) {
 for (const lang of LANGS) rmSync(join(ROOT, lang), { recursive: true, force: true });
 
 let written = 0;
-for (const page of PAGES) {
+const activePages = PAGES.filter((p) => existsSync(join(ROOT, p.path)));
+
+for (const page of activePages) {
   const source = readFileSync(join(ROOT, page.path), 'utf8');
-  // La version espanola (raiz) tambien se normaliza: sus alternates apuntaban a 404.
+  // Normalizar version raiz (es)
   writeFileSync(join(ROOT, page.path), localize(source, { ...page, lang: 'es' }), 'utf8');
   for (const lang of LANGS) {
     const out = join(ROOT, lang, page.path);
     mkdirSync(dirname(out), { recursive: true });
-    writeFileSync(out, localize(reroot(source), { ...page, lang }), 'utf8');
+    // Para /en/ y /it/, primero localizamos y luego re-rooting de rutas relativas
+    const localized = localize(source, { ...page, lang });
+    writeFileSync(out, reroot(localized), 'utf8');
     written++;
   }
 }
 
-// ── Stubs de redirect (despues de generar: el rmSync de arriba borra /en/ y /it/) ──
+// ── Stubs de redirect ────────────────────────────────────────────────────────
 const MOVED = { es: 'Esta página se mudó a', en: 'This page has moved to', it: 'Questa pagina è stata spostata su' };
 for (const r of REDIRECTS) {
   for (const lang of ALL) {
@@ -184,18 +304,7 @@ for (const r of REDIRECTS) {
 }
 
 // ── sitemap.xml ──────────────────────────────────────────────────────────────
-// Sin <lastmod> a proposito: una fecha generada en cada build hace que el sitemap cambie todos los
-// dias sin que cambie el contenido — Google ignora esas fechas y el check de CI daria rojo cada dia.
-const STANDALONE = [
-  { url: 'debates/', priority: '0.9' },
-  { url: 'closer/', priority: '0.9' },
-  { url: 'arena/', priority: '0.9' },
-  { url: 'portfolio/', priority: '0.9' },
-  { url: 'privacy/', priority: '0.5' },
-  { url: 'terms/', priority: '0.5' },
-];
-
-const urls = PAGES.flatMap((p) => ALL.map((lang) => `  <url>
+const urls = activePages.flatMap((p) => ALL.map((lang) => `  <url>
     <loc>${canonicalFor(lang, p.url)}</loc>
     <changefreq>monthly</changefreq>
     <priority>${p.priority}</priority>
@@ -217,5 +326,5 @@ ${[...urls, ...standaloneUrls].join('\n')}
 </urlset>
 `, 'utf8');
 
-console.log(`i18n pages: ${written} generadas (${LANGS.join(', ')}), ${PAGES.length} normalizadas en es`);
-console.log(`sitemap.xml: ${PAGES.length * ALL.length + STANDALONE.length} URLs`);
+console.log(`i18n pages: ${written} generadas (${LANGS.join(', ')}), ${activePages.length} normalizadas en es`);
+console.log(`sitemap.xml: ${activePages.length * ALL.length + STANDALONE.length} URLs`);

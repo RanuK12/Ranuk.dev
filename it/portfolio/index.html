@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <script defer src="../../js/ga.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Professionale su Misura in 48–72h ($400 USD) — Senza WordPress | Ranuk IT</title>
+    <meta name="description" content="Landing page veloci in codice nativo per aziende a $400 USD in 48–72h. Niente WordPress lento, Lighthouse 95+, lavoro diretto con ingegnere ex Booking.com e Accenture.">
+    <meta name="keywords" content="portfolio web, landing pages 400 usd, crear pagina web profesional, hacedor web, desarrollo web freelance, disenador de landing pages, sitios web rapidos, diseno web empresas, diseno web pymes, react, html5, seo optimizado">
+    
+    <!-- OpenGraph & Twitter -->
+    <meta property="og:title" content="Landing Page Professionale su Misura in 48–72h ($400 USD) — Senza WordPress | Ranuk IT">
+    <meta property="og:description" content="Landing page veloci in codice nativo per aziende a $400 USD in 48–72h. Niente WordPress lento, Lighthouse 95+, lavoro diretto con ingegnere ex Booking.com e Accenture.">
+    <meta property="og:url" content="https://ranuk.dev/it/portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ranuk.dev/assets/og-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Landing Page Professionale su Misura in 48–72h ($400 USD) — Senza WordPress | Ranuk IT">
+    <meta name="twitter:description" content="Landing page veloci in codice nativo per aziende a $400 USD in 48–72h. Niente WordPress lento, Lighthouse 95+, lavoro diretto con ingegnere ex Booking.com e Accenture.">
+    <meta name="twitter:image" content="https://ranuk.dev/assets/og-preview.png">
+
+    <!-- Schema.org: CollectionPage + Offer + FAQPage (localized in build-i18n-pages.mjs) -->
+    <script type="application/ld+json" data-i18n-jsonld="port.jsonld">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "Landing Page Professionale ($400 USD) & Portfolio Web — Ranuk IT",
+      "url": "https://ranuk.dev/it/portfolio/",
+      "description": "Portfolio web in produzione e servizio landing page veloci in codice nativo a $400 USD in 48-72h."
+    },
+    {
+      "@type": "Offer",
+      "name": "Landing Page Professionale su Misura (48-72h, Senza WordPress)",
+      "price": "400",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Sviluppo Landing Page in Codice Nativo",
+        "description": "Codice nativo pulito, Lighthouse 95+, SEO tecnico, integrazione WhatsApp/form e deploy Cloudflare Pages o Vercel."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Cosa include esattamente il pacchetto da $400 USD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una landing page su misura in codice nativo pulito, layout responsive, WhatsApp + form lead, SEO tecnico + OpenGraph e configurazione hosting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Perché codice nativo invece di WordPress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Carica in meno di 1 secondo, raggiunge 95+ su Lighthouse, elimina i plugin pesanti e il codice sorgente resta al 100% tuo."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <!-- Styles & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg: #07090e;
+            --surface: #0e131f;
+            --surface-hover: #161e31;
+            --border: #1e293b;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #00f0ff;
+            --accent-glow: rgba(0, 240, 255, 0.25);
+            --green: #10b981;
+            --purple: #8b5cf6;
+            --radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(7, 9, 14, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            z-index: 100;
+            padding: 16px 0;
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: var(--text);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .cta-btn {
+            background: linear-gradient(135deg, var(--accent), #0099ff);
+            color: #000;
+            font-weight: 700;
+            padding: 10px 20px;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px var(--accent-glow);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 140px 0 80px;
+            text-align: center;
+            position: relative;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0, 240, 255, 0.1);
+            border: 1px solid rgba(0, 240, 255, 0.3);
+            color: var(--accent);
+            padding: 6px 16px;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        .badge-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--green);
+            border-radius: 50%;
+            animation: pulse 1.8s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(0.95); opacity: 0.8; }
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 800;
+            letter-spacing: -1.5px;
+            line-height: 1.15;
+            margin-bottom: 20px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, #00f0ff, #7000ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 720px;
+            margin: 0 auto 36px;
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            padding: 10px 22px;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Offer Card */
+        .offer-banner {
+            margin: 40px auto 80px;
+            background: linear-gradient(135deg, rgba(14, 19, 31, 0.9), rgba(22, 30, 49, 0.9));
+            border: 2px solid var(--accent);
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0, 240, 255, 0.15);
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 40px;
+            align-items: center;
+            text-align: left;
+        }
+
+        @media (max-width: 868px) {
+            .offer-banner {
+                grid-template-columns: 1fr;
+                padding: 24px;
+            }
+        }
+
+        .offer-title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+
+        .offer-features {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 20px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .offer-features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .offer-features li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+            color: #e2e8f0;
+        }
+
+        .offer-features i {
+            color: var(--green);
+        }
+
+        .price-box {
+            background: rgba(7, 9, 14, 0.7);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 32px;
+            text-align: center;
+        }
+
+        .price-tag {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+
+        .price-sub {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        /* Projects Section */
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 12px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            gap: 28px;
+            margin-bottom: 80px;
+        }
+
+        @media (max-width: 480px) {
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .project-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .card-header {
+            padding: 24px 24px 16px;
+            flex-grow: 1;
+        }
+
+        .card-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .card-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .card-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .tech-pill {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-family: 'JetBrains Mono', monospace;
+            color: #cbd5e1;
+        }
+
+        .card-footer {
+            padding: 16px 24px;
+            background: rgba(0, 0, 0, 0.2);
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .live-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: gap 0.2s;
+        }
+
+        .live-link:hover {
+            gap: 10px;
+        }
+
+        .metric-chip {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--green);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 9999px;
+        }
+
+        /* Bio & Authority */
+        .authority-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 48px;
+            margin-bottom: 80px;
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+
+        @media (max-width: 650px) {
+            .authority-box {
+                grid-template-columns: 1fr;
+                text-align: center;
+                padding: 32px 20px;
+            }
+        }
+
+        .avatar-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--purple));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #000;
+            margin: 0 auto;
+        }
+
+        .authority-content h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .authority-content p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 40px 0;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        .lang-switcher{display:inline-flex;gap:4px;background:rgba(255,255,255,.05);padding:3px;border-radius:8px;border:1px solid var(--border)}
+        .lang-btn{background:transparent;border:none;color:var(--text-muted);font-family:'JetBrains Mono',monospace;font-size:.75rem;font-weight:700;padding:4px 8px;border-radius:6px;cursor:pointer}
+        .lang-btn.active{background:var(--accent);color:#000}
+        .nav-links a.cta-btn{color:#041019 !important;font-weight:800}
+        .shiftpos-featured{background:linear-gradient(135deg,rgba(14,23,42,.95),rgba(0,240,255,.07));border:1px solid rgba(0,240,255,.38);border-radius:16px;padding:28px;margin-bottom:36px;display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center}
+        @media(max-width:860px){.shiftpos-featured{grid-template-columns:1fr}}
+        .shiftpos-cobrand{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+        .logo-pill-light{background:#fff;padding:6px 12px;border-radius:10px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+        .logo-pill-light img{height:24px;width:auto;display:block}
+        .shiftpos-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+        .shiftpos-metrics span{background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);color:#6ee7b7;font-family:'JetBrains Mono',monospace;font-size:.75rem;padding:5px 10px;border-radius:999px;font-weight:600}
+        .shiftpos-shot{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+        .shiftpos-shot img{width:100%;height:auto;display:block}
+        .faq-section{margin:60px 0;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:36px}
+        .faq-section h2{font-size:1.7rem;margin-bottom:20px;color:#fff}
+        .faq-item{border-top:1px solid var(--border);padding:16px 0}
+        .faq-item:first-of-type{border-top:none}
+        .faq-item h3{font-size:1.05rem;color:#fff;margin-bottom:6px}
+        .faq-item p{color:var(--text-muted);font-size:.95rem}
+    </style>
+    <link rel="canonical" href="https://ranuk.dev/it/portfolio/">
+    <link rel="alternate" hreflang="es" href="https://ranuk.dev/portfolio/">
+    <link rel="alternate" hreflang="en" href="https://ranuk.dev/en/portfolio/">
+    <link rel="alternate" hreflang="it" href="https://ranuk.dev/it/portfolio/">
+    <link rel="alternate" hreflang="x-default" href="https://ranuk.dev/portfolio/">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-inner">
+            <a href="../" class="brand">
+                RANUK<span>.DEV</span>
+            </a>
+            <div class="nav-links">
+                <a href="#proyectos" data-i18n="port.nav_projects">Progetti Live</a>
+                <a href="#paquete-400" data-i18n="port.nav_offer">Pacchetto $400</a>
+                <a href="../projects/shiftpos/" data-i18n="port.nav_shiftpos">Case Study ShiftPOS</a>
+                <div class="lang-switcher" role="group" aria-label="Language">
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                    <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+                    <button type="button" class="lang-btn active" data-lang="it" aria-pressed="true">IT</button>
+                </div>
+                <a href="https://wa.me/543535109748?text=Hola%20Emilio,%20me%20interesa%20crear%20mi%20landing%20page%20de%20400%20USD" class="cta-btn" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i> <span data-i18n="port.nav_wa">WhatsApp Diretto</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="badge">
+                <span class="badge-dot"></span>
+                <span data-i18n="port.badge">DISPONIBILE PER NUOVI PROGETTI · CONSEGNA IN 48–72 ORE</span>
+            </div>
+            <h1 data-i18n="port.h1">Landing Page Professionale su Misura in 48–72h (<span>$400 USD</span>)</h1>
+            <p data-i18n="port.hero_sub">Dal primo commit alla pubblicazione: lavori direttamente con l'ingegnere che scrive il codice (ex Booking.com e Accenture Roma), senza agenzie né WordPress lento. Codice nativo pulito, Lighthouse 95+ e codice 100% tuo.</p>
+            <div class="hero-actions">
+                <a href="#paquete-400" class="cta-btn" data-i18n="port.hero_cta1">Vedi Pacchetto Chiavi in Mano ($400 USD) →</a>
+                <a href="#proyectos" class="btn-secondary" data-i18n="port.hero_cta2">Esplora Progetti Reali</a>
+            </div>
+        </section>
+
+        <!-- The $400 USD Turnkey Offer -->
+        <section id="paquete-400" class="offer-banner">
+            <div>
+                <span class="card-tag" data-i18n="port.offer_tag">OFFERTA CHIAVI IN MANO · PREZZO CHIUSO</span>
+                <h2 class="offer-title" data-i18n="port.offer_title">La Tua Landing Page Professionale a $400 USD</h2>
+                <p style="color: var(--text-muted); font-size: 1rem;" data-i18n="port.offer_desc">Zero WordPress appesantito, zero intermediari. Codice moderno ultraleggero progettato per caricarsi in meno di 1 secondo e convertire visite in contatti.</p>
+                <ul class="offer-features">
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f1">Consegna in 48–72 ore dalla conferma del brief</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f2">Velocità estrema: 95+ su Google Lighthouse</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f3">100% responsive su iOS, Android e Desktop</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f4">Pulsante WhatsApp diretto + form contatti con avviso immediato</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f5">SEO tecnico, Schema.org JSON-LD e OpenGraph pronti</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f6">HTML semantico conforme ai criteri WCAG 2.1 AA</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f7">Hosting su Cloudflare Pages / Vercel ($0 costo fisso mensile)</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f8">100% proprietà del codice sorgente nel tuo repository</span></li>
+                </ul>
+            </div>
+            <div class="price-box">
+                <div class="price-tag">$400</div>
+                <div class="price-sub" data-i18n="port.price_sub">USD · PAGAMENTO UNICO FISSO</div>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 24px;" data-i18n="port.price_terms">50% all'avvio ($200) · 50% a consegna approvata ($200)</p>
+                <a href="https://wa.me/543535109748?text=Hola%20Emilio,%20quiero%20encargar%20mi%20landing%20page%20de%20400%20USD" target="_blank" rel="noopener" class="cta-btn" style="width: 100%; justify-content: center;">
+                    <i class="fab fa-whatsapp"></i> <span data-i18n="port.price_cta">Prenota su WhatsApp Diretto</span>
+                </a>
+                <p style="margin-top: 12px; font-size: 0.82rem;"><a href="mailto:emilio@ranuk.dev?subject=Landing%20Page%20400%20USD" style="color: var(--accent); text-decoration: none;" data-i18n="port.price_email">Oppure scrivi a emilio@ranuk.dev</a></p>
+            </div>
+        </section>
+
+        <!-- Live Projects Grid -->
+        <section id="proyectos">
+            <div class="section-header">
+                <h2 data-i18n="port.sec_projects_h">Progetti Reali e Case Study in Produzione</h2>
+                <p data-i18n="port.sec_projects_p">Prove concrete di siti web e sistemi mission-critical sviluppati e mantenuti da Ranuk IT Solutions (tra cui SkiLagorai e Bahay Design).</p>
+            </div>
+
+            <!-- Featured Enterprise Case Study: Ranuk ShiftPOS x SkiLagorai -->
+            <article class="shiftpos-featured">
+                <div>
+                    <div class="shiftpos-cobrand">
+                        <span class="logo-pill-light">
+                            <img src="../../assets/shiftpos/logos/shiftpos-icon-512.png" alt="Ranuk ShiftPOS" width="24" height="24">
+                            <strong style="color:#0f172a;font-size:.82rem;">ShiftPOS™</strong>
+                        </span>
+                        <span style="color:var(--accent);font-weight:800;">×</span>
+                        <span class="logo-pill-light">
+                            <img src="../../assets/shiftpos/logos/skilagorai-logo.png" alt="SkiLagorai" width="90" height="24">
+                        </span>
+                    </div>
+                    <span class="card-tag" data-i18n="shiftpos.badge">LIVE IN PRODUZIONE · ALPI ITALIANE (2.060 M)</span>
+                    <h3 class="card-title" style="font-size:1.65rem;" data-i18n="shiftpos.card_title">Ranuk ShiftPOS™ × SkiLagorai</h3>
+                    <p class="card-desc" data-i18n="shiftpos.card_desc">Sistema operativo di gestione turni, timbratura touch in 1 tocco, analytics Data Science deterministico (<1 ms) ed export Excel 25 fogli automatizzato attivo ogni giorno in due rifugi d'alta quota (Chalet Heidi 1.615 m e Chalet Paradiso 2.060 m) per Funivie Lagorai S.p.A.</p>
+                    <div class="shiftpos-metrics">
+                        <span data-i18n="shiftpos.m1">Go Nativo <15 MB RAM</span>
+                        <span data-i18n="shiftpos.m2">2 Rifugi in tempo reale</span>
+                        <span data-i18n="shiftpos.m3">25 fogli Excel auto</span>
+                        <span data-i18n="shiftpos.m4">OTA SHA-256 <1s</span>
+                    </div>
+                    <a href="../projects/shiftpos/" class="cta-btn" data-i18n="shiftpos.card_cta">Leggi il Case Study Completo →</a>
+                </div>
+                <a href="../projects/shiftpos/" class="shiftpos-shot" aria-label="Ranuk ShiftPOS Kiosk UI">
+                    <img src="../../assets/shiftpos/01_bacheca_kiosk_winter.png" alt="Ranuk ShiftPOS × SkiLagorai Bacheca Operativa Kiosk" loading="lazy">
+                </a>
+            </article>
+
+            <div class="portfolio-grid">
+                
+                <!-- Project 1: NOT A ROBOT -->
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-tag">Productora Audiovisual · Barcelona</span>
+                        <h3 class="card-title">NOT A ROBOT</h3>
+                        <p class="card-desc">
+                            Sitio web corporativo de alta gama para productora internacional en Poblenou (Barcelona). Integración de streaming de video, tipografías personalizadas, Google Tag Manager y enlace directo a WhatsApp.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">HTML5</span>
+                            <span class="tech-pill">CSS3 Puro</span>
+                            <span class="tech-pill">Vanilla JS</span>
+                            <span class="tech-pill">GTM / GA4</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="metric-chip">100% Producción</span>
+                        <a href="https://notarobot.es/" target="_blank" rel="noopener" class="live-link">
+                            Visitar notarobot.es <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Bahay Design -->
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-tag">Estudio de Arquitectura & Interiorismo</span>
+                        <h3 class="card-title">Bahay Design</h3>
+                        <p class="card-desc">
+                            Portal minimalista y elegante para estudio de diseño de interiores. Showcase visual de proyectos, estética editorial de lujo con fuentes Lora y Marmelad, y estructura modular orientada a conversiones.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">Responsive Design</span>
+                            <span class="tech-pill">CSS Grid</span>
+                            <span class="tech-pill">Typography</span>
+                            <span class="tech-pill">GitHub Pages</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="metric-chip">Diseño Editorial</span>
+                        <a href="https://github.com/RanuK12/Bahay_Web_tmp" target="_blank" rel="noopener" class="live-link">
+                            Ver Repositorio & Código <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Flight Alert Public -->
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-tag">Plataforma SaaS en Vivo</span>
+                        <h3 class="card-title">Flight Price Alert Public</h3>
+                        <p class="card-desc">
+                            SaaS público de alertas de tarifas aéreas en tiempo real. Motor dinámico con caché en Cloudflare Edge, respuestas en 140ms, mini-app de Telegram y diseño mobile-first.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">Next.js / SSR</span>
+                            <span class="tech-pill">Cloudflare Edge</span>
+                            <span class="tech-pill">Telegram Bot API</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="metric-chip">&lt; 200ms Latencia</span>
+                        <a href="https://flightalert.ranuk.dev/" target="_blank" rel="noopener" class="live-link">
+                            Visitar flightalert.ranuk.dev <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Ranuk ADA & WCAG Audits -->
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-tag">Portal B2B & Servidor MCP</span>
+                        <h3 class="card-title">Ranuk Web Accessibility & AST</h3>
+                        <p class="card-desc">
+                            Portal B2B de auditoría automatizada según estándares WCAG 2.1 AA y Acta Europea de Accesibilidad (EAA). Integración de Stripe Checkout, checkout de licencias y servidor oficial MCP.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">Cloudflare Worker</span>
+                            <span class="tech-pill">Stripe API</span>
+                            <span class="tech-pill">Model Context Protocol</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="metric-chip">Stripe Live</span>
+                        <a href="https://audit.ranuk.dev/" target="_blank" rel="noopener" class="live-link">
+                            Visitar audit.ranuk.dev <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5: The Reveal -->
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-tag">Web App Interactiva</span>
+                        <h3 class="card-title">The Reveal — 2,500 Tiles</h3>
+                        <p class="card-desc">
+                            Aplicación web en tiempo real con 2.500 baldosas interactivas, presencia multiusuario con WebSockets sobre Cloudflare Durable Objects y base de datos SQL distribuida en borde (D1).
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">Durable Objects</span>
+                            <span class="tech-pill">Cloudflare D1</span>
+                            <span class="tech-pill">WebSockets</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="metric-chip">Real-Time</span>
+                        <a href="https://reveal.ranuk.dev/" target="_blank" rel="noopener" class="live-link">
+                            Visitar reveal.ranuk.dev <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 6: Ranuk IT Solutions -->
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-tag">Agencia & Core OS</span>
+                        <h3 class="card-title">Ranuk IT Solutions</h3>
+                        <p class="card-desc">
+                            Portal oficial de nuestra empresa de desarrollo de software e ingeniería de agentes. Arquitectura estática servida en CDN global con soporte multilingüe y terminal interactivo.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">Semantic HTML</span>
+                            <span class="tech-pill">Vercel / Cloudflare</span>
+                            <span class="tech-pill">CSS Variables</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="metric-chip">Core Hub</span>
+                        <a href="https://ranuk.dev/" target="_blank" rel="noopener" class="live-link">
+                            Visitar ranuk.dev <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <h2 data-i18n="port.faq_h">Domande Frequenti (Pacchetto Landing $400 USD)</h2>
+            <div class="faq-item">
+                <h3 data-i18n="port.faq_q1">Cosa include esattamente il pacchetto da $400 USD?</h3>
+                <p data-i18n="port.faq_a1">Una landing page su misura in codice nativo pulito (HTML5/CSS3/JS o React), layout responsive mobile-first, integrazione WhatsApp + form lead, SEO tecnico + OpenGraph e setup hosting su Cloudflare Pages o Vercel.</p>
+            </div>
+            <div class="faq-item">
+                <h3 data-i18n="port.faq_q2">Perché codice nativo invece di WordPress?</h3>
+                <p data-i18n="port.faq_a2">WordPress carica plugin pesanti, richiede manutenzione costante e rallenta i Core Web Vitals. Il codice nativo carica in meno di 1 secondo, supera 95 su Lighthouse e azzera i costi di manutenzione plugin.</p>
+            </div>
+            <div class="faq-item">
+                <h3 data-i18n="port.faq_q3">Come funzionano pagamento e proprietà del codice?</h3>
+                <p data-i18n="port.faq_a3">50% ($200 USD) all'avvio e 50% ($200 USD) dopo l'approvazione dell'anteprima live. Il codice sorgente resta 100% di tua proprietà.</p>
+            </div>
+            <div class="faq-item">
+                <h3 data-i18n="port.faq_q4">Quali sono i tempi di consegna?</h3>
+                <p data-i18n="port.faq_a4">48–72 ore dalla conferma di testi base, logo, colori e contatti.</p>
+            </div>
+        </section>
+
+        <!-- Authority / Bio Section -->
+        <section class="authority-box">
+            <div class="avatar-circle">
+                ER
+            </div>
+            <div class="authority-content">
+                <h3 data-i18n="port.auth_h">Ingegneria Senior Diretta — Zero Intermediari</h3>
+                <p data-i18n="port.auth_p">Sviluppato personalmente da <strong>Emilio Ranucoli</strong> (Ingegnere Informatico UTN, ex <strong>Booking.com</strong> Amsterdam e <strong>Accenture</strong> Roma, certificato AWS/IBM/Azure). Lo stesso rigore ingegneristico dei sistemi enterprise, applicato alla tua azienda.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Ranuk IT Solutions · Emilio Ranucoli</p>
+            <p style="margin-top: 8px; font-size: 0.84rem; display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+                <a href="../" style="color: var(--accent); text-decoration: none;">ranuk.dev</a>
+                <a href="../ranuk-it/" style="color: var(--text-muted); text-decoration: none;">Ranuk IT Solutions</a>
+                <a href="../projects/shiftpos/" style="color: var(--text-muted); text-decoration: none;" data-i18n="footer.shiftpos">Case Study ShiftPOS</a>
+                <a href="../ranuk-it/ada/" style="color: var(--text-muted); text-decoration: none;">ADA / WCAG</a>
+                <a href="../../privacy/" style="color: var(--text-muted); text-decoration: none;" data-i18n="footer.privacy">Privacy Policy</a>
+                <a href="../../terms/" style="color: var(--text-muted); text-decoration: none;" data-i18n="footer.terms">Termini di Servizio</a>
+                <a href="mailto:emilio@ranuk.dev" style="color: var(--text-muted); text-decoration: none;">emilio@ranuk.dev</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../../js/i18n.js?v=767f12f4" defer></script>
+    <script>document.addEventListener('DOMContentLoaded',function(){if(window.i18n&&typeof window.i18n.init==='function')window.i18n.init();});</script>
+    <script defer src="../../js/ranuk-analytics.js"></script>
+</body>
+</html>
