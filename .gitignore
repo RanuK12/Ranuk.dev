@@ -38,3 +38,6 @@ debates/episodes/*.wav
 debates/episodes/*_cover.png
 debates/episodes/*_cover.jpg
 
+# Internal SEO Factory audit CSVs & snapshots (keep private, do not publish to GitHub Pages)
+seo-factory/
+

@@ -4,58 +4,67 @@
     <script defer src="../js/ga.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Web &amp; Landing Pages de Alto Impacto ($400 USD) | Ranuk IT Solutions</title>
-    <meta name="description" content="Portfolio de sitios web y landing pages desarrolladas por Ranuk IT Solutions (Emilio Ranucoli, ex Booking.com). Páginas ultrarrápidas para empresas por $400 USD en 48-72h. Cero WordPress lento, Lighthouse 95+ y hosting incluido.">
+    <title>Landing Page Profesional en 48–72h ($400 USD) — Sin WordPress | Ranuk IT Solutions</title>
+    <meta name="description" content="Landing page profesional a medida en código nativo por $400 USD en 48–72h. Sin WordPress inflado, Lighthouse 95+ y trato directo con Emilio Ranucoli (ex Booking.com y Accenture).">
     <meta name="keywords" content="portfolio web, landing pages 400 usd, crear pagina web profesional, hacedor web, desarrollo web freelance, disenador de landing pages, sitios web rapidos, diseno web empresas, diseno web pymes, react, html5, seo optimizado">
-    <link rel="canonical" href="https://ranuk.dev/portfolio/">
     
     <!-- OpenGraph & Twitter -->
-    <meta property="og:title" content="Portfolio Web &amp; Landing Pages de Alto Impacto ($400 USD) — Ranuk IT Solutions">
-    <meta property="og:description" content="Sitios web de alto impacto y velocidad garantizada por $400 USD. Mira nuestro trabajo real: notarobot.es, bahay, flight alert y más.">
+    <meta property="og:title" content="Landing Page Profesional en 48–72h ($400 USD) — Sin WordPress | Ranuk IT Solutions">
+    <meta property="og:description" content="Landing page profesional a medida en código nativo por $400 USD en 48–72h. Sin WordPress inflado, Lighthouse 95+ y trato directo con Emilio Ranucoli (ex Booking.com y Accenture).">
     <meta property="og:url" content="https://ranuk.dev/portfolio/">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://ranuk.dev/assets/og-preview.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Portfolio Web &amp; Landing Pages de Alto Impacto ($400 USD)">
-    <meta name="twitter:description" content="Páginas ultrarrápidas para empresas por $400 USD en 48-72h. Lighthouse 95+, diseño a medida y conversión B2B.">
+    <meta name="twitter:title" content="Landing Page Profesional en 48–72h ($400 USD) — Sin WordPress | Ranuk IT Solutions">
+    <meta name="twitter:description" content="Landing page profesional a medida en código nativo por $400 USD en 48–72h. Sin WordPress inflado, Lighthouse 95+ y trato directo con Emilio Ranucoli (ex Booking.com y Accenture).">
     <meta name="twitter:image" content="https://ranuk.dev/assets/og-preview.png">
 
-    <!-- Schema.org: CollectionPage + ProfessionalService -->
-    <script type="application/ld+json">
+    <!-- Schema.org: CollectionPage + Offer + FAQPage (localized in build-i18n-pages.mjs) -->
+    <script type="application/ld+json" data-i18n-jsonld="port.jsonld">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "CollectionPage",
+      "name": "Landing Page Profesional ($400 USD) & Portfolio Web — Ranuk IT Solutions",
+      "url": "https://ranuk.dev/portfolio/",
+      "description": "Casos reales en producción y servicio de landing pages profesionales en código nativo por $400 USD en 48-72h."
+    },
+    {
+      "@type": "Offer",
+      "name": "Landing Page Profesional de Alto Impacto (48-72h, Sin WordPress)",
+      "price": "400",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Diseño y Programación de Landing Page a Medida",
+        "description": "Código nativo limpio, Lighthouse 95+, SEO técnico, integración WhatsApp/formulario y deploy en Cloudflare Pages o Vercel."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "CollectionPage",
-          "name": "Portfolio de Sitios Web y Landing Pages",
-          "url": "https://ranuk.dev/portfolio/",
-          "description": "Casos de éxito y sitios web en producción creados por Ranuk IT Solutions.",
-          "provider": {
-            "@type": "ProfessionalService",
-            "name": "Ranuk IT Solutions",
-            "url": "https://ranuk.dev"
+          "@type": "Question",
+          "name": "¿Qué incluye exactamente el paquete de $400 USD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una landing page a medida en código nativo limpio, diseño responsive, WhatsApp + formulario de leads, SEO técnico + OpenGraph y configuración de hosting."
           }
         },
         {
-          "@type": "Offer",
-          "name": "Landing Page Profesional de Alto Impacto",
-          "price": "400",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "deliveryLeadTime": {
-            "@type": "QuantitativeValue",
-            "minValue": 2,
-            "maxValue": 3,
-            "unitCode": "DAY"
-          },
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Diseño y Programación de Landing Page a Medida",
-            "description": "Desarrollo en código nativo, responsive, optimización SEO agresiva, Lighthouse 95+, 3 idiomas (ES/EN/IT) y 1 año de hosting incluido."
+          "@type": "Question",
+          "name": "¿Por qué código nativo y no WordPress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El código nativo carga en menos de 1 segundo, logra 95+ en Lighthouse, elimina mantenimiento de plugins y el código queda 100% a tu nombre."
           }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Styles & Fonts -->
@@ -514,20 +523,50 @@
             color: var(--text-muted);
             font-size: 0.9rem;
         }
+        .lang-switcher{display:inline-flex;gap:4px;background:rgba(255,255,255,.05);padding:3px;border-radius:8px;border:1px solid var(--border)}
+        .lang-btn{background:transparent;border:none;color:var(--text-muted);font-family:'JetBrains Mono',monospace;font-size:.75rem;font-weight:700;padding:4px 8px;border-radius:6px;cursor:pointer}
+        .lang-btn.active{background:var(--accent);color:#000}
+        .nav-links a.cta-btn{color:#041019 !important;font-weight:800}
+        .shiftpos-featured{background:linear-gradient(135deg,rgba(14,23,42,.95),rgba(0,240,255,.07));border:1px solid rgba(0,240,255,.38);border-radius:16px;padding:28px;margin-bottom:36px;display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center}
+        @media(max-width:860px){.shiftpos-featured{grid-template-columns:1fr}}
+        .shiftpos-cobrand{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+        .logo-pill-light{background:#fff;padding:6px 12px;border-radius:10px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+        .logo-pill-light img{height:24px;width:auto;display:block}
+        .shiftpos-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+        .shiftpos-metrics span{background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);color:#6ee7b7;font-family:'JetBrains Mono',monospace;font-size:.75rem;padding:5px 10px;border-radius:999px;font-weight:600}
+        .shiftpos-shot{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+        .shiftpos-shot img{width:100%;height:auto;display:block}
+        .faq-section{margin:60px 0;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:36px}
+        .faq-section h2{font-size:1.7rem;margin-bottom:20px;color:#fff}
+        .faq-item{border-top:1px solid var(--border);padding:16px 0}
+        .faq-item:first-of-type{border-top:none}
+        .faq-item h3{font-size:1.05rem;color:#fff;margin-bottom:6px}
+        .faq-item p{color:var(--text-muted);font-size:.95rem}
     </style>
+    <link rel="canonical" href="https://ranuk.dev/portfolio/">
+    <link rel="alternate" hreflang="es" href="https://ranuk.dev/portfolio/">
+    <link rel="alternate" hreflang="en" href="https://ranuk.dev/en/portfolio/">
+    <link rel="alternate" hreflang="it" href="https://ranuk.dev/it/portfolio/">
+    <link rel="alternate" hreflang="x-default" href="https://ranuk.dev/portfolio/">
 </head>
 <body>
 
     <header>
         <div class="container nav-inner">
-            <a href="https://ranuk.dev/" class="brand">
+            <a href="../" class="brand">
                 RANUK<span>.DEV</span>
             </a>
             <div class="nav-links">
-                <a href="#proyectos">Proyectos</a>
-                <a href="#paquete-400">Paquete $400</a>
-                <a href="../#contact" class="cta-btn">
-                    <i class="fas fa-envelope"></i> Hablemos
+                <a href="#proyectos" data-i18n="port.nav_projects">Proyectos en Vivo</a>
+                <a href="#paquete-400" data-i18n="port.nav_offer">Paquete $400</a>
+                <a href="../projects/shiftpos/" data-i18n="port.nav_shiftpos">Caso ShiftPOS</a>
+                <div class="lang-switcher" role="group" aria-label="Language">
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                    <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+                    <button type="button" class="lang-btn" data-lang="it" aria-pressed="false">IT</button>
+                </div>
+                <a href="https://wa.me/543535109748?text=Hola%20Emilio,%20me%20interesa%20crear%20mi%20landing%20page%20de%20400%20USD" class="cta-btn" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i> <span data-i18n="port.nav_wa">Hablar por WhatsApp</span>
                 </a>
             </div>
         </div>
@@ -539,59 +578,79 @@
         <section class="hero">
             <div class="badge">
                 <span class="badge-dot"></span>
-                DISPONIBLE PARA NUEVOS PROYECTOS — ENTREGA EN 48 A 72 HORAS
+                <span data-i18n="port.badge">DISPONIBLE PARA NUEVOS PROYECTOS · ENTREGA EN 48 A 72 HORAS</span>
             </div>
-            <h1>Páginas Web & Landings de <span>Alta Conversión</span></h1>
-            <p>
-                Construimos sitios web corporativos y landing pages que cargan en menos de 1 segundo (PageSpeed 95+), optimizadas para móviles, SEO y preparadas para vender desde el primer día.
-            </p>
+            <h1 data-i18n="port.h1">Landing Page Profesional a Medida en 48–72h (<span>$400 USD</span>)</h1>
+            <p data-i18n="port.hero_sub">Del primer commit al sitio publicado: trabajás directo con el ingeniero que escribe el código (ex Booking.com y Accenture), sin agencias ni WordPress inflado. Código nativo limpio, Lighthouse 95+ y código 100% tuyo.</p>
             <div class="hero-actions">
-                <a href="#paquete-400" class="cta-btn">
-                    Ver Paquete Llave en Mano ($400 USD) →
-                </a>
-                <a href="#proyectos" class="btn-secondary">
-                    Explorar Trabajos Reales
-                </a>
+                <a href="#paquete-400" class="cta-btn" data-i18n="port.hero_cta1">Ver Paquete Llave en Mano ($400 USD) →</a>
+                <a href="#proyectos" class="btn-secondary" data-i18n="port.hero_cta2">Explorar Trabajos Reales</a>
             </div>
         </section>
 
         <!-- The $400 USD Turnkey Offer -->
         <section id="paquete-400" class="offer-banner">
             <div>
-                <span class="card-tag">OFERTA LLAVE EN MANO</span>
-                <h2 class="offer-title">Tu Sitio Web Profesional por $400 USD</h2>
-                <p style="color: var(--text-muted); font-size: 1rem;">
-                    Sin complicaciones, sin constructores lentos de WordPress. Código moderno, ultraligero y listo para convertir visitas en clientes.
-                </p>
+                <span class="card-tag" data-i18n="port.offer_tag">OFERTA LLAVE EN MANO · PRECIO CERRADO</span>
+                <h2 class="offer-title" data-i18n="port.offer_title">Tu Landing Page Profesional por $400 USD</h2>
+                <p style="color: var(--text-muted); font-size: 1rem;" data-i18n="port.offer_desc">Sin constructores lentos de WordPress ni intermediarios. Código moderno ultraligero pensado para cargar en menos de 1 segundo y convertir visitas en clientes.</p>
                 <ul class="offer-features">
-                    <li><i class="fas fa-check-circle"></i> Entrega garantizada en 48–72 horas</li>
-                    <li><i class="fas fa-check-circle"></i> Velocidad extrema: 95+ Google PageSpeed</li>
-                    <li><i class="fas fa-check-circle"></i> 100% responsivo en iOS y Android</li>
-                    <li><i class="fas fa-check-circle"></i> Botón flotante directo a WhatsApp</li>
-                    <li><i class="fas fa-check-circle"></i> Formulario de contacto con alertas instantáneas</li>
-                    <li><i class="fas fa-check-circle"></i> Optimización SEO y metadatos OpenGraph</li>
-                    <li><i class="fas fa-check-circle"></i> Accesibilidad revisada según WCAG 2.1 AA</li>
-                    <li><i class="fas fa-check-circle"></i> Hosting en Cloudflare / Vercel ($0 costo recurrente)</li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f1">Entrega en 48–72 horas desde la confirmación del brief</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f2">Velocidad extrema: 95+ en Google Lighthouse</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f3">100% responsivo en iOS, Android y Desktop</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f4">Botón directo a WhatsApp + formulario con alertas al instante</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f5">SEO técnico, Schema.org JSON-LD y OpenGraph listos</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f6">HTML semántico conforme a criterios WCAG 2.1 AA</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f7">Deploy en Cloudflare Pages / Vercel ($0 costo mensual de hosting)</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span data-i18n="port.f8">100% propiedad del código fuente en tu repositorio</span></li>
                 </ul>
             </div>
             <div class="price-box">
                 <div class="price-tag">$400</div>
-                <div class="price-sub">USD · PAGO ÚNICO CERRADO</div>
-                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 24px;">
-                    50% al iniciar ($200) · 50% al entregar y aprobar ($200)
-                </p>
-                <a href="../#contact" class="cta-btn" style="width: 100%; justify-content: center;">
-                    <i class="fas fa-envelope"></i> Reservar Proyecto Ahora
+                <div class="price-sub" data-i18n="port.price_sub">USD · PAGO ÚNICO CERRADO</div>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 24px;" data-i18n="port.price_terms">50% al iniciar ($200) · 50% al entregar y aprobar ($200)</p>
+                <a href="https://wa.me/543535109748?text=Hola%20Emilio,%20quiero%20encargar%20mi%20landing%20page%20de%20400%20USD" target="_blank" rel="noopener" class="cta-btn" style="width: 100%; justify-content: center;">
+                    <i class="fab fa-whatsapp"></i> <span data-i18n="port.price_cta">Reservar Proyecto por WhatsApp</span>
                 </a>
+                <p style="margin-top: 12px; font-size: 0.82rem;"><a href="mailto:emilio@ranuk.dev?subject=Landing%20Page%20400%20USD" style="color: var(--accent); text-decoration: none;" data-i18n="port.price_email">O escribí a emilio@ranuk.dev</a></p>
             </div>
         </section>
 
         <!-- Live Projects Grid -->
         <section id="proyectos">
             <div class="section-header">
-                <h2>Proyectos y Clientes en Vivo</h2>
-                <p>Evidencia real de sitios web en producción construidos y mantenidos por nuestro equipo.</p>
+                <h2 data-i18n="port.sec_projects_h">Proyectos Reales y Casos en Producción</h2>
+                <p data-i18n="port.sec_projects_p">Evidencia verificable de sitios web y sistemas críticos construidos y mantenidos por Ranuk IT Solutions.</p>
             </div>
+
+            <!-- Featured Enterprise Case Study: Ranuk ShiftPOS x SkiLagorai -->
+            <article class="shiftpos-featured">
+                <div>
+                    <div class="shiftpos-cobrand">
+                        <span class="logo-pill-light">
+                            <img src="../assets/shiftpos/logos/shiftpos-icon-512.png" alt="Ranuk ShiftPOS" width="24" height="24">
+                            <strong style="color:#0f172a;font-size:.82rem;">ShiftPOS™</strong>
+                        </span>
+                        <span style="color:var(--accent);font-weight:800;">×</span>
+                        <span class="logo-pill-light">
+                            <img src="../assets/shiftpos/logos/skilagorai-logo.png" alt="SkiLagorai" width="90" height="24">
+                        </span>
+                    </div>
+                    <span class="card-tag" data-i18n="shiftpos.badge">EN PRODUCCIÓN DIARIA · ALPES ITALIANOS (2.060 M)</span>
+                    <h3 class="card-title" style="font-size:1.65rem;" data-i18n="shiftpos.card_title">Ranuk ShiftPOS™ × SkiLagorai</h3>
+                    <p class="card-desc" data-i18n="shiftpos.card_desc">Sistema operativo de gestión de turnos, fichaje táctil en 1 toque, analítica Data Science determinista (<1 ms) y nómina Excel de 25 hojas automatizada corriendo en producción diaria en dos refugios de alta montaña (Chalet Heidi 1.615 m y Chalet Paradiso 2.060 m) para Funivie Lagorai S.p.A.</p>
+                    <div class="shiftpos-metrics">
+                        <span data-i18n="shiftpos.m1">Go Nativo <15 MB RAM</span>
+                        <span data-i18n="shiftpos.m2">2 Chalets en tiempo real</span>
+                        <span data-i18n="shiftpos.m3">25 hojas Excel auto</span>
+                        <span data-i18n="shiftpos.m4">OTA SHA-256 <1s</span>
+                    </div>
+                    <a href="../projects/shiftpos/" class="cta-btn" data-i18n="shiftpos.card_cta">Ver Caso de Éxito Completo →</a>
+                </div>
+                <a href="../projects/shiftpos/" class="shiftpos-shot" aria-label="Ranuk ShiftPOS Kiosk UI">
+                    <img src="../assets/shiftpos/01_bacheca_kiosk_winter.png" alt="Ranuk ShiftPOS × SkiLagorai Bacheca Operativa Kiosk" loading="lazy">
+                </a>
+            </article>
 
             <div class="portfolio-grid">
                 
@@ -732,16 +791,35 @@
             </div>
         </section>
 
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <h2 data-i18n="port.faq_h">Preguntas Frecuentes (Paquete Landing $400 USD)</h2>
+            <div class="faq-item">
+                <h3 data-i18n="port.faq_q1">¿Qué incluye exactamente el paquete de $400 USD?</h3>
+                <p data-i18n="port.faq_a1">Una landing page a medida escrita en código nativo limpio (HTML5/CSS3/JS o React), diseño responsive mobile-first, botón de WhatsApp + formulario de leads, SEO técnico + OpenGraph y configuración de hosting en Cloudflare Pages o Vercel.</p>
+            </div>
+            <div class="faq-item">
+                <h3 data-i18n="port.faq_q2">¿Por qué código nativo y no WordPress?</h3>
+                <p data-i18n="port.faq_a2">Las plantillas de WordPress cargan plugins pesados, requieren mantenimiento constante de seguridad y penalizan Core Web Vitals. El código nativo carga en menos de 1 segundo, logra 95+ en Lighthouse y no paga licencias de plugins.</p>
+            </div>
+            <div class="faq-item">
+                <h3 data-i18n="port.faq_q3">¿Cómo funciona el pago y la propiedad del código?</h3>
+                <p data-i18n="port.faq_a3">50% ($200 USD) al iniciar y 50% ($200 USD) cuando aprobás la vista previa en vivo. Todo el código fuente y el repositorio quedan 100% a tu nombre.</p>
+            </div>
+            <div class="faq-item">
+                <h3 data-i18n="port.faq_q4">¿En cuánto tiempo está publicada?</h3>
+                <p data-i18n="port.faq_a4">Entre 48 y 72 horas a partir de confirmar tus textos base, logo, colores y medios de contacto.</p>
+            </div>
+        </section>
+
         <!-- Authority / Bio Section -->
         <section class="authority-box">
             <div class="avatar-circle">
                 ER
             </div>
             <div class="authority-content">
-                <h3>Ingeniería Senior a cargo de Emilio Ranucoli</h3>
-                <p>
-                    Con trayectoria en compañías multinacionales como <strong>Booking.com</strong> y <strong>Accenture</strong>, no trabajamos como una agencia convencional que delega tu proyecto en pasantes. Cada sitio web y landing page es diseñado, programado y optimizado por un ingeniero senior para maximizar velocidad, diseño y conversión de clientes.
-                </p>
+                <h3 data-i18n="port.auth_h">Ingeniería Senior Directa — Cero Intermediarios</h3>
+                <p data-i18n="port.auth_p">Desarrollado personalmente por <strong>Emilio Ranucoli</strong> (Ingeniero en Sistemas UTN, ex <strong>Booking.com</strong> Ámsterdam y <strong>Accenture</strong> Roma, certificado AWS/IBM/Azure). El mismo estándar de velocidad y calidad de sistemas de 5M+ registros, bajado a tu empresa.</p>
             </div>
         </section>
 
@@ -749,15 +827,21 @@
 
     <footer>
         <div class="container">
-            <p>© 2026 Ranuk IT Solutions · Emilio Ranucoli · Todos los derechos reservados.</p>
-            <p style="margin-top: 8px; font-size: 0.8rem;">
-                <a href="https://ranuk.dev/" style="color: var(--accent); text-decoration: none;">ranuk.dev</a> · 
-                <a href="https://audit.ranuk.dev/enterprise" style="color: var(--text-muted); text-decoration: none;">Licencias B2B</a> · 
+            <p>© 2026 Ranuk IT Solutions · Emilio Ranucoli</p>
+            <p style="margin-top: 8px; font-size: 0.84rem; display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+                <a href="../" style="color: var(--accent); text-decoration: none;">ranuk.dev</a>
+                <a href="../ranuk-it/" style="color: var(--text-muted); text-decoration: none;">Ranuk IT Solutions</a>
+                <a href="../projects/shiftpos/" style="color: var(--text-muted); text-decoration: none;" data-i18n="footer.shiftpos">Caso ShiftPOS</a>
+                <a href="../ranuk-it/ada/" style="color: var(--text-muted); text-decoration: none;">ADA / WCAG</a>
+                <a href="../privacy/" style="color: var(--text-muted); text-decoration: none;" data-i18n="footer.privacy">Privacidad</a>
+                <a href="../terms/" style="color: var(--text-muted); text-decoration: none;" data-i18n="footer.terms">Términos</a>
                 <a href="mailto:emilio@ranuk.dev" style="color: var(--text-muted); text-decoration: none;">emilio@ranuk.dev</a>
             </p>
         </div>
     </footer>
 
+    <script src="../js/i18n.js?v=362bcf84" defer></script>
+    <script>document.addEventListener('DOMContentLoaded',function(){if(window.i18n&&typeof window.i18n.init==='function')window.i18n.init();});</script>
     <script defer src="../js/ranuk-analytics.js"></script>
 </body>
 </html>

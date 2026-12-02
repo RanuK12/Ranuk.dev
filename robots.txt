@@ -11,6 +11,7 @@ Allow: /debates/
 Allow: /closer/
 Allow: /arena/
 Allow: /portfolio/
+Allow: /projects/
 Allow: /privacy/
 Allow: /terms/
 Allow: /ranuk-it/
@@ -54,9 +55,6 @@ Disallow: /
 # Sitemap
 Sitemap: https://ranuk.dev/sitemap.xml
 
-# Polite crawling
-Crawl-delay: 10
-
 # ─── Google Images ──────────────────────────────────────────
 User-agent: Googlebot-Image
 Allow: /assets/
@@ -71,6 +69,6 @@ Disallow: /assets/*.pdf$
 User-agent: Googlebot-News
 Disallow: /
 
-# ─── AdsBot (prevenir crawling de anuncios internos) ────────
+# ─── AdsBot (permitir evaluación de calidad de landings) ────
 User-agent: AdsBot-Google
-Disallow: /
+Allow: /

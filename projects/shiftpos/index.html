@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <script defer src="../../js/ga.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranuk ShiftPOS™ × SkiLagorai — Caso de Éxito Enterprise (2.060 m) | Ranuk IT Solutions</title>
+  <meta name="description" content="Cómo diseñamos y desplegamos Ranuk ShiftPOS™ en producción diaria para SkiLagorai (Passo Brocon, Dolomitas): fichaje táctil multi-sede en Go (&lt;15 MB RAM), Data Science &lt;1ms y Excel 25 hojas.">
+  <meta name="keywords" content="Ranuk ShiftPOS, SkiLagorai, Funivie Lagorai, POS touch Go, gestión de turnos alta montaña, fichaje táctil multi-sede, D.Lgs 66/2003, Data Science determinista, software a medida hotelería, Ranuk IT Solutions">
+  <meta name="author" content="Emilio Ranucoli">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ranuk IT Solutions">
+  <meta property="og:url" content="https://ranuk.dev/projects/shiftpos/">
+  <meta property="og:title" content="Ranuk ShiftPOS™ × SkiLagorai — Caso de Éxito Enterprise (2.060 m) | Ranuk IT Solutions">
+  <meta property="og:description" content="Cómo diseñamos y desplegamos Ranuk ShiftPOS™ en producción diaria para SkiLagorai (Passo Brocon, Dolomitas): fichaje táctil multi-sede en Go (&lt;15 MB RAM), Data Science &lt;1ms y Excel 25 hojas.">
+  <meta property="og:image" content="https://ranuk.dev/assets/shiftpos/01_bacheca_kiosk_winter.png">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ranuk_dev">
+  <meta name="twitter:title" content="Ranuk ShiftPOS™ × SkiLagorai — Caso de Éxito Enterprise (2.060 m) | Ranuk IT Solutions">
+  <meta name="twitter:description" content="Cómo diseñamos y desplegamos Ranuk ShiftPOS™ en producción diaria para SkiLagorai (Passo Brocon, Dolomitas): fichaje táctil multi-sede en Go (&lt;15 MB RAM), Data Science &lt;1ms y Excel 25 hojas.">
+  <meta name="twitter:image" content="https://ranuk.dev/assets/shiftpos/01_bacheca_kiosk_winter.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Ranuk ShiftPOS",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows, Linux, macOS, Web",
+        "url": "https://ranuk.dev/projects/shiftpos/",
+        "image": "https://ranuk.dev/assets/shiftpos/01_bacheca_kiosk_winter.png",
+        "description": "Mission-critical touchscreen shift management, 1-tap time-clock, deterministic <1ms Data Science analytics (OLS, EWMA, Z-Score), and automated 25-sheet Excel payroll deployed in live production for SkiLagorai (Passo Brocon, Italy).",
+        "creator": {
+          "@type": "Organization",
+          "name": "Ranuk IT Solutions",
+          "url": "https://ranuk.dev/ranuk-it/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ranuk.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "Ranuk IT Solutions", "item": "https://ranuk.dev/ranuk-it/" },
+          { "@type": "ListItem", "position": 3, "name": "Ranuk ShiftPOS × SkiLagorai", "item": "https://ranuk.dev/projects/shiftpos/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="../../assets/shiftpos/logos/shiftpos-icon-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;600;700&family=Fraunces:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --bg-deep: #060a14;
+      --bg-card: rgba(13, 21, 38, 0.78);
+      --bg-glass: rgba(10, 16, 30, 0.9);
+      --cyan: #00f0ff;
+      --emerald: #10eb9b;
+      --amber: #f59e0b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.1);
+      --border-hi: rgba(0, 240, 255, 0.38);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(circle at 14% 12%, rgba(0, 240, 255, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 86% 18%, rgba(16, 235, 155, 0.11) 0%, transparent 44%),
+        linear-gradient(rgba(148, 163, 184, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 60px 60px, 60px 60px;
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    a { color: inherit; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Sticky Topbar */
+    .topbar {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--bg-glass);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; min-height: 68px; flex-wrap: wrap; padding: 10px 0;
+    }
+    .brand-link {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; font-weight: 800; letter-spacing: -0.02em; font-size: 0.98rem;
+    }
+    .brand-link img { width: 32px; height: 32px; border-radius: 50%; box-shadow: 0 0 12px rgba(0,240,255,0.4); }
+    .nav-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .nav-pill {
+      text-decoration: none; font-size: 0.85rem; font-weight: 600;
+      color: var(--text-muted); padding: 7px 12px; border-radius: 8px;
+      border: 1px solid transparent; transition: 0.2s;
+    }
+    .nav-pill:hover { color: #fff; border-color: var(--border); background: rgba(255,255,255,0.04); }
+    .lang-switcher {
+      display: inline-flex; gap: 3px; background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border); border-radius: 8px; padding: 3px;
+    }
+    .lang-btn {
+      background: transparent; border: none; color: var(--text-muted);
+      font-family: 'Fira Code', monospace; font-size: 0.74rem; font-weight: 700;
+      padding: 4px 8px; border-radius: 6px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--cyan); color: #041019; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 13px 22px; border-radius: 12px; font-weight: 700; font-size: 0.94rem;
+      text-decoration: none; cursor: pointer; transition: all 0.22s; border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--cyan), var(--emerald));
+      color: #041019; box-shadow: 0 8px 26px rgba(0, 240, 255, 0.25);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(0, 240, 255, 0.38); }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.04); color: #fff; border-color: var(--border);
+    }
+    .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); background: rgba(0, 240, 255, 0.08); }
+
+    /* Hero */
+    .hero { padding: 64px 0 48px; }
+    .cobrand-strip {
+      display: flex; align-items: center; justify-content: center; gap: 14px;
+      flex-wrap: wrap; margin-bottom: 22px;
+    }
+    .logo-pill {
+      background: #ffffff; color: #0f172a;
+      padding: 8px 16px; border-radius: 12px;
+      display: inline-flex; align-items: center; gap: 10px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.25);
+    }
+    .logo-pill img { height: 28px; width: auto; display: block; object-fit: contain; }
+    .logo-pill span { font-weight: 800; font-size: 0.88rem; letter-spacing: -0.01em; }
+    .cobrand-x { font-family: 'Fira Code', monospace; font-weight: 800; color: var(--cyan); font-size: 1.1rem; }
+
+    .live-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: 'Fira Code', monospace; font-size: 0.78rem; font-weight: 700;
+      color: var(--emerald); background: rgba(16, 235, 155, 0.1);
+      border: 1px solid rgba(16, 235, 155, 0.35);
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
+    }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 10px var(--emerald); }
+
+    .hero-head { text-align: center; max-width: 920px; margin: 0 auto 36px; }
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.45rem); font-weight: 900;
+      line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 18px;
+    }
+    .hero h1 em {
+      font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 800;
+      background: linear-gradient(120deg, var(--cyan), var(--emerald));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-sub { font-size: 1.08rem; color: #cbd5e1; max-width: 780px; margin: 0 auto 26px; }
+    .hero-ctas { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 28px; }
+
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+      max-width: 920px; margin: 0 auto 40px;
+    }
+    @media (max-width: 760px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+    .kpi-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 16px 14px; text-align: center;
+    }
+    .kpi-card i { color: var(--cyan); font-size: 1.15rem; margin-bottom: 6px; display: block; }
+    .kpi-card strong { font-family: 'Fira Code', monospace; font-size: 0.9rem; color: #fff; display: block; }
+
+    /* Video Showcase */
+    .video-shell {
+      background: linear-gradient(160deg, rgba(15, 23, 42, 0.92), rgba(6, 10, 20, 0.96));
+      border: 1px solid var(--border-hi); border-radius: 22px; padding: 20px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65), 0 0 40px rgba(0, 240, 255, 0.09);
+      max-width: 980px; margin: 0 auto;
+    }
+    .video-toolbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
+    }
+    .video-label { font-family: 'Fira Code', monospace; font-size: 0.78rem; color: var(--cyan); }
+    .video-controls { display: flex; gap: 8px; flex-wrap: wrap; }
+    .mini-btn {
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #e2e8f0; border-radius: 8px; padding: 6px 12px;
+      font-size: 0.78rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .mini-btn:hover { border-color: var(--cyan); color: var(--cyan); }
+    .video-frame {
+      position: relative; border-radius: 14px; overflow: hidden;
+      background: #000; border: 1px solid rgba(255,255,255,0.08);
+    }
+    .video-frame.is-vertical { max-width: 360px; margin: 0 auto; }
+    .video-frame video { width: 100%; height: auto; display: block; max-height: 620px; object-fit: contain; }
+
+    /* Sections */
+    .section { padding: 68px 0; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+    .sec-head { text-align: center; max-width: 780px; margin: 0 auto 40px; }
+    .sec-head h2 { font-size: clamp(1.7rem, 3.2vw, 2.35rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .sec-head p { color: var(--text-muted); font-size: 1rem; }
+
+    /* Challenge -> Solution -> Impact */
+    .csi-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .csi-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 28px 30px;
+    }
+    .csi-card.highlight { border-color: var(--border-hi); background: linear-gradient(155deg, rgba(13, 24, 44, 0.9), rgba(6, 12, 24, 0.95)); }
+    .csi-card h3 { font-size: 1.25rem; color: var(--cyan); margin-bottom: 12px; font-weight: 800; }
+    .csi-card p, .csi-card li { color: #cbd5e1; font-size: 0.98rem; }
+    .csi-card ul { list-style: none; display: grid; gap: 12px; margin-top: 8px; }
+    .csi-card li { padding-left: 22px; position: relative; }
+    .csi-card li::before { content: '▸'; position: absolute; left: 0; color: var(--emerald); font-weight: 800; }
+    .csi-card code {
+      font-family: 'Fira Code', monospace; font-size: 0.85em;
+      background: rgba(0, 240, 255, 0.1); color: #a5f3fc; padding: 2px 6px; border-radius: 5px;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 40px;
+    }
+    @media (max-width: 820px) { .gallery-grid { grid-template-columns: 1fr; } }
+    .shot-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 16px; overflow: hidden; cursor: zoom-in;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+      display: flex; flex-direction: column;
+    }
+    .shot-card:hover { transform: translateY(-4px); border-color: var(--cyan); box-shadow: 0 18px 40px rgba(0,0,0,0.5); }
+    .shot-img-wrap { aspect-ratio: 16 / 10; background: #09101f; overflow: hidden; position: relative; }
+    .shot-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s; }
+    .shot-card:hover .shot-img-wrap img { transform: scale(1.025); }
+    .shot-zoom-badge {
+      position: absolute; bottom: 10px; right: 10px;
+      background: rgba(6,10,20,0.82); color: var(--cyan); border: 1px solid var(--border-hi);
+      border-radius: 8px; padding: 4px 9px; font-size: 0.74rem; font-family: 'Fira Code', monospace;
+    }
+    .shot-cap { padding: 14px 18px; font-size: 0.9rem; color: #cbd5e1; border-top: 1px solid var(--border); }
+
+    /* iPhone Mockup Row for Screenshot 07 */
+    .mobile-showcase {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 22px; padding: 32px;
+      display: grid; grid-template-columns: 310px 1fr; gap: 36px; align-items: center;
+    }
+    @media (max-width: 820px) { .mobile-showcase { grid-template-columns: 1fr; justify-items: center; text-align: center; } }
+    .iphone-frame {
+      width: 280px; padding: 12px; border-radius: 40px;
+      background: linear-gradient(145deg, #1e293b, #090d16);
+      border: 3px solid #334155;
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.7), inset 0 0 0 2px rgba(255,255,255,0.08);
+      cursor: zoom-in;
+    }
+    .iphone-notch { width: 92px; height: 18px; background: #05080f; border-radius: 999px; margin: 0 auto 10px; }
+    .iphone-screen { border-radius: 26px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); }
+    .iphone-screen img { width: 100%; height: auto; display: block; }
+
+    /* CTA Box */
+    .cta-box {
+      background: linear-gradient(135deg, rgba(0, 240, 255, 0.12), rgba(16, 235, 155, 0.08));
+      border: 1px solid var(--border-hi); border-radius: 24px; padding: 44px 32px; text-align: center;
+    }
+    .cta-box h2 { font-size: clamp(1.55rem, 3vw, 2.2rem); margin-bottom: 12px; }
+    .cta-box p { color: #cbd5e1; max-width: 680px; margin: 0 auto 26px; }
+    .cta-actions { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 9999;
+      background: rgba(3, 6, 14, 0.94); backdrop-filter: blur(12px);
+      display: none; flex-direction: column; align-items: center; justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: min(94vw, 1280px); max-height: 78vh; border-radius: 12px; border: 1px solid var(--border-hi); box-shadow: 0 24px 80px rgba(0,0,0,0.85); }
+    .lightbox-cap { color: #e2e8f0; margin-top: 14px; font-size: 0.94rem; text-align: center; max-width: 780px; }
+    .lightbox-bar { display: flex; gap: 10px; margin-top: 14px; }
+    .lightbox-close {
+      position: absolute; top: 18px; right: 22px;
+      background: rgba(255,255,255,0.1); border: 1px solid var(--border);
+      color: #fff; width: 42px; height: 42px; border-radius: 50%;
+      font-size: 1.2rem; cursor: pointer;
+    }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 30px 24px; text-align: center;
+      color: var(--text-muted); font-size: 0.86rem;
+    }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--cyan); }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 16px; }
+      .topbar-inner { gap: 8px; }
+      .nav-actions { gap: 6px; width: 100%; justify-content: flex-start; flex-wrap: wrap; }
+      .nav-pill { padding: 5px 7px; font-size: 0.76rem; }
+      .hero { padding: 36px 0 32px; }
+      .cobrand-strip { gap: 8px; }
+      .logo-pill { padding: 6px 11px; }
+      .logo-pill img { height: 22px; }
+      .live-badge { font-size: 0.7rem; padding: 5px 12px; text-align: center; line-height: 1.4; }
+      .hero h1 { font-size: 1.85rem; }
+      .hero-sub { font-size: 0.96rem; }
+      .btn { padding: 11px 16px; font-size: 0.88rem; max-width: 100%; justify-content: center; }
+      .kpi-grid { gap: 10px; }
+      .kpi-card { padding: 12px 10px; }
+      .kpi-card strong { font-size: 0.8rem; }
+      .video-shell { padding: 14px; }
+      .csi-card { padding: 20px 18px; }
+      .mobile-showcase { padding: 20px 16px; }
+      .iphone-frame { width: min(260px, 100%); }
+      .cta-box { padding: 28px 18px; }
+    }
+  </style>
+    <link rel="canonical" href="https://ranuk.dev/projects/shiftpos/">
+    <link rel="alternate" hreflang="es" href="https://ranuk.dev/projects/shiftpos/">
+    <link rel="alternate" hreflang="en" href="https://ranuk.dev/en/projects/shiftpos/">
+    <link rel="alternate" hreflang="it" href="https://ranuk.dev/it/projects/shiftpos/">
+    <link rel="alternate" hreflang="x-default" href="https://ranuk.dev/projects/shiftpos/">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../../" class="brand-link">
+        <img src="../../assets/shiftpos/logos/ranuk-emblem-256.png" alt="Ranuk IT Solutions" width="32" height="32">
+        <span>Ranuk IT Solutions <span style="color:var(--cyan);font-weight:600;">· ShiftPOS™</span></span>
+      </a>
+      <div class="nav-actions">
+        <a href="../../ranuk-it/" class="nav-pill">Ranuk IT</a>
+        <a href="../../portfolio/" class="nav-pill">Portfolio $400</a>
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="it" aria-pressed="false">IT</button>
+        </div>
+        <a href="https://wa.me/543535109748?text=Hola%20Emilio,%20vi%20el%20caso%20Ranuk%20ShiftPOS%20en%20SkiLagorai%20y%20quiero%20consultar%20por%20software%20a%20medida" target="_blank" rel="noopener" class="btn btn-primary" style="padding:8px 14px;font-size:0.84rem;">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="cobrand-strip">
+          <div class="logo-pill">
+            <img src="../../assets/shiftpos/logos/shiftpos-icon-512.png" alt="Ranuk ShiftPOS Icon">
+            <span>Ranuk ShiftPOS™</span>
+          </div>
+          <span class="cobrand-x">×</span>
+          <div class="logo-pill">
+            <img src="../../assets/shiftpos/logos/skilagorai-logo.png" alt="SkiLagorai Funivie Lagorai S.p.A.">
+          </div>
+          <div class="logo-pill">
+            <img src="../../assets/shiftpos/logos/chalet-heidi-logo.png" alt="Chalet Heidi Passo Brocon">
+          </div>
+        </div>
+
+        <div class="hero-head">
+          <div class="live-badge">
+            <span class="live-dot"></span>
+            <span data-i18n="shiftpos.badge">EN PRODUCCIÓN DIARIA · ALPES ITALIANOS (2.060 M)</span>
+          </div>
+          <h1 data-i18n="shiftpos.hero_h1">Ingeniería de Misión Crítica en Alta Montaña: <em>Ranuk ShiftPOS™</em> en SkiLagorai</h1>
+          <p class="hero-sub" data-i18n="shiftpos.hero_sub">Cómo diseñamos y desplegamos en producción diaria real el sistema operativo táctil en Go que digitaliza turnos, fichaje, analítica Data Science (<1 ms) y nómina Excel automatizada en dos refugios alpinos de Passo Brocon (1.615 m y 2.060 m, Trentino — Dolomitas).</p>
+          <div class="hero-ctas">
+            <a href="#contacto-b2b" class="btn btn-primary" data-i18n="shiftpos.hero_cta_demo">Solicitar Software Operativo a Medida →</a>
+            <a href="#video-showcase" class="btn btn-ghost"><i class="fas fa-play"></i> <span data-i18n="shiftpos.hero_cta_video">Ver Video Promocional 30fps</span></a>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card"><i class="fas fa-microchip"></i><strong data-i18n="shiftpos.m1">Go Nativo <15 MB RAM</strong></div>
+          <div class="kpi-card"><i class="fas fa-mountain"></i><strong data-i18n="shiftpos.m2">2 Chalets en tiempo real</strong></div>
+          <div class="kpi-card"><i class="fas fa-file-excel"></i><strong data-i18n="shiftpos.m3">25 hojas Excel auto</strong></div>
+          <div class="kpi-card"><i class="fas fa-shield-halved"></i><strong data-i18n="shiftpos.m4">OTA SHA-256 <1s</strong></div>
+        </div>
+
+        <!-- 30FPS PROMO VIDEO PLAYER -->
+        <div class="video-shell" id="video-showcase">
+          <div class="video-toolbar">
+            <span class="video-label"><i class="fas fa-film"></i> <span data-i18n="shiftpos.video_label">Film de Producto Motion Graphics 30fps · Interfaz Real en Producción (Datos Demo Sanitizados)</span></span>
+            <div class="video-controls">
+              <button type="button" class="mini-btn" id="btn-mute"><i class="fas fa-volume-xmark"></i> <span>Unmute</span></button>
+              <button type="button" class="mini-btn" id="btn-aspect"><i class="fas fa-mobile-screen"></i> <span data-i18n="shiftpos.video_btn_mobile">Ver Versión Vertical 9:16</span></button>
+            </div>
+          </div>
+          <div class="video-frame" id="video-frame">
+            <video id="shiftpos-video"
+                   src="../../assets/shiftpos/promo/Ranuk_ShiftPOS_SkiLagorai_Promo_16x9.mp4"
+                   data-video-es="../../assets/shiftpos/promo/Ranuk_ShiftPOS_SkiLagorai_Promo_16x9.mp4"
+                   data-video-en="../../assets/shiftpos/promo/Ranuk_ShiftPOS_SkiLagorai_Promo_EN_16x9.mp4"
+                   data-video-it="../../assets/shiftpos/promo/Ranuk_ShiftPOS_SkiLagorai_Promo_16x9.mp4"
+                   data-src="../../assets/shiftpos/promo/Ranuk_ShiftPOS_SkiLagorai_Promo_9x16.mp4"
+                   poster="../../assets/shiftpos/01_bacheca_kiosk_winter.png"
+                   controls muted playsinline preload="metadata"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHALLENGE -> SOLUTION -> IMPACT -->
+    <section class="section" id="arquitectura">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i18n="shiftpos.csi_title">Desafío → Arquitectura → Impacto Real</h2>
+        </div>
+        <div class="csi-grid">
+          <article class="csi-card">
+            <h3 data-i18n="shiftpos.challenge_h">01 · El Desafío en Alta Montaña</h3>
+            <p data-i18n="shiftpos.challenge_p">El centro de esquí italiano <strong>SkiLagorai · Funivie Lagorai S.p.A.</strong> (Passo Brocon, Trentino) opera dos refugios gastronómicos en simultáneo: <strong>Chalet Heidi</strong> (1.615 m) y <strong>Chalet Paradiso</strong> (2.060 m). Necesitaban digitalizar turnos y fichajes sobre terminales POS touchscreen Windows existentes, garantizar privacidad Zero-Trust en pantallas compartidas, cumplir la normativa laboral italiana (D.Lgs. 66/2003) y dar control móvil remoto en tiempo real a la Dirección.</p>
+          </article>
+
+          <article class="csi-card highlight">
+            <h3 data-i18n="shiftpos.solution_h">02 · La Solución Ranuk ShiftPOS™</h3>
+            <ul>
+              <li data-i18n="shiftpos.solution_li1"><strong>Binario Nativo en Go (<15 MB RAM):</strong> Corre fluido en terminales POS Windows táctiles existentes sin instalar runtimes pesados ni reemplazar hardware.</li>
+              <li data-i18n="shiftpos.solution_li2"><strong>Sincronización Multi-Chalet a 2.060 m:</strong> Túnel HTTPS cifrado conectando Chalet Heidi (1.615 m), Chalet Paradiso (2.060 m) y acceso móvil remoto para la Dirección.</li>
+              <li data-i18n="shiftpos.solution_li3"><strong>Seguridad Zero-Trust en Pantallas Compartidas:</strong> Fichaje en 1 toque con redondeo determinista a media hora (<code>:00 / :30</code>), manteniendo contabilidad y panel directivo aislados.</li>
+              <li data-i18n="shiftpos.solution_li4"><strong>Motor Data Science Determinista en <1 ms:</strong> Regresión <code>OLS</code>, suavizado <code>EWMA</code> y detección de anomalías <code>Z-Score</code> ejecutados en milisegundos sin latencia cloud.</li>
+              <li data-i18n="shiftpos.solution_li5"><strong>Exportación Excel Automática (25 hojas con fórmulas vivas) en Google Drive:</strong> Cumplimiento laboral italiano (<code>D.Lgs. 66/2003</code>) y actualizaciones OTA verificadas con <code>SHA-256</code> en &lt;1 segundo.</li>
+            </ul>
+          </article>
+
+          <article class="csi-card">
+            <h3 data-i18n="shiftpos.impact_h">03 · Impacto Operativo Verificado</h3>
+            <ul>
+              <li data-i18n="shiftpos.impact_li1"><strong>Cero inversión en hardware nuevo:</strong> Desplegado directamente sobre los terminales POS touchscreen ya instalados en ambos refugios.</li>
+              <li data-i18n="shiftpos.impact_li2"><strong>Visibilidad móvil 24/7 para Dirección:</strong> Asistencia en vivo, anuncios de bacheca, cobertura por turno y estado meteo/webcams desde el teléfono.</li>
+              <li data-i18n="shiftpos.impact_li3"><strong>Fin de la carga manual de horas:</strong> Liquidación mensual multi-sede exportada automáticamente a Excel (25 hojas con fórmulas vivas) en Google Drive.</li>
+              <li data-i18n="shiftpos.impact_li4"><strong>Showcase 100% Sanitizado:</strong> Todas las capturas y videos utilizan personal ficticio de demostración — cero datos reales de empleados ni enlaces privados de producción.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 7-SCREENSHOT GALLERY + LIGHTBOX -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i18n="shiftpos.gallery_h">Galería Interactiva de la Interfaz (2x Retina · Datos Demo Sanitizados)</h2>
+          <p data-i18n="shiftpos.gallery_sub">Hacé clic en cualquier captura para abrirla con zoom en pantalla completa.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card" data-idx="0">
+            <div class="shot-img-wrap">
+              <img src="../../assets/shiftpos/01_bacheca_kiosk_winter.png" alt="Bacheca Operativa Kiosk" loading="lazy">
+              <span class="shot-zoom-badge"><i class="fas fa-magnifying-glass-plus"></i> 2x</span>
+            </div>
+            <figcaption class="shot-cap" data-i18n="shiftpos.cap1">01 · Bacheca Operativa Kiosk — Anuncios diarios, turnos de bar, checklist y meteo/webcams de Passo Brocon.</figcaption>
+          </figure>
+
+          <figure class="shot-card" data-idx="1">
+            <div class="shot-img-wrap">
+              <img src="../../assets/shiftpos/02_staff_picker_multisede.png" alt="Selector Multi-Sede en Vivo" loading="lazy">
+              <span class="shot-zoom-badge"><i class="fas fa-magnifying-glass-plus"></i> 2x</span>
+            </div>
+            <figcaption class="shot-cap" data-i18n="shiftpos.cap2">02 · Selector Multi-Sede en Vivo — Operación simultánea de Chalet Heidi (1.615 m) y Chalet Paradiso (2.060 m).</figcaption>
+          </figure>
+
+          <figure class="shot-card" data-idx="2">
+            <div class="shot-img-wrap">
+              <img src="../../assets/shiftpos/03_timbratura_live_punch.png" alt="Fichaje Táctil en 1 Toque" loading="lazy">
+              <span class="shot-zoom-badge"><i class="fas fa-magnifying-glass-plus"></i> 2x</span>
+            </div>
+            <figcaption class="shot-cap" data-i18n="shiftpos.cap3">03 · Fichaje Táctil en 1 Toque (Live Punch Clock) — Diseñado para horas pico de servicio sin fricción.</figcaption>
+          </figure>
+
+          <figure class="shot-card" data-idx="3">
+            <div class="shot-img-wrap">
+              <img src="../../assets/shiftpos/04_touch_time_picker.png" alt="Selector Horario Táctil Exacto" loading="lazy">
+              <span class="shot-zoom-badge"><i class="fas fa-magnifying-glass-plus"></i> 2x</span>
+            </div>
+            <figcaption class="shot-cap" data-i18n="shiftpos.cap4">04 · Selector Horario Táctil Exacto (:00 / :30) — Redondeo determinista a media hora sin ambigüedades.</figcaption>
+          </figure>
+
+          <figure class="shot-card" data-idx="4">
+            <div class="shot-img-wrap">
+              <img src="../../assets/shiftpos/05_direzione_dashboard.png" alt="Panel de Dirección y Data Science Determinístico" loading="lazy">
+              <span class="shot-zoom-badge"><i class="fas fa-magnifying-glass-plus"></i> 2x</span>
+            </div>
+            <figcaption class="shot-cap" data-i18n="shiftpos.cap5">05 · Panel de Dirección & Data Science Determinístico — OLS, EWMA, Z-Score en <1 ms y sincronización Google Drive.</figcaption>
+          </figure>
+
+          <figure class="shot-card" data-idx="5">
+            <div class="shot-img-wrap">
+              <img src="../../assets/shiftpos/06_agenda_mensile_multisede.png" alt="Agenda Mensual Multi-Sede y Contabilidad" loading="lazy">
+              <span class="shot-zoom-badge"><i class="fas fa-magnifying-glass-plus"></i> 2x</span>
+            </div>
+            <figcaption class="shot-cap" data-i18n="shiftpos.cap6">06 · Agenda Mensual Multi-Sede & Contabilidad — Matriz completa que alimenta el Excel automático de 25 hojas.</figcaption>
+          </figure>
+        </div>
+
+        <!-- iPhone Device Frame for Screenshot 07 -->
+        <div class="mobile-showcase">
+          <div class="iphone-frame shot-card" data-idx="6" style="background:linear-gradient(145deg,#1e293b,#090d16);border-radius:40px;padding:12px;">
+            <div class="iphone-notch"></div>
+            <div class="iphone-screen">
+              <img src="../../assets/shiftpos/07_mobile_responsive_kiosk.png" alt="Vista Mobile Responsive iPhone Ranuk ShiftPOS" loading="lazy">
+            </div>
+          </div>
+          <div>
+            <span class="live-badge" style="margin-bottom:12px;"><i class="fas fa-mobile-screen"></i> REMOTE MANAGEMENT · iOS &amp; ANDROID</span>
+            <h3 style="font-size:1.5rem; margin-bottom:12px;" data-i18n="shiftpos.cap7">07 · Vista Mobile Responsive (iPhone) — Control operativo y gerencial desde cualquier punto de la montaña.</h3>
+            <p style="color:#cbd5e1; margin-bottom:18px;">HTTPS Zero-Trust · Responsive Kiosk + Direzione · 24/7 Sync</p>
+            <div class="cobrand-strip" style="justify-content:flex-start; margin-bottom:0;">
+              <div class="logo-pill" style="padding:6px 12px;">
+                <img src="../../assets/shiftpos/logos/skilagorai-logo.png" alt="SkiLagorai" style="height:22px;">
+              </div>
+              <div class="logo-pill" style="padding:6px 12px;">
+                <img src="../../assets/shiftpos/logos/chalet-heidi-logo.png" alt="Chalet Heidi" style="height:22px;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B2B CTA -->
+    <section class="section" id="contacto-b2b">
+      <div class="container">
+        <div class="cta-box">
+          <h2 data-i18n="shiftpos.cta_h">¿Operás hoteles, estaciones de esquí, restaurantes multi-sede o equipos en terreno?</h2>
+          <p data-i18n="shiftpos.cta_p">Si necesitás software operativo a medida que corra de verdad sobre tu hardware real —sin licencias infladas ni agencias intermediarias— hablá directo con el ingeniero que construyó Ranuk ShiftPOS™.</p>
+          <div class="cta-actions">
+            <a href="https://wa.me/543535109748?text=Hola%20Emilio,%20vi%20Ranuk%20ShiftPOS%20y%20quiero%20hablar%20de%20software%20operativo%20a%20medida" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fab fa-whatsapp"></i> <span data-i18n="shiftpos.cta_wa">Consultar por WhatsApp Directo</span>
+            </a>
+            <a href="mailto:emilio@ranuk.dev?subject=Ranuk%20ShiftPOS%20%E2%80%94%20Consulta%20Enterprise" class="btn btn-ghost">
+              <i class="fas fa-envelope"></i> <span data-i18n="shiftpos.cta_email">Escribir a emilio@ranuk.dev</span>
+            </a>
+            <a href="../../ranuk-it/" class="btn btn-ghost" data-i18n="shiftpos.cta_hub">Ver Portal Ranuk IT Solutions →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Overlay -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button type="button" class="lightbox-close" id="lb-close" aria-label="Close">×</button>
+    <img id="lb-img" src="" alt="">
+    <p class="lightbox-cap" id="lb-cap"></p>
+    <div class="lightbox-bar">
+      <button type="button" class="mini-btn" id="lb-prev"><i class="fas fa-chevron-left"></i> Prev</button>
+      <button type="button" class="mini-btn" id="lb-next">Next <i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container" style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap; align-items:center;">
+      <span>© 2026 Ranuk IT Solutions · Emilio Ranucoli</span>
+      <a href="../../" style="color:var(--cyan);">ranuk.dev</a>
+      <a href="../../ranuk-it/">Ranuk IT Solutions</a>
+      <a href="../../portfolio/">Portfolio $400</a>
+      <a href="../../ranuk-it/ada/">ADA / WCAG</a>
+      <a href="../../privacy/" data-i18n="footer.privacy">Privacidad</a>
+      <a href="../../terms/" data-i18n="footer.terms">Términos</a>
+    </div>
+  </footer>
+
+  <script src="../../js/i18n.js?v=362bcf84" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.i18n && typeof window.i18n.init === 'function') window.i18n.init();
+
+      // Video controls: mute toggle + 16:9 / 9:16 aspect toggle
+      var vid = document.getElementById('shiftpos-video');
+      var frame = document.getElementById('video-frame');
+      var btnMute = document.getElementById('btn-mute');
+      var btnAspect = document.getElementById('btn-aspect');
+      var isVertical = false;
+      var wideSrc = vid.getAttribute('src');
+      var vertSrc = vid.getAttribute('data-src');
+
+      btnMute.addEventListener('click', function () {
+        vid.muted = !vid.muted;
+        btnMute.innerHTML = vid.muted
+          ? '<i class="fas fa-volume-xmark"></i> <span>Unmute</span>'
+          : '<i class="fas fa-volume-high"></i> <span>Mute</span>';
+      });
+
+      btnAspect.addEventListener('click', function () {
+        var wasPlaying = !vid.paused;
+        isVertical = !isVertical;
+        frame.classList.toggle('is-vertical', isVertical);
+        vid.src = isVertical ? vertSrc : wideSrc;
+        vid.load();
+        if (wasPlaying) vid.play().catch(function(){});
+        var labelSpan = btnAspect.querySelector('span');
+        if (window.i18n && labelSpan) {
+          labelSpan.textContent = window.i18n.get(isVertical ? 'shiftpos.video_btn_wide' : 'shiftpos.video_btn_mobile');
+        }
+      });
+
+      // Lightbox Gallery
+      var cards = Array.from(document.querySelectorAll('.shot-card'));
+      var lb = document.getElementById('lightbox');
+      var lbImg = document.getElementById('lb-img');
+      var lbCap = document.getElementById('lb-cap');
+      var curIdx = 0;
+
+      function getShot(idx) {
+        var card = cards[idx];
+        var img = card.querySelector('img');
+        var capEl = card.querySelector('.shot-cap') || document.querySelector('[data-i18n="shiftpos.cap7"]');
+        return { src: img.src, alt: img.alt, cap: capEl ? capEl.textContent.trim() : img.alt };
+      }
+
+      function openLb(idx) {
+        curIdx = (idx + cards.length) % cards.length;
+        var s = getShot(curIdx);
+        lbImg.src = s.src;
+        lbImg.alt = s.alt;
+        lbCap.textContent = s.cap;
+        lb.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLb() {
+        lb.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      cards.forEach(function (card, idx) {
+        card.addEventListener('click', function () { openLb(idx); });
+      });
+      document.getElementById('lb-close').addEventListener('click', closeLb);
+      document.getElementById('lb-prev').addEventListener('click', function () { openLb(curIdx - 1); });
+      document.getElementById('lb-next').addEventListener('click', function () { openLb(curIdx + 1); });
+      lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', function (e) {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLb();
+        if (e.key === 'ArrowLeft') openLb(curIdx - 1);
+        if (e.key === 'ArrowRight') openLb(curIdx + 1);
+      });
+    });
+  </script>
+  <script defer src="../../js/ranuk-analytics.js"></script>
+</body>
+</html>
