@@ -38,11 +38,11 @@ const STANDALONE = [
 const META = {
   'index.html': {
     es: ['Emilio Ranucoli — Desarrollo Web, Agentes de IA & Software a Medida | Ranuk IT Solutions',
-         'Desarrollador Full-Stack y ML Engineer (ex Booking.com y Accenture). Landing pages de alto impacto por $400 USD en 48–72h, agentes de voz IA a 180ms y software a medida.'],
+         'Desarrollador Full-Stack y ML Engineer (ex Booking.com y Accenture). Landing pages de alto impacto por $400 USD en 48–72h, agentes de voz IA de baja latencia y software a medida.'],
     en: ['Emilio Ranucoli — Senior Python, ML Engineer & Custom Software | Ranuk IT Solutions',
-         'Full-Stack Developer & ML Engineer (ex Booking.com & Accenture). Fast custom landing pages ($400 USD / 48–72h), 180ms Voice AI Agents, and mission-critical software.'],
+         'Full-Stack Developer & ML Engineer (ex Booking.com & Accenture). Fast custom landing pages ($400 USD / 48–72h), low-latency Voice AI Agents, and mission-critical software.'],
     it: ['Emilio Ranucoli — Sviluppatore Python, ML Engineer & Software su Misura | Ranuk IT',
-         'Full-Stack Developer e ML Engineer (ex Booking.com e Accenture Roma). Landing page da $400 USD in 48–72h, agenti vocali IA a 180ms e software su misura per PMI.'],
+         'Full-Stack Developer e ML Engineer (ex Booking.com e Accenture Roma). Landing page da $400 USD in 48–72h, agenti vocali IA a bassa latenza e software su misura per PMI.'],
   },
   'ranuk-it/index.html': {
     es: ['Ranuk IT Solutions — Software a Medida, Python y Machine Learning para Pymes',
@@ -211,7 +211,7 @@ const isRerootTarget = (path) => {
 };
 
 function reroot(html) {
-  return html.replace(/(?<![a-zA-Z0-9-])(href|src|poster|content|data-video-es|data-video-en|data-video-it|data-src)="((?!https?:|\/\/|\/|#|mailto:|tel:|data:)[^"]+)"/g,
+  return html.replace(/(?<![a-zA-Z0-9-])(href|src|srcset|poster|content|data-video-es|data-video-en|data-video-it|data-src)="((?!https?:|\/\/|\/|#|mailto:|tel:|data:)[^"]+)"/g,
     (m, attr, path) => (isRerootTarget(path) ? `${attr}="../${path}"` : m));
 }
 
