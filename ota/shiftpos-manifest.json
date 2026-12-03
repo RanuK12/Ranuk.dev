@@ -1,22 +1,22 @@
 {
-  "version": "3.5.6",
-  "notes": "v3.5.6: Sostituzione Karim Marzak -> Francesco Catania come FISSO Chalet Paradiso (Cucina \u00b7 Sous-Chef + BAR \u00b7 48h/sett.), rimozione completa di Karim Marzak e deduplicazione automatica in App, Database ed Excel ORARI.",
+  "version": "3.5.12",
+  "notes": "Weekendisti (PART_TIME): fix analytics & filtro multi-sede + suite test end-to-end completa",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.6/RanukShiftPOS-win64.exe",
-      "sha256": "6832b00e62118668b08aad00379e2c7eca511e5e40969f1fb8a2db7e992445d4"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.12/RanukShiftPOS-win64.exe",
+      "sha256": "6afe3f1ea71d1a916f40b643deee7ff4712ecbef0e86faf4e293205c45572a52"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.6/RanukShiftPOS-win32.exe",
-      "sha256": "d729c5f3801f659f7efc951fec20a3505abf602edafd758b688bb541afe01b97"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.12/RanukShiftPOS-win32.exe",
+      "sha256": "463671ce8679248ade5812545f0eb150b851c5d7bd02ba1977b1a6e73e1b32c9"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.6/RanukShiftPOS-darwin-arm64",
-      "sha256": "c057f694381ce3f2e898037cbebfb52fabce7cf845860b061e27f806fabd5b98"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.12/RanukShiftPOS-darwin-arm64",
+      "sha256": "24dc5bcb4dcd1b6d5704b50cf37a2590f1d920e6a83a3b03040825300336d729"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.6/RanukShiftPOS-darwin-amd64",
-      "sha256": "e04ac280c03ccf550a14cbd0794b6c7d0c89624b6788765ce46eb22bb294630e"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.5.12/RanukShiftPOS-darwin-amd64",
+      "sha256": "01bea102b76e6b4ce8de649407590377d6f4d9255399441eb58aacd3f0bd9557"
     }
   }
 }
