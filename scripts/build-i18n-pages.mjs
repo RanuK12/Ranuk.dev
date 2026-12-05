@@ -30,6 +30,8 @@ const STANDALONE = [
   { url: 'debates/', priority: '0.9' },
   { url: 'closer/', priority: '0.9' },
   { url: 'arena/', priority: '0.9' },
+  { url: 'accesibilidad/', priority: '0.9' },
+  { url: 'accessibilita/', priority: '0.9' },
   { url: 'privacy/', priority: '0.5' },
   { url: 'terms/', priority: '0.5' },
 ];
