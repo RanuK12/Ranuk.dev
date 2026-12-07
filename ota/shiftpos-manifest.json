@@ -1,22 +1,22 @@
 {
-  "version": "3.6.0",
-  "notes": "v3.6.0: Alpine UI/UX overhaul (Geist + Chau Philomene One offline fonts, custom SVG vectors, Smart Solar Auto Day/Night Passo Brocon + Shift+N, Weather-Reactive Home Atmosphere + seasonal Christmas banner, Auto-Detect IT/EN/ES translator for notices/tasks/notes, 2-finger modal scroll & aligned Passo webcam controls).",
+  "version": "3.6.1",
+  "notes": "v3.6.1: Always-on 2-finger touch & modal scroll (V+H on all POS touchscreens & URLs), Smart Announcement Duration interpreter (IT/ES/EN) + interactive duration prompt modal + 14-day expired recovery, HTTP Gzip compression (~70% faster loads), 30fps GPU-friendly snow canvas, zero-jank state diffing, and Italian UI label polish.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.0/RanukShiftPOS-win64.exe",
-      "sha256": "396cff0ce9855d11ba67317d4088070e4d4fd0ec812e6ce473fa3f1348659ff6"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.1/RanukShiftPOS-win64.exe",
+      "sha256": "3e4175c2bd91eb3394a6e08d67388b80c622de8370d95a6e60e8535209b2af19"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.0/RanukShiftPOS-win32.exe",
-      "sha256": "eaf54f1cbea63da6534baf64442faa28a4eba00e27b109788c8c3b60c56c8320"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.1/RanukShiftPOS-win32.exe",
+      "sha256": "7f77d5b050d791fdf1a47da4f23add3b285845c8111af8f75839605decc286a1"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.0/RanukShiftPOS-darwin-arm64",
-      "sha256": "b1ad215c85d986044d159739a1441829b3ce84b6b7ddec3b46bc6b0b0b2e7a1d"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.1/RanukShiftPOS-darwin-arm64",
+      "sha256": "a4374209a9fa7178ea79f306ec0cc2b6bee47b9ada5a74f7cf633a7a09f1cc20"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.0/RanukShiftPOS-darwin-amd64",
-      "sha256": "7329523c54127dc1932f32faa0d97ab8d565113154fbb815d850cc9f5f32f228"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.1/RanukShiftPOS-darwin-amd64",
+      "sha256": "37079ff4a12f0a174eb0b5deaa5436c5cf69b99c3e693fadf93bf11363b8fd46"
     }
   }
 }
