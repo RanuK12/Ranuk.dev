@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:32:26.323119+00:00",
+  "updated_at": "2026-12-09T15:32:11.281780+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -290,6 +290,16 @@
       "title": "Should AI Give Us a Four-Day Work Week? | 2 NVIDIA AIs Debate #Shorts",
       "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/four_day_week_ai_tiktok_9x16.mp4",
       "youtube_url": "https://youtube.com/shorts/OFNaEcdH3kk",
+      "tiktok_published": false,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-09T15:32:11.281780+00:00",
+      "slug": "ai_boss_manager",
+      "ui_model": "model_4_blackwell_tensor",
+      "title": "Would You Work for an AI Manager? | 2 NVIDIA AIs Debate #Shorts",
+      "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/ai_boss_manager_tiktok_9x16.mp4",
+      "youtube_url": "https://youtube.com/shorts/aj4A4YZSTLY",
       "tiktok_published": false,
       "dry_run": false
     }
