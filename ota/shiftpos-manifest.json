@@ -1,22 +1,22 @@
 {
-  "version": "3.6.2",
-  "notes": "v3.6.2: Hardware-armored Windows POS touch scroll engine (supports 1-finger & 2-finger HID multi-touch, pen, AND legacy resistive/USB mouse-emulation POS monitors; touch-action:none on POS kiosk to eliminate Edge pointercancel/touchcancel; subpixel remainder accumulation for 125%/150% DPI scaling; zero-jump 1<->2 finger rebasing).",
+  "version": "3.6.3",
+  "notes": "v3.6.3: Hide mouse cursor inside ShiftPOS on Windows POS touchscreens (reappears on minimize/other apps), bulletproof mouse-emulation drag scroll (fixes HKM2 buttons=0 POS driver quirk) + floating Up/Down POS scroll pill, and redesigned Home Bar Schedule & Riposo UI (split Day/Night chips, full unbroken names, live clocked-in dots, calm Riposo strip, auto-hidden empty past days & tap-to-highlight row).",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.2/RanukShiftPOS-win64.exe",
-      "sha256": "94f82ecdfb4915bdb8d0ad3452e3bca245cacc0ba37647017bf9450e4a54ce28"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.3/RanukShiftPOS-win64.exe",
+      "sha256": "3fd20ee85bde80f98b8f0e519729ab241fef2f2c0ff3fde511ec563e94c768f9"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.2/RanukShiftPOS-win32.exe",
-      "sha256": "1bf0ac4c19b4868738563714be07c665dce5c1060dc52e8b869ea28b423a02a5"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.3/RanukShiftPOS-win32.exe",
+      "sha256": "91908d0dbd5809fe046f4a3d19541b40b9dccc5b3da014378cfa6688d7878172"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.2/RanukShiftPOS-darwin-arm64",
-      "sha256": "ae0ddc590f497593b40be316176760295065abd59550b175ea587ca27d4bfbc1"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.3/RanukShiftPOS-darwin-arm64",
+      "sha256": "1f919b4ed34c5446be80e65debb973a55654fed8d23e2993b7647697bbd66f51"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.2/RanukShiftPOS-darwin-amd64",
-      "sha256": "530bcb88f7ebed8120d052365a664f16890ba6017dc0c7e4587ec78c62008905"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.6.3/RanukShiftPOS-darwin-amd64",
+      "sha256": "ef2ef5e163008f27e4a650f2ff40d956112dc2c6ed8ff8df5a4dc31230c1a3da"
     }
   }
 }
