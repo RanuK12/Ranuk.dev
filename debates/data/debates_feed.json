@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:32:11.281780+00:00",
+  "updated_at": "2026-12-10T15:32:10.640711+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -300,6 +300,16 @@
       "title": "Would You Work for an AI Manager? | 2 NVIDIA AIs Debate #Shorts",
       "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/ai_boss_manager_tiktok_9x16.mp4",
       "youtube_url": "https://youtube.com/shorts/aj4A4YZSTLY",
+      "tiktok_published": false,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-10T15:32:10.640711+00:00",
+      "slug": "ar_glasses_replace_phones",
+      "ui_model": "model_1_cyber_nexus",
+      "title": "Will Smart Glasses Replace Smartphones? | 2 NVIDIA AIs Debate #Shorts",
+      "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/ar_glasses_replace_phones_tiktok_9x16.mp4",
+      "youtube_url": "https://youtube.com/shorts/0_mE0vzfBG4",
       "tiktok_published": false,
       "dry_run": false
     }
