@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:14:22.838292+00:00",
+  "updated_at": "2026-12-11T16:28:19.221827+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -320,6 +320,16 @@
       "title": "Should AI Decide Who Gets Hired? 🤖⚔️ #Shorts",
       "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/ai_hiring_bias_tiktok_9x16_clash.mp4",
       "youtube_url": "https://youtube.com/shorts/dVzb2JtqwIo",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-11T16:28:19.221827+00:00",
+      "slug": "rust_vs_cpp",
+      "ui_model": "model_5_cartoon_clash",
+      "title": "Should Rust Replace C++ Everywhere? 🤖⚔️ #Shorts",
+      "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/rust_vs_cpp_tiktok_9x16_clash.mp4",
+      "youtube_url": "https://youtube.com/shorts/injdyIYRCKE",
       "tiktok_published": true,
       "dry_run": false
     }
