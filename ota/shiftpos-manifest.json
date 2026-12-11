@@ -1,22 +1,22 @@
 {
-  "version": "3.7.1",
-  "notes": "v3.7.1: Expose appVersion on all /api/state responses (including idle POS Kiosks & Staff Board) so physical monitors automatically reload within 30s after every future OTA update without manual refresh.",
+  "version": "3.7.2",
+  "notes": "Excel iPhone/QuickLook fix (pre-cached formula values on all sheets) + unified SALDO RIPOSI (GG) = Contaore / 8h in Excel & UI",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.1/RanukShiftPOS-win64.exe",
-      "sha256": "c1c7762d1059f3cc7d6c8fd8757c00cfdbd1096a68ace36a9e0603bc8cd62433"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.2/RanukShiftPOS-win64.exe",
+      "sha256": "8b3172cbc9a21ee1e0fbbcd43eec79eee6191be05edffdefdf25012375c7863a"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.1/RanukShiftPOS-win32.exe",
-      "sha256": "e9bb6857a3115ebb56b8390e9f585ff64f0b9c8cdd65307d6ce5bb0f5aeacc7c"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.2/RanukShiftPOS-win32.exe",
+      "sha256": "747621f9db83fcaabf2a1f1a00ba164fac7516166efda751b1e9a5e429142db9"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.1/RanukShiftPOS-darwin-arm64",
-      "sha256": "1570dce2c20e2ed77c6bd9571b510dd72b7eb1aaca6d61642a84b4fdc1a61a0f"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.2/RanukShiftPOS-darwin-arm64",
+      "sha256": "33e3da2cc00595b3033ba6ca3a5e71b175c7c408a1f4adb92ce9484385b37cd1"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.1/RanukShiftPOS-darwin-amd64",
-      "sha256": "03c20631312af019488ebec073789168144666f2d9176f66e839be58e539df18"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.2/RanukShiftPOS-darwin-amd64",
+      "sha256": "27ac917673ea81a4b4e18d9a7fb13080c867ff0382946d3df7fbde3c48bdbce2"
     }
   }
 }
