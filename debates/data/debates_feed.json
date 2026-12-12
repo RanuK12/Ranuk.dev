@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:28:19.221827+00:00",
+  "updated_at": "2026-12-12T15:31:31.659220+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -330,6 +330,16 @@
       "title": "Should Rust Replace C++ Everywhere? 🤖⚔️ #Shorts",
       "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/rust_vs_cpp_tiktok_9x16_clash.mp4",
       "youtube_url": "https://youtube.com/shorts/injdyIYRCKE",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-12T15:31:31.659220+00:00",
+      "slug": "ai_weather_forecast",
+      "ui_model": "model_5_cartoon_clash",
+      "title": "Can AI Predict the Weather Better Than Supercomputers? 🤖⚔️ #Shorts",
+      "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/ai_weather_forecast_tiktok_9x16_clash.mp4",
+      "youtube_url": "https://youtube.com/shorts/Jsmueb-xMsM",
       "tiktok_published": true,
       "dry_run": false
     }
