@@ -1,22 +1,22 @@
 {
-  "version": "3.7.2",
-  "notes": "Excel iPhone/QuickLook fix (pre-cached formula values on all sheets) + unified SALDO RIPOSI (GG) = Contaore / 8h in Excel & UI",
+  "version": "3.7.3",
+  "notes": "Multi-week Home Bar schedule switcher + unified Upcoming Rest Days Agenda (Bar, Cucina & Paradiso) on POS and mobile Staff Board",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.2/RanukShiftPOS-win64.exe",
-      "sha256": "8b3172cbc9a21ee1e0fbbcd43eec79eee6191be05edffdefdf25012375c7863a"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-win64.exe",
+      "sha256": "69912c60f22e2dde6af4f1a2e0aad49e9907ac78d764d7ef24045637c38585a8"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.2/RanukShiftPOS-win32.exe",
-      "sha256": "747621f9db83fcaabf2a1f1a00ba164fac7516166efda751b1e9a5e429142db9"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-win32.exe",
+      "sha256": "d5e22fc9dd20303d67543a1481486c63b0f6448905233431b88cf26f1bc1da3b"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.2/RanukShiftPOS-darwin-arm64",
-      "sha256": "33e3da2cc00595b3033ba6ca3a5e71b175c7c408a1f4adb92ce9484385b37cd1"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-darwin-arm64",
+      "sha256": "ddb97ae09515a5806081bd5ac5a99dfa14211af6901ebc00c7a2c19b055633a4"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.2/RanukShiftPOS-darwin-amd64",
-      "sha256": "27ac917673ea81a4b4e18d9a7fb13080c867ff0382946d3df7fbde3c48bdbce2"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-darwin-amd64",
+      "sha256": "bbf7b59ebc0c25736d098b11bde4c03052ca88799a380e4543e8da904ef79073"
     }
   }
 }
