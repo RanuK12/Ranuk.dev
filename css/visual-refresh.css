@@ -412,3 +412,208 @@ body.nav-open #rvc-launcher-btn,
    clases, para poder traducir el texto con data-i18n sin arrastrar el style. */
 .radar-card-sub{font-family:var(--font-mono);font-size:.7rem;color:var(--refresh-muted)}
 .radar-card-desc{font-size:.85rem;color:var(--refresh-muted);line-height:1.6}
+
+/* ==========================================================================
+   VERIFIED CLIENT & LIVE PRODUCTION ECOSYSTEM BAR + PROJECT PROOF ACTIONS
+   ========================================================================== */
+.verified-ecosystem-bar {
+  background: linear-gradient(135deg, rgba(13, 21, 38, 0.88), rgba(0, 240, 255, 0.05));
+  border: 1px solid rgba(0, 240, 255, 0.22);
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.verified-eco-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.verified-eco-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #10eb9b;
+}
+.verified-eco-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10eb9b;
+  box-shadow: 0 0 10px #10eb9b;
+}
+.verified-eco-sub {
+  font-size: 0.8rem;
+  color: var(--text-secondary, #94a3b8);
+}
+.verified-eco-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.verified-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0.42rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.verified-pill:hover {
+  border-color: var(--accent, #00f0ff);
+  background: rgba(0, 240, 255, 0.1);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+.verified-pill-primary {
+  border-color: rgba(16, 235, 155, 0.4);
+  background: rgba(16, 235, 155, 0.08);
+}
+.verified-pill small {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--accent, #00f0ff);
+  opacity: 0.9;
+}
+.verified-pill i.fa-arrow-up-right-from-square {
+  font-size: 0.65rem;
+  opacity: 0.75;
+}
+
+/* ShiftPOS Featured Card enhancements */
+.shiftpos-featured-home.hidden {
+  display: none !important;
+}
+.shiftpos-client-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: #cbd5e1;
+  margin-bottom: 0.85rem;
+}
+.shiftpos-client-meta i {
+  color: var(--accent, #00f0ff);
+  margin-right: 4px;
+}
+.shiftpos-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+.logo-pill-link {
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.logo-pill-link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(0, 240, 255, 0.32) !important;
+}
+
+/* Unified Verifiable Project Card Metadata & Action Bar */
+.project-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 0.45rem;
+}
+.project-proof-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(100, 255, 218, 0.28);
+  background: rgba(100, 255, 218, 0.08);
+  color: var(--accent, #64ffda);
+  letter-spacing: 0.02em;
+}
+.project-proof-badge.is-client {
+  border-color: rgba(16, 235, 155, 0.4);
+  background: rgba(16, 235, 155, 0.1);
+  color: #10eb9b;
+}
+.project-proof-badge.is-live {
+  border-color: rgba(0, 240, 255, 0.35);
+  background: rgba(0, 240, 255, 0.09);
+  color: #38bdf8;
+}
+.project-proof-badge.is-oss {
+  border-color: rgba(148, 163, 184, 0.3);
+  background: rgba(148, 163, 184, 0.08);
+  color: #cbd5e1;
+}
+.project-proof-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.project-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.85rem;
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.project-action-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent, #00f0ff);
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(0, 240, 255, 0.08);
+  border: 1px solid rgba(0, 240, 255, 0.26);
+  transition: all 0.2s ease;
+}
+.project-action-primary:hover {
+  background: rgba(0, 240, 255, 0.16);
+  border-color: var(--accent, #00f0ff);
+  transform: translateY(-1px);
+}
+.project-action-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.project-action-secondary:hover {
+  color: var(--accent, #00f0ff);
+}
+@media (max-width: 640px) {
+  .verified-ecosystem-bar { padding: 0.85rem 0.95rem; }
+  .verified-pill { font-size: 0.72rem; padding: 0.36rem 0.65rem; }
+}

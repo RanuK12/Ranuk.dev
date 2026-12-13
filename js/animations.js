@@ -286,7 +286,7 @@ class NavController {
 class ProjectFilter {
     constructor() {
         this.buttons = document.querySelectorAll('.filter-btn');
-        this.cards = document.querySelectorAll('.project-card');
+        this.cards = document.querySelectorAll('.project-card, .shiftpos-featured-home');
     }
 
     init() {
