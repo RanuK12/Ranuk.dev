@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:31:31.659220+00:00",
+  "updated_at": "2026-12-13T15:32:01.979400+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -340,6 +340,16 @@
       "title": "Can AI Predict the Weather Better Than Supercomputers? 🤖⚔️ #Shorts",
       "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/ai_weather_forecast_tiktok_9x16_clash.mp4",
       "youtube_url": "https://youtube.com/shorts/Jsmueb-xMsM",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-13T15:32:01.979400+00:00",
+      "slug": "ubi_because_ai",
+      "ui_model": "model_5_cartoon_clash",
+      "title": "Will AI Force Universal Basic Income? 🤖⚔️ #Shorts",
+      "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/ubi_because_ai_tiktok_9x16_clash.mp4",
+      "youtube_url": "https://youtube.com/shorts/xq3wudM7e3A",
       "tiktok_published": true,
       "dry_run": false
     }
