@@ -99,7 +99,7 @@
 
   <!-- Main CSS -->
   <link rel="stylesheet" href="../../css/styles.css?v=ded6e533"/>
-  <link rel="stylesheet" href="../../css/visual-refresh.css?v=46e845e0"/>
+  <link rel="stylesheet" href="../../css/visual-refresh.css?v=c130ebe6"/>
   <script src="../../js/tech-showcase.js" defer></script>
 
   <!-- Page-specific overrides & enhancements -->
@@ -491,7 +491,7 @@
       gap: 4px;
     }
   </style>
-  <link rel="stylesheet" href="../../css/visual-refresh.css?v=46e845e0"/>
+  <link rel="stylesheet" href="../../css/visual-refresh.css?v=c130ebe6"/>
     <link rel="canonical" href="https://ranuk.dev/en/ranuk-it/">
     <link rel="alternate" hreflang="es" href="https://ranuk.dev/ranuk-it/">
     <link rel="alternate" hreflang="en" href="https://ranuk.dev/en/ranuk-it/">
@@ -767,6 +767,37 @@
       <span class="nav-section-pill"><i class="fas fa-briefcase"></i>&nbsp; <span data-i18n="ranukit.nav_clients">Clients</span></span>
       <h2 class="section-title" data-i18n="ranukit.80"><span class="title-number">04.</span> Clients and case studies</h2>
       <p class="section-subtitle" data-i18n="ranukit.81">Projects in production. Real names. Own code.</p>
+      <!-- VERIFIED LIVE CLIENTS & PRODUCTION ECOSYSTEM BAR -->
+      <div class="verified-ecosystem-bar" aria-label="Verified live clients and production platforms">
+        <div class="verified-eco-head">
+          <span class="verified-eco-label">
+            <span class="verified-eco-dot" aria-hidden="true"></span>
+            <span data-i18n="projects.verified_label">Verified Live Production Ecosystem</span>
+          </span>
+          <span class="verified-eco-sub" data-i18n="projects.verified_sub">Real clients and active platforms — click to verify each site live:</span>
+        </div>
+        <div class="verified-eco-pills">
+          <a class="verified-pill verified-pill-primary" href="https://www.skilagorai.it" target="_blank" rel="noopener">
+            <span>SkiLagorai</span> <small>skilagorai.it</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+          <a class="verified-pill verified-pill-primary" href="https://notarobot.es/" target="_blank" rel="noopener">
+            <span>NOT A ROBOT</span> <small>notarobot.es</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+          <a class="verified-pill verified-pill-primary" href="https://bahaydesign.it/" target="_blank" rel="noopener">
+            <span>Bahay Design</span> <small>bahaydesign.it</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+          <a class="verified-pill" href="https://flightalert.ranuk.dev/" target="_blank" rel="noopener">
+            <span>Flight Alert</span> <small>flightalert.ranuk.dev</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+          <a class="verified-pill" href="https://audit.ranuk.dev/" target="_blank" rel="noopener">
+            <span>Audit Edge</span> <small>audit.ranuk.dev</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+          <a class="verified-pill" href="https://reveal.ranuk.dev/" target="_blank" rel="noopener">
+            <span>The Reveal</span> <small>reveal.ranuk.dev</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
       <!-- Featured Enterprise Case Study: Ranuk ShiftPOS x SkiLagorai -->
       <article style="background:linear-gradient(135deg,rgba(13,22,40,0.95),rgba(0,240,255,0.08));border:1px solid rgba(0,240,255,0.38);border-radius:16px;padding:1.65rem;margin-bottom:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;align-items:center;">
         <div>
@@ -776,12 +807,16 @@
               <strong style="color:#0f172a;font-size:0.78rem;">ShiftPOS™</strong>
             </span>
             <span style="color:var(--accent);font-weight:800;">×</span>
-            <span style="background:#fff;padding:5px 11px;border-radius:9px;display:inline-flex;align-items:center;">
+            <a href="https://www.skilagorai.it" target="_blank" rel="noopener" class="logo-pill-link" title="SkiLagorai — Official Website" style="background:#fff;padding:5px 11px;border-radius:9px;display:inline-flex;align-items:center;gap:6px;">
               <img src="../../assets/shiftpos/logos/skilagorai-logo.png" alt="SkiLagorai" height="22" loading="lazy" style="height:22px;width:auto;">
-            </span>
+              <i class="fas fa-arrow-up-right-from-square" style="font-size:0.65rem;color:#0f172a;opacity:0.65;" aria-hidden="true"></i>
+            </a>
           </div>
           <span style="display:inline-block;font-family:var(--font-mono);font-size:0.72rem;font-weight:700;color:#10eb9b;margin-bottom:0.5rem;" data-i18n="shiftpos.badge">LIVE IN PRODUCTION · ITALIAN ALPS (2,060 M)</span>
-          <h3 style="font-size:1.45rem;color:var(--text-bright);margin:0 0 0.55rem;" data-i18n="shiftpos.card_title">Ranuk ShiftPOS™ × SkiLagorai</h3>
+          <h3 style="font-size:1.45rem;color:var(--text-bright);margin:0 0 0.4rem;" data-i18n="shiftpos.card_title">Ranuk ShiftPOS™ × SkiLagorai</h3>
+          <div class="shiftpos-client-meta">
+            <span><i class="fas fa-mountain" aria-hidden="true"></i><span data-i18n="shiftpos.client_meta">Funivie Lagorai S.p.A. · Passo Brocon, Trentino (1,615 m – 2,060 m)</span></span>
+          </div>
           <p style="color:var(--text-secondary);font-size:0.93rem;line-height:1.6;margin:0 0 1rem;" data-i18n="shiftpos.card_desc">Mission-critical shift management, 1-tap touch time-clock, deterministic <1ms Data Science analytics and automated 25-sheet Excel payroll running live daily across two Alpine mountain refuges (Chalet Heidi 1,615 m & Chalet Paradiso 2,060 m) for Funivie Lagorai S.p.A.</p>
           <div class="project-tech" style="margin-bottom:1.1rem;">
             <span data-i18n="shiftpos.m1">Go Native <15 MB RAM</span>
@@ -789,7 +824,10 @@
             <span data-i18n="shiftpos.m3">25 Auto Excel Sheets</span>
             <span data-i18n="shiftpos.m4">OTA SHA-256 <1s</span>
           </div>
-          <a href="../projects/shiftpos/" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;" data-i18n="shiftpos.card_cta">Read Enterprise Case Study →</a>
+          <div class="shiftpos-cta-row">
+            <a href="../projects/shiftpos/" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;" data-i18n="shiftpos.card_cta">Read Enterprise Case Study →</a>
+            <a href="https://www.skilagorai.it" target="_blank" rel="noopener" class="btn btn-outline" style="display:inline-flex;align-items:center;gap:7px;text-decoration:none;" data-i18n="shiftpos.client_site_cta">Visit skilagorai.it ↗</a>
+          </div>
         </div>
         <a href="../projects/shiftpos/" style="display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.12);" aria-label="Ranuk ShiftPOS Case Study">
           <img src="../../assets/shiftpos/01_bacheca_kiosk_winter.png" alt="Ranuk ShiftPOS × SkiLagorai" loading="lazy" style="width:100%;height:auto;display:block;">
@@ -986,9 +1024,9 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="../../js/i18n.js?v=b56212b9"></script>
+  <script src="../../js/i18n.js?v=7a72fffd"></script>
   <script src="../../js/particles.js?v=bf98b210"></script>
-  <script src="../../js/animations.js?v=2c905d71"></script>
+  <script src="../../js/animations.js?v=b449376c"></script>
   <script src="../../js/app.js?v=33819144"></script>
 
   <script>

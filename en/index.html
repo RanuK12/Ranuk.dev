@@ -158,7 +158,7 @@
     <style>/* Critical CSS — above-the-fold styles inlined to eliminate render-blocking */
 :root{--bg-primary:#0a0a1a;--bg-secondary:#0f0f23;--accent:#64ffda;--text-primary:#ccd6f6;--text-secondary:#8892b0;--text-bright:#e6f1ff;--nav-height:70px;--font-main:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;--transition:0.3s cubic-bezier(0.4,0,0.2,1)}*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--font-main);background:var(--bg-primary);color:var(--text-primary);line-height:1.7;overflow-x:hidden}.navbar{position:fixed;top:0;width:100%;z-index:1000;padding:1rem 2rem;transition:var(--transition)}.container{max-width:1200px;margin:0 auto;padding:0 2rem}#preloader{position:fixed;top:0;left:0;width:100%;height:100%;background:var(--bg-primary);display:flex;align-items:center;justify-content:center;z-index:99999;color:var(--accent);font-family:var(--font-mono,'Fira Code',monospace);font-size:.875rem}
 </style>
-    <link rel="stylesheet" href="../css/visual-refresh.css?v=46e845e0">
+    <link rel="stylesheet" href="../css/visual-refresh.css?v=c130ebe6">
     <link rel="stylesheet" href="../css/antigravity.css?v=1df49fc3">
     <link rel="stylesheet" href="../css/hero-film.css?v=2b04a05c">
     <!-- GSAP + ScrollTrigger (SRI hashes applied) -->
@@ -166,10 +166,10 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" defer></script>
     <!-- Main Scripts -->
     <script src="../js/tech-showcase.js" defer></script>
-    <script src="../js/i18n.js?v=b56212b9" defer></script>
+    <script src="../js/i18n.js?v=7a72fffd" defer></script>
     <script src="../js/hero-film.js?v=a4ad929d" defer></script>
     <script src="../js/finale.js?v=36f32a7f" defer></script>
-    <script src="../js/animations.js?v=2c905d71" defer></script>
+    <script src="../js/animations.js?v=b449376c" defer></script>
     <script src="../js/cursor.js?v=a57d23e7" defer></script>
     <script src="../js/typed-header.js?v=56db3a49" defer></script>
     <script src="../js/ml-playground.js?v=66d897a6" defer></script>
@@ -655,15 +655,51 @@
     <section id="projects" class="section projects">
         <div class="container">
             <h2 class="section-title" data-i18n="projects.title"><span class="title-number">03.</span> Featured Projects</h2>
+
+            <!-- VERIFIED LIVE CLIENTS & PRODUCTION ECOSYSTEM BAR -->
+            <div class="verified-ecosystem-bar" aria-label="Verified live clients and production platforms">
+                <div class="verified-eco-head">
+                    <span class="verified-eco-label">
+                        <span class="verified-eco-dot" aria-hidden="true"></span>
+                        <span data-i18n="projects.verified_label">Verified Live Production Ecosystem</span>
+                    </span>
+                    <span class="verified-eco-sub" data-i18n="projects.verified_sub">Real clients and active platforms — click to verify each site live:</span>
+                </div>
+                <div class="verified-eco-pills">
+                    <a class="verified-pill verified-pill-primary" href="https://www.skilagorai.it" target="_blank" rel="noopener">
+                        <span>SkiLagorai</span> <small>skilagorai.it</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="verified-pill verified-pill-primary" href="https://notarobot.es/" target="_blank" rel="noopener">
+                        <span>NOT A ROBOT</span> <small>notarobot.es</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="verified-pill verified-pill-primary" href="https://bahaydesign.it/" target="_blank" rel="noopener">
+                        <span>Bahay Design</span> <small>bahaydesign.it</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="verified-pill" href="https://flightalert.ranuk.dev/" target="_blank" rel="noopener">
+                        <span>Flight Alert</span> <small>flightalert.ranuk.dev</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="verified-pill" href="https://audit.ranuk.dev/" target="_blank" rel="noopener">
+                        <span>Audit Edge</span> <small>audit.ranuk.dev</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="verified-pill" href="https://reveal.ranuk.dev/" target="_blank" rel="noopener">
+                        <span>The Reveal</span> <small>reveal.ranuk.dev</small> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="verified-pill" href="https://open.spotify.com/show/3PiAFenPHWAcgUIMgsZhWU" target="_blank" rel="noopener">
+                        <i class="fab fa-spotify" style="color:#1db954;" aria-hidden="true"></i> <span>Autopsia Mental</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
             <div class="project-filters">
                 <button class="filter-btn active" data-filter="all" data-i18n="projects.all">All</button>
+                <button class="filter-btn" data-filter="clients" data-i18n="projects.clients_filter">Live Clients</button>
                 <button class="filter-btn" data-filter="python" data-i18n="projects.python">Python</button>
                 <button class="filter-btn" data-filter="ml" data-i18n="projects.ml">ML / Data</button>
                 <button class="filter-btn" data-filter="web" data-i18n="projects.web">Web</button>
                 <button class="filter-btn" data-filter="automation" data-i18n="projects.automation">Automation</button>
             </div>
             <!-- FEATURED ENTERPRISE CASE STUDY: Ranuk ShiftPOS x SkiLagorai -->
-            <article class="shiftpos-featured-home" style="background:linear-gradient(135deg,rgba(13,22,40,0.95),rgba(0,240,255,0.08));border:1px solid rgba(0,240,255,0.35);border-radius:18px;padding:1.75rem;margin-bottom:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.75rem;align-items:center;box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+            <article class="shiftpos-featured-home" data-category="clients python ml web automation" style="background:linear-gradient(135deg,rgba(13,22,40,0.95),rgba(0,240,255,0.08));border:1px solid rgba(0,240,255,0.35);border-radius:18px;padding:1.75rem;margin-bottom:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.75rem;align-items:center;box-shadow:0 20px 50px rgba(0,0,0,0.45);">
                 <div>
                     <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:0.85rem;">
                         <span style="background:#fff;padding:5px 11px;border-radius:10px;display:inline-flex;align-items:center;gap:7px;box-shadow:0 4px 14px rgba(0,0,0,0.3);">
@@ -671,15 +707,19 @@
                             <strong style="color:#0f172a;font-size:0.8rem;font-family:var(--font-main);">ShiftPOS™</strong>
                         </span>
                         <span style="color:var(--accent);font-weight:800;">×</span>
-                        <span style="background:#fff;padding:5px 12px;border-radius:10px;display:inline-flex;align-items:center;box-shadow:0 4px 14px rgba(0,0,0,0.3);">
+                        <a href="https://www.skilagorai.it" target="_blank" rel="noopener" class="logo-pill-link" title="SkiLagorai — Official Website" style="background:#fff;padding:5px 12px;border-radius:10px;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,0.3);">
                             <img src="../assets/shiftpos/logos/skilagorai-logo.png" alt="SkiLagorai" height="22" loading="lazy" style="height:22px;width:auto;display:block;">
-                        </span>
+                            <i class="fas fa-arrow-up-right-from-square" style="font-size:0.65rem;color:#0f172a;opacity:0.65;" aria-hidden="true"></i>
+                        </a>
                     </div>
                     <div style="display:inline-flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:0.72rem;font-weight:700;color:#10eb9b;background:rgba(16,235,155,0.1);border:1px solid rgba(16,235,155,0.35);padding:4px 11px;border-radius:999px;margin-bottom:0.75rem;">
                         <span style="width:7px;height:7px;border-radius:50%;background:#10eb9b;box-shadow:0 0 8px #10eb9b;"></span>
                         <span data-i18n="shiftpos.badge">LIVE IN PRODUCTION · ITALIAN ALPS (2,060 M)</span>
                     </div>
-                    <h3 style="font-size:1.55rem;color:var(--text-bright);margin:0 0 0.65rem;" data-i18n="shiftpos.card_title">Ranuk ShiftPOS™ × SkiLagorai</h3>
+                    <h3 style="font-size:1.55rem;color:var(--text-bright);margin:0 0 0.45rem;" data-i18n="shiftpos.card_title">Ranuk ShiftPOS™ × SkiLagorai</h3>
+                    <div class="shiftpos-client-meta">
+                        <span><i class="fas fa-mountain" aria-hidden="true"></i><span data-i18n="shiftpos.client_meta">Funivie Lagorai S.p.A. · Passo Brocon, Trentino (1,615 m – 2,060 m)</span></span>
+                    </div>
                     <p style="color:var(--text-secondary);font-size:0.95rem;line-height:1.6;margin:0 0 1rem;" data-i18n="shiftpos.card_desc">Mission-critical shift management, 1-tap touch time-clock, deterministic <1ms Data Science analytics and automated 25-sheet Excel payroll running live daily across two Alpine mountain refuges (Chalet Heidi 1,615 m & Chalet Paradiso 2,060 m) for Funivie Lagorai S.p.A.</p>
                     <div class="project-tech" style="margin-bottom:1.15rem;">
                         <span data-i18n="shiftpos.m1">Go Native <15 MB RAM</span>
@@ -687,7 +727,10 @@
                         <span data-i18n="shiftpos.m3">25 Auto Excel Sheets</span>
                         <span data-i18n="shiftpos.m4">OTA SHA-256 <1s</span>
                     </div>
-                    <a href="projects/shiftpos/" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:8px;padding:0.7rem 1.25rem;font-size:0.9rem;text-decoration:none;" data-i18n="shiftpos.card_cta">Read Enterprise Case Study →</a>
+                    <div class="shiftpos-cta-row">
+                        <a href="projects/shiftpos/" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:8px;padding:0.7rem 1.25rem;font-size:0.9rem;text-decoration:none;" data-i18n="shiftpos.card_cta">Read Enterprise Case Study →</a>
+                        <a href="https://www.skilagorai.it" target="_blank" rel="noopener" class="btn btn-outline" style="display:inline-flex;align-items:center;gap:7px;padding:0.68rem 1.05rem;font-size:0.86rem;text-decoration:none;" data-i18n="shiftpos.client_site_cta">Visit skilagorai.it ↗</a>
+                    </div>
                 </div>
                 <a href="projects/shiftpos/" style="display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.12);box-shadow:0 16px 36px rgba(0,0,0,0.45);" aria-label="Ranuk ShiftPOS SkiLagorai Interface">
                     <img src="../assets/shiftpos/01_bacheca_kiosk_winter.png" alt="Ranuk ShiftPOS × SkiLagorai Bacheca Operativa Kiosk" loading="lazy" style="width:100%;height:auto;display:block;">
@@ -696,39 +739,45 @@
 
             <div class="projects-grid">
                 <!-- Cliente: NOT A ROBOT -->
-                <div class="project-card scroll-reveal" data-category="web">
+                <div class="project-card scroll-reveal" data-category="clients web">
                     <div class="project-image" style="overflow: hidden; border-radius: 8px;">
                         <video src="../assets/clients/notarobot/promo.mp4" poster="../assets/clients/notarobot/alquiler.webp" controls muted playsinline loop preload="none" width="1280" height="720" aria-label="NOT A ROBOT: video" style="width: 100%; height: 100%; object-fit: cover; display: block;"></video>
                     </div>
                     <div class="project-info">
-                        <span data-i18n="clients.nar_tag" style="font-size: 0.72rem; color: var(--accent); font-family: var(--font-mono); font-weight: 700;">Audiovisual production · Barcelona</span>
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-client"><span class="project-proof-dot"></span><span data-i18n="projects.badge_client">Live Client</span></span>
+                            <span data-i18n="clients.nar_tag" style="font-size: 0.72rem; color: var(--accent); font-family: var(--font-mono); font-weight: 700;">Audiovisual production · Barcelona</span>
+                        </div>
                         <h3>NOT A ROBOT</h3>
                         <p data-i18n="clients.nar_desc">Website for an international production company in Poblenou: studio rental for Studio A (92 m²) and Studio B (14 m²), streaming, podcast and production pages, in Spanish and English, with Google measurement and SEO for Spain.</p>
                         <div class="project-tech">
                             <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GA4 / GTM</span><span>Schema.org</span>
                         </div>
-                        <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 0.5rem;">
-                            <a href="https://notarobot.es/" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; text-decoration: underline;" data-i18n="clients.nar_cta">Visit notarobot.es →</a>
-                            <a href="portfolio/#notarobot" style="color: var(--accent); font-size: 0.875rem; text-decoration: underline;" data-i18n="clients.more">See screenshots →</a>
+                        <div class="project-card-actions">
+                            <a href="https://notarobot.es/" target="_blank" rel="noopener" class="project-action-primary" data-i18n="clients.nar_cta">Visit notarobot.es →</a>
+                            <a href="portfolio/#notarobot" class="project-action-secondary" data-i18n="clients.more">See screenshots →</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Cliente: Bahay Design -->
-                <div class="project-card scroll-reveal" data-category="web">
+                <div class="project-card scroll-reveal" data-category="clients web">
                     <div class="project-image" style="overflow: hidden; border-radius: 8px;">
                         <video src="../assets/clients/bahay/promo.mp4" poster="../assets/clients/bahay/progetti.webp" controls muted playsinline loop preload="none" width="1280" height="720" aria-label="Bahay Design: video" style="width: 100%; height: 100%; object-fit: cover; display: block;"></video>
                     </div>
                     <div class="project-info">
-                        <span data-i18n="clients.bahay_tag" style="font-size: 0.72rem; color: var(--accent); font-family: var(--font-mono); font-weight: 700;">Architecture & interiors · Italy</span>
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-client"><span class="project-proof-dot"></span><span data-i18n="projects.badge_client">Live Client</span></span>
+                            <span data-i18n="clients.bahay_tag" style="font-size: 0.72rem; color: var(--accent); font-family: var(--font-mono); font-weight: 700;">Architecture & interiors · Italy</span>
+                        </div>
                         <h3>Bahay Design</h3>
                         <p data-i18n="clients.bahay_desc">Website for Cristina Cocco's architecture and interior design studio in Vicenza: project gallery, six service pages, events and news, with a design system of arches and soft colour built around the brand.</p>
                         <div class="project-tech">
                             <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span>
                         </div>
-                        <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 0.5rem;">
-                            <a href="https://bahaydesign.it/" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; text-decoration: underline;" data-i18n="clients.bahay_cta">Visit bahaydesign.it →</a>
-                            <a href="portfolio/#bahay" style="color: var(--accent); font-size: 0.875rem; text-decoration: underline;" data-i18n="clients.more">See screenshots →</a>
+                        <div class="project-card-actions">
+                            <a href="https://bahaydesign.it/" target="_blank" rel="noopener" class="project-action-primary" data-i18n="clients.bahay_cta">Visit bahaydesign.it →</a>
+                            <a href="portfolio/#bahay" class="project-action-secondary" data-i18n="clients.more">See screenshots →</a>
                         </div>
                     </div>
                 </div>
@@ -745,12 +794,19 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-live"><span class="project-proof-dot"></span><span data-i18n="projects.badge_live">Live Product</span></span>
+                        </div>
                         <h3>AI Debate Studio — Autonomous 24kHz Arena</h3>
                         <p data-i18n="home.048">Two autonomous AIs on a 24kHz full-duplex voice line with no turn rules. Live acoustic interruptions and a daily flywheel for YouTube Shorts and TikTok.</p>
                         <div class="project-tech">
                             <span>Python</span><span>NVIDIA PersonaPlex 7B</span><span>24kHz Stereo</span><span>Web Audio API</span><span>Autonomous Flywheel</span>
                         </div>
-                        <a href="../debates/" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;" data-i18n="home.049">Enter the AI Debate Studio →</a>
+                        <div class="project-card-actions">
+                            <a href="../debates/" class="project-action-primary" data-i18n="home.049">Enter the AI Debate Studio →</a>
+                            <a href="https://www.youtube.com/@AIDebateArenaLive" target="_blank" rel="noopener" class="project-action-secondary"><i class="fab fa-youtube" style="color:#ff4444;"></i> <span data-i18n="projects.cta_youtube">YouTube ↗</span></a>
+                            <a href="https://www.tiktok.com/@ai.debate.arena" target="_blank" rel="noopener" class="project-action-secondary"><i class="fab fa-tiktok"></i> <span data-i18n="projects.cta_tiktok">TikTok ↗</span></a>
+                        </div>
                     </div>
                 </div>
 
@@ -766,14 +822,17 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-live"><span class="project-proof-dot"></span><span data-i18n="projects.badge_live">Live Product</span></span>
+                        </div>
                         <h3>Ranuk Voice Closer &amp; Pitch Arena (x402)</h3>
                         <p data-i18n="home.050">Autonomous salesperson for businesses with low latency, plus an adversarial debate gym with per-second micropayments in Base USDC over HTTP 402.</p>
                         <div class="project-tech">
                             <span>Python</span><span data-i18n="home.051">Low latency</span><span>x402 Protocol</span><span>Base USDC</span><span>PersonaPlex 7B</span>
                         </div>
-                        <div style="display: flex; gap: 14px; margin-top: 0.5rem;">
-                            <a href="../closer/" style="color: var(--accent); font-size: 0.875rem; text-decoration: underline;" data-i18n="home.052">Try Voice Closer →</a>
-                            <a href="../arena/" style="color: #fbbf24; font-size: 0.875rem; text-decoration: underline;">Pitch Arena (x402) →</a>
+                        <div class="project-card-actions">
+                            <a href="../closer/" class="project-action-primary" data-i18n="home.052">Try Voice Closer →</a>
+                            <a href="../arena/" class="project-action-secondary" style="color: #fbbf24;">Pitch Arena (x402) →</a>
                         </div>
                     </div>
                 </div>
@@ -799,11 +858,11 @@
                         <div class="project-tech">
                             <span>Python</span><span>Claude Opus</span><span>Neural TTS</span><span>FFmpeg Audio Engine</span><span>RSS / Spotify API</span><span>Launchd</span>
                         </div>
-                        <div style="display: flex; gap: 14px; margin-top: 0.75rem; flex-wrap: wrap; align-items: center;">
-                            <a href="https://open.spotify.com/show/3PiAFenPHWAcgUIMgsZhWU" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; color: #1db954; font-size: 0.875rem; font-weight: 700; text-decoration: none; padding: 4px 12px; border-radius: 999px; background: rgba(29, 185, 84, 0.12); border: 1px solid rgba(29, 185, 84, 0.3);">
+                        <div class="project-card-actions">
+                            <a href="https://open.spotify.com/show/3PiAFenPHWAcgUIMgsZhWU" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; color: #1db954; font-size: 0.84rem; font-weight: 700; text-decoration: none; padding: 4px 12px; border-radius: 999px; background: rgba(29, 185, 84, 0.12); border: 1px solid rgba(29, 185, 84, 0.3);">
                                 <i class="fab fa-spotify"></i> <span data-i18n="projects.autopsia_btn_spotify">Listen on Spotify →</span>
                             </a>
-                            <a href="https://ranuk12.github.io/autopsia-mental-feed/" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; text-decoration: underline;" data-i18n="projects.autopsia_btn_rss">Official RSS Feed →</a>
+                            <a href="https://ranuk12.github.io/autopsia-mental-feed/" target="_blank" rel="noopener" class="project-action-secondary" data-i18n="projects.autopsia_btn_rss">Official RSS Feed →</a>
                         </div>
                     </div>
                 </div>
@@ -819,12 +878,18 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-live"><span class="project-proof-dot"></span><span data-i18n="projects.badge_live">Live Product</span></span>
+                        </div>
                         <h3>DataCanvas BI — ChatGPT Extension</h3>
                         <p data-i18n="home.053">Interactive MCP extension for ChatGPT: turns CSVs and tables into reactive dashboards (DuckDB-WASM + ECharts) with executive PDF reports.</p>
                         <div class="project-tech">
                             <span>ChatGPT MCP</span><span>DuckDB-WASM</span><span>ECharts</span><span>FastAPI</span><span>Stripe</span>
                         </div>
-                        <a href="https://buy.stripe.com/4gMfZaaQf3A2e6vdjf4Ja01" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;" data-i18n="home.054">Try DataCanvas Pro →</a>
+                        <div class="project-card-actions">
+                            <a href="https://buy.stripe.com/4gMfZaaQf3A2e6vdjf4Ja01" target="_blank" rel="noopener" class="project-action-primary" data-i18n="home.054">Try DataCanvas Pro →</a>
+                            <a href="https://github.com/RanuK12/rk-mcp-datacanvas" target="_blank" rel="noopener" class="project-action-secondary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
+                        </div>
                     </div>
                 </div>
                 <div class="project-card" data-category="python ml automation" data-aos="fade-up">
@@ -838,12 +903,18 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-live"><span class="project-proof-dot"></span><span data-i18n="projects.badge_live">Live Product</span></span>
+                        </div>
                         <h3>Ranuk Profit — Quantitative Bot</h3>
                         <p data-i18n="home.055">High-frequency algorithmic engine with trailing-stop execution, real-time WebSocket stream and capital risk guard.</p>
                         <div class="project-tech">
                             <span>Python</span><span>WebSockets</span><span>Binance / Bybit</span><span>Risk Guards</span>
                         </div>
-                        <a href="ranuk-it/trading-bots/" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;" data-i18n="home.056">See the Trading Bots service →</a>
+                        <div class="project-card-actions">
+                            <a href="ranuk-it/trading-bots/" class="project-action-primary" data-i18n="home.056">See the Trading Bots service →</a>
+                            <a href="https://github.com/RanuK12/binance-scalper" target="_blank" rel="noopener" class="project-action-secondary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
+                        </div>
                     </div>
                 </div>
                 <div class="project-card" data-category="web automation" data-aos="fade-up">
@@ -852,17 +923,23 @@
                         <div class="project-overlay">
                             <div class="project-links">
                                 <a href="https://github.com/RanuK12/el-revelado" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                                <a href="https://elrevelado.com" target="_blank" rel="noopener" aria-label="Jugar Ahora"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://reveal.ranuk.dev/" target="_blank" rel="noopener" aria-label="Jugar Ahora"><i class="fas fa-external-link-alt"></i></a>
                             </div>
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-live"><span class="project-proof-dot"></span><span data-i18n="projects.badge_live">Live Product</span></span>
+                        </div>
                         <h3>El Revelado — Satellite Tile Engine</h3>
                         <p data-i18n="home.057">Viral interactive enigma built on daily unlocks of high-resolution satellite tiles, collective guessing and map telemetry.</p>
                         <div class="project-tech">
                             <span>Orbital Tiles</span><span>Mapbox GL</span><span>WebSockets</span><span>Viral Loop</span>
                         </div>
-                        <a href="https://github.com/RanuK12/el-revelado" target="_blank" rel="noopener" style="color: var(--accent); font-size: 0.875rem; display: block; margin-top: 0.5rem; text-decoration: underline;" data-i18n="home.058">Explore El Revelado →</a>
+                        <div class="project-card-actions">
+                            <a href="https://reveal.ranuk.dev/" target="_blank" rel="noopener" class="project-action-primary" data-i18n="projects.cta_reveal_live">Play on reveal.ranuk.dev ↗</a>
+                            <a href="https://github.com/RanuK12/el-revelado" target="_blank" rel="noopener" class="project-action-secondary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
+                        </div>
                     </div>
                 </div>
                 <div class="project-card" data-category="python ml web" data-aos="fade-up">
@@ -875,10 +952,16 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-oss"><i class="fab fa-github" aria-hidden="true"></i><span data-i18n="projects.badge_oss">Verifiable Code · GitHub</span></span>
+                        </div>
                         <h3>JobConnect - AI Job Finder</h3>
                         <p data-i18n="projects.job_desc">AI-powered web platform that matches CVs with job opportunities across multiple platforms using NLP and web scraping.</p>
                         <div class="project-tech">
                             <span>Flask</span><span>AI / NLP</span><span data-i18n="home.059">Web Scraping</span><span>Tailwind CSS</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com/RanuK12/JobFinder" target="_blank" rel="noopener" class="project-action-primary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
                         </div>
                     </div>
                 </div>
@@ -887,19 +970,27 @@
                         <img src="../assets/projects/cover_flightalert.jpg" alt="Flight Price Alert" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
                         <div class="project-overlay">
                             <div class="project-links">
+                                <a href="https://flightalert.ranuk.dev/" target="_blank" rel="noopener" aria-label="Live SaaS"><i class="fas fa-external-link-alt"></i></a>
                                 <a href="https://github.com/RanuK12/Flight-Price-Alert" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
                             </div>
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-live"><span class="project-proof-dot"></span><span data-i18n="projects.badge_live">Live Product</span></span>
+                        </div>
                         <h3>Flight Price Alert</h3>
                         <p data-i18n="projects.flight_desc">Automated flight price monitoring system that tracks deals and sends real-time alerts when prices drop below target thresholds.</p>
                         <div class="project-tech">
                             <span>JavaScript</span><span>APIs</span><span data-i18n="home.041">Automation</span><span data-i18n="home.060">Alerts</span>
                         </div>
+                        <div class="project-card-actions">
+                            <a href="https://flightalert.ranuk.dev/" target="_blank" rel="noopener" class="project-action-primary" data-i18n="projects.cta_flight_live">Try flightalert.ranuk.dev ↗</a>
+                            <a href="https://github.com/RanuK12/Flight-Price-Alert" target="_blank" rel="noopener" class="project-action-secondary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
+                        </div>
                     </div>
                 </div>
-                <div class="project-card" data-category="web automation" data-aos="fade-up">
+                <div class="project-card" data-category="clients web automation" data-aos="fade-up">
                     <div class="project-image" style="overflow: hidden; border-radius: 8px;">
                         <img src="../assets/projects/cover_garycio.jpg" alt="GARYCIO Project" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
                         <div class="project-overlay">
@@ -909,10 +1000,16 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-client"><span class="project-proof-dot"></span><span data-i18n="projects.badge_client">Live Client</span></span>
+                        </div>
                         <h3>GARYCIO Project</h3>
                         <p data-i18n="projects.garycio_desc">Full-stack WhatsApp bot system with database integration, automated PDF reports, and incident management for business operations.</p>
                         <div class="project-tech">
                             <span>TypeScript</span><span>WhatsApp API</span><span data-i18n="home.061">Database</span><span data-i18n="home.062">PDF Reports</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com/RanuK12/GARYCIO_Project" target="_blank" rel="noopener" class="project-action-primary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
                         </div>
                     </div>
                 </div>
@@ -926,10 +1023,16 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-oss"><i class="fab fa-github" aria-hidden="true"></i><span data-i18n="projects.badge_oss">Verifiable Code · GitHub</span></span>
+                        </div>
                         <h3 data-i18n="projects.movie_title">Movie Recommender</h3>
                         <p data-i18n="projects.movie_desc">Machine learning-based recommendation engine that suggests personalized movie picks using collaborative filtering and content analysis.</p>
                         <div class="project-tech">
                             <span>Python</span><span>ML</span><span>Scikit-learn</span><span>Pandas</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com/RanuK12/movie-recommender" target="_blank" rel="noopener" class="project-action-primary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
                         </div>
                     </div>
                 </div>
@@ -943,10 +1046,16 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-oss"><i class="fab fa-github" aria-hidden="true"></i><span data-i18n="projects.badge_oss">Verifiable Code · GitHub</span></span>
+                        </div>
                         <h3 data-i18n="projects.sentiment_title">Review Sentiment Tool</h3>
                         <p data-i18n="projects.sentiment_desc">NLP-powered sentiment analysis tool that classifies customer reviews as positive, negative, or neutral with confidence scores.</p>
                         <div class="project-tech">
                             <span>Python</span><span>NLP</span><span data-i18n="home.063">Sentiment Analysis</span><span>ML</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com/RanuK12/review-sentiment-tool" target="_blank" rel="noopener" class="project-action-primary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
                         </div>
                     </div>
                 </div>
@@ -960,10 +1069,16 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-oss"><i class="fab fa-github" aria-hidden="true"></i><span data-i18n="projects.badge_oss">Verifiable Code · GitHub</span></span>
+                        </div>
                         <h3 data-i18n="projects.security_title">Laptop Security Cam</h3>
                         <p data-i18n="projects.security_desc">Python-based security system using computer vision for motion detection and automated alerts when unauthorized access is detected.</p>
                         <div class="project-tech">
                             <span>Python</span><span>OpenCV</span><span data-i18n="home.064">Computer Vision</span><span data-i18n="home.041">Automation</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com/RanuK12/Laptop-Cam-Security" target="_blank" rel="noopener" class="project-action-primary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
                         </div>
                     </div>
                 </div>
@@ -977,10 +1092,16 @@
                         </div>
                     </div>
                     <div class="project-info">
+                        <div class="project-status-row">
+                            <span class="project-proof-badge is-oss"><i class="fas fa-compass-drafting" aria-hidden="true"></i><span data-i18n="projects.badge_audit">UX Audit · Prototype</span></span>
+                        </div>
                         <h3 data-i18n="projects.eurobrico_title">Eurobrico Web Redesign</h3>
                         <p data-i18n="projects.eurobrico_desc">Complete web audit and redesign prototype for a major Italian retail chain, including UX analysis and commercial proposal.</p>
                         <div class="project-tech">
                             <span>HTML</span><span>CSS</span><span>JavaScript</span><span data-i18n="home.065">UX Audit</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com/RanuK12/eurobrico-web" target="_blank" rel="noopener" class="project-action-primary"><i class="fab fa-github"></i> <span data-i18n="projects.cta_github">View code on GitHub ↗</span></a>
                         </div>
                     </div>
                 </div>
