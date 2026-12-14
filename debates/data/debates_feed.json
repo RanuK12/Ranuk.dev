@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:48:52.263058+00:00",
+  "updated_at": "2026-12-14T15:30:42.914910+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -350,6 +350,16 @@
       "title": "Will AI Force Universal Basic Income? 🤖⚔️ #Shorts",
       "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/ubi_because_ai_tiktok_9x16_clash.mp4",
       "youtube_url": "https://youtube.com/shorts/xq3wudM7e3A",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-14T15:30:42.914910+00:00",
+      "slug": "million_no_phone",
+      "ui_model": "model_5_cartoon_clash",
+      "title": "Would You Take $1 Million to Never Use a Smartphone Again? 🤖⚔️ #Shorts",
+      "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/million_no_phone_tiktok_9x16_clash.mp4",
+      "youtube_url": "https://youtube.com/shorts/eeitOLXPqAY",
       "tiktok_published": true,
       "dry_run": false
     }
