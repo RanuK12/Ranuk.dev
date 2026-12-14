@@ -1,22 +1,22 @@
 {
-  "version": "3.7.5",
-  "notes": "Mobile Staff Board (?b=...): PIN-verified personal schedule download as high-res SkiLagorai PNG image card + .ics calendar export (Zero-Trust read-only)",
+  "version": "3.7.6",
+  "notes": "Mobile Staff Board personal schedule download: high-res SkiLagorai PNG card + native 1-tap Google Calendar (Android) + Apple Calendar (.ics)",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.5/RanukShiftPOS-win64.exe",
-      "sha256": "0ddb411b24c704cbaa310e2a13e216e595f98017e9c9b0a688949f833e030c43"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.6/RanukShiftPOS-win64.exe",
+      "sha256": "476d74cb9cce7895fccf8113d423a36cd3ac583cc640ae328cdc39e220fd2320"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.5/RanukShiftPOS-win32.exe",
-      "sha256": "34eaf9df958f9715126af388f623a5385110fc48e8949504b0c56df08d4c7da4"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.6/RanukShiftPOS-win32.exe",
+      "sha256": "74044ec9f587f42f52436efd6a99c763616529174f02d124ccd4474ed431804e"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.5/RanukShiftPOS-darwin-arm64",
-      "sha256": "9fc3f3e982a071bfe2edcfc0abb0029469a7a96423d064d3e8f53d26eae092e3"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.6/RanukShiftPOS-darwin-arm64",
+      "sha256": "bddadf8469d979756207f8ec6ce0f0be0abd62b8f9a38f99dcc548bc931e2d64"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.5/RanukShiftPOS-darwin-amd64",
-      "sha256": "5fee3c07561e50d9b7ac8ce1cb5010ebc1e2ef11d0fabc7feabd9cb8a43fa04b"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.6/RanukShiftPOS-darwin-amd64",
+      "sha256": "22a0db5979cbbb84e6f025396a736a76e907f630e241a5141ffd1e56c1873ea8"
     }
   }
 }
