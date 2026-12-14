@@ -1,22 +1,22 @@
 {
-  "version": "3.7.8",
-  "notes": "iPhone Safari native Apple Calendar .ics import (HTTPS inline text/calendar + VTIMEZONE Europe/Rome) + auto-filtered staff picker + week scope selector",
+  "version": "3.7.9",
+  "notes": "iPhone Safari: synchronous Web Share API for PNG schedule card so users get native Save Image -> Photos gallery instead of Files",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.8/RanukShiftPOS-win64.exe",
-      "sha256": "685897c272a4208c5f348ded440832304c1bfbfd533dc61956d8f91feec66fb5"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.9/RanukShiftPOS-win64.exe",
+      "sha256": "7ee8df5ddb1eca502fdfb00f4997a54846db83bba539d140b14ed7548ffe9b6f"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.8/RanukShiftPOS-win32.exe",
-      "sha256": "f691eeb8fe3f55634d1beaeaafc7224057a1472287307cd51f9acd01b3101878"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.9/RanukShiftPOS-win32.exe",
+      "sha256": "f6b746553f4975047046c480071a380dd7fb4f1b06bb68cd040ca839be225ca6"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.8/RanukShiftPOS-darwin-arm64",
-      "sha256": "7163f76a0fdf0f29364667378d3b3ccdc9ebbc8f2b4d6ee02bc2aef379bd1e01"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.9/RanukShiftPOS-darwin-arm64",
+      "sha256": "d5d34ea8f6f2c7c49c57fe291eced0764d6e6183b3ce6e02c964c56ab0c0ae65"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.8/RanukShiftPOS-darwin-amd64",
-      "sha256": "1763be3d81c702979b1cc97503a8d31bbdc1dcc75a150df46988a63015b661a0"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.9/RanukShiftPOS-darwin-amd64",
+      "sha256": "ed7249e3a07bb872efba7232e5971515105b88239698bce1b7f7e2f0d77235b1"
     }
   }
 }
