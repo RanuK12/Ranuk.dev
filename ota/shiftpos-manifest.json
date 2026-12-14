@@ -1,22 +1,22 @@
 {
-  "version": "3.7.6",
-  "notes": "Mobile Staff Board personal schedule download: high-res SkiLagorai PNG card + native 1-tap Google Calendar (Android) + Apple Calendar (.ics)",
+  "version": "3.7.7",
+  "notes": "Mobile schedule download polish: auto-show only staff with loaded schedules/rest days (grouped cleanly) + choose This Week / Next Week / All Together before saving PNG or calendar",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.6/RanukShiftPOS-win64.exe",
-      "sha256": "476d74cb9cce7895fccf8113d423a36cd3ac583cc640ae328cdc39e220fd2320"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.7/RanukShiftPOS-win64.exe",
+      "sha256": "d3a019240d93cf9e5a01c6683f6a3487c8e1075efe9e206e8f28894c9cd53cae"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.6/RanukShiftPOS-win32.exe",
-      "sha256": "74044ec9f587f42f52436efd6a99c763616529174f02d124ccd4474ed431804e"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.7/RanukShiftPOS-win32.exe",
+      "sha256": "53393bfcdb80d4a7cdabb22c7f8c5b99d061860a70cd382a40fe67381e59a6d2"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.6/RanukShiftPOS-darwin-arm64",
-      "sha256": "bddadf8469d979756207f8ec6ce0f0be0abd62b8f9a38f99dcc548bc931e2d64"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.7/RanukShiftPOS-darwin-arm64",
+      "sha256": "e42187547c8cf5c705171b1887380c613df0824540692ec0f4391fac3cad210c"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.6/RanukShiftPOS-darwin-amd64",
-      "sha256": "22a0db5979cbbb84e6f025396a736a76e907f630e241a5141ffd1e56c1873ea8"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.7/RanukShiftPOS-darwin-amd64",
+      "sha256": "a07572e953972531df04cb236fb02a2058af509b57f2912a1505f1a28be552f2"
     }
   }
 }
