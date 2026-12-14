@@ -1,22 +1,22 @@
 {
-  "version": "3.7.3",
-  "notes": "Multi-week Home Bar schedule switcher + unified Upcoming Rest Days Agenda (Bar, Cucina & Paradiso) on POS and mobile Staff Board",
+  "version": "3.7.4",
+  "notes": "Weekendisti (PART_TIME): unpaid 30-min break (>6h continuous) deducted automatically in app, ORARI Excel, and Studio Paghe Weekendisti Excel (FISSI unchanged)",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-win64.exe",
-      "sha256": "69912c60f22e2dde6af4f1a2e0aad49e9907ac78d764d7ef24045637c38585a8"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.4/RanukShiftPOS-win64.exe",
+      "sha256": "9ac0caba646803b2ec6298fa43014fecfca55d6da31a497be05f08b3d5959f42"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-win32.exe",
-      "sha256": "d5e22fc9dd20303d67543a1481486c63b0f6448905233431b88cf26f1bc1da3b"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.4/RanukShiftPOS-win32.exe",
+      "sha256": "1e4e769a63ed56d41f6e4cc47340b74b6657d07208e7ebe1ddbafd41e003187b"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-darwin-arm64",
-      "sha256": "ddb97ae09515a5806081bd5ac5a99dfa14211af6901ebc00c7a2c19b055633a4"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.4/RanukShiftPOS-darwin-arm64",
+      "sha256": "989278d88052c27a6dfd94de94039fbd7f2b24c9407ffa3e4dec3f97c4704d92"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-darwin-amd64",
-      "sha256": "bbf7b59ebc0c25736d098b11bde4c03052ca88799a380e4543e8da904ef79073"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.4/RanukShiftPOS-darwin-amd64",
+      "sha256": "5a68fd03ccf708e9bf81b8247d2b5d8ec8e1ea60868cd5fd697ba0992ae144be"
     }
   }
 }
