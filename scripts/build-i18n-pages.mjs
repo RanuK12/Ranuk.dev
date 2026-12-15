@@ -260,6 +260,8 @@ function localize(html, { lang, url, path }) {
   html = html.replace(/[ \t]*<link[^>]*rel="canonical"[^>]*>\n?/gi, '');
   html = html.replace(/[ \t]*<link[^>]*hreflang="[^"]*"[^>]*>\n?/gi, '');
   html = html.replace(/<\/head>/i, () => `    <link rel="canonical" href="${canon}">\n${altLinks(url)}\n</head>`);
+  const orbitSocial = { es: 'https://ranukorbit.com/es/social/', en: 'https://ranukorbit.com/social/', it: 'https://ranukorbit.com/it/social/' }[lang];
+  html = html.replace(/https:\/\/ranukorbit\.com\/(?:es\/|it\/|en\/)?social\//g, orbitSocial);
   return html;
 }
 
