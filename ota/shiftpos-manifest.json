@@ -1,22 +1,22 @@
 {
-  "version": "3.7.3",
-  "notes": "Multi-week Home Bar schedule switcher + unified Upcoming Rest Days Agenda (Bar, Cucina & Paradiso) on POS and mobile Staff Board",
+  "version": "3.8.1",
+  "notes": "Feed di sola lettura per la Direzione (Ranuk Hub): chi \u00e8 in servizio ora, uscite dimenticate, correzioni in attesa e riposi di oggi. Nessun cambio per lo staff.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-win64.exe",
-      "sha256": "69912c60f22e2dde6af4f1a2e0aad49e9907ac78d764d7ef24045637c38585a8"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-win64.exe",
+      "sha256": "2b3d3f5212858f6949dce3f86193c3a1c966872acc0ac73892999ce9baa87090"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-win32.exe",
-      "sha256": "d5e22fc9dd20303d67543a1481486c63b0f6448905233431b88cf26f1bc1da3b"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-win32.exe",
+      "sha256": "bd53d46cc7edeca36729378106b981f7c95029c26d4b160b8ba648d5e8493966"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-darwin-arm64",
-      "sha256": "ddb97ae09515a5806081bd5ac5a99dfa14211af6901ebc00c7a2c19b055633a4"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-darwin-arm64",
+      "sha256": "bfa7bd29b28438e30df0e2d90a224c5e06dde7cdac2551d9c4cf7bb78f86ee9d"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.7.3/RanukShiftPOS-darwin-amd64",
-      "sha256": "bbf7b59ebc0c25736d098b11bde4c03052ca88799a380e4543e8da904ef79073"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-darwin-amd64",
+      "sha256": "fe6c6b2d86b1ba7178c2fc0e033c7392017c94bd6f819417d4c11bef9555236f"
     }
   }
 }
