@@ -1,22 +1,22 @@
 {
-  "version": "3.8.0",
-  "notes": "Regola pausa pranzo per sede: Chalet Heidi (-30 min su turni continui, spezzati esclusi) e Chalet Paradiso (0 detrazione, inclusi weekendisti) con ricalcolo automatico storico e aggiornamenti Excel ORARI/Weekendisti.",
+  "version": "3.8.1",
+  "notes": "Feed di sola lettura per la Direzione (Ranuk Hub): chi \u00e8 in servizio ora, uscite dimenticate, correzioni in attesa e riposi di oggi. Nessun cambio per lo staff.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.0/RanukShiftPOS-win64.exe",
-      "sha256": "6d059be75e3825c90ce0b3eb426bdedfa8a66220c30be9e1a6ff5c581a30d1d7"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-win64.exe",
+      "sha256": "2b3d3f5212858f6949dce3f86193c3a1c966872acc0ac73892999ce9baa87090"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.0/RanukShiftPOS-win32.exe",
-      "sha256": "19d4a53e32cc059e7d571cebea70b4f3c99ed8cd191107b9f02c74868c50cc64"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-win32.exe",
+      "sha256": "bd53d46cc7edeca36729378106b981f7c95029c26d4b160b8ba648d5e8493966"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.0/RanukShiftPOS-darwin-arm64",
-      "sha256": "e4be51ed651952a9773c496b6eddaa81ea81b2b1176ef43059fe7dad5d95a651"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-darwin-arm64",
+      "sha256": "bfa7bd29b28438e30df0e2d90a224c5e06dde7cdac2551d9c4cf7bb78f86ee9d"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.0/RanukShiftPOS-darwin-amd64",
-      "sha256": "b90a6721b50d893a83687409062910a5060cc1d0385a17dee871eea90dea1afd"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-darwin-amd64",
+      "sha256": "fe6c6b2d86b1ba7178c2fc0e033c7392017c94bd6f819417d4c11bef9555236f"
     }
   }
 }
