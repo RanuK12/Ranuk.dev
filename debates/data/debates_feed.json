@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:31:48.625358+00:00",
+  "updated_at": "2026-12-17T15:30:29.098724+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -380,6 +380,16 @@
       "title": "Cats vs Dogs: Who Actually Loves You More? 🤖⚔️ #Shorts",
       "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/cats_vs_dogs_love_tiktok_9x16_clash.mp4",
       "youtube_url": "https://youtube.com/shorts/ygMIteiFIG8",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-17T15:30:29.098724+00:00",
+      "slug": "pp_love_ai",
+      "ui_model": "personaplex",
+      "title": "Can You Really Fall in Love With an AI? 🤖 #Shorts",
+      "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_love_ai_episodio.mp4",
+      "youtube_url": "https://youtube.com/shorts/-xs7FRrGvC0",
       "tiktok_published": true,
       "dry_run": false
     }
