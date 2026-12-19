@@ -1,22 +1,22 @@
 {
-  "version": "3.9.4",
-  "notes": "Al abrir un horario desde Notifiche y guardarlo o borrarlo, el modal se cierra y vuelve autom\u00e1ticamente a Notifiche sin tener que navegar a mano.",
+  "version": "3.9.5",
+  "notes": "Auditor\u00eda y correcci\u00f3n completa del modo oscuro en todo el panel Admin, Dashboard, Compiti, Turnos Activos, Kiosk y todo el m\u00f3dulo de Magazzino.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.4/RanukShiftPOS-win64.exe",
-      "sha256": "f91c4bb7808a1c8f5aa7435d873a3ec62425f66ae2ce6b682242b268cdec7f21"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.5/RanukShiftPOS-win64.exe",
+      "sha256": "d81782669b2132c42456060100869d32de1338781aa113bc065a995c4ebd5a92"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.4/RanukShiftPOS-win32.exe",
-      "sha256": "dcaf9933a5c60a39a18b95f9683242e4ea52979545434cfecdbcdecc022972b9"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.5/RanukShiftPOS-win32.exe",
+      "sha256": "daa1d5db9f1aa6cd092422a634b72997a3951b5ed35e9de356a5aa9002ecbcc1"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.4/RanukShiftPOS-darwin-arm64",
-      "sha256": "1af0798b177ae767e90ca1123209104b5478af5f5d1844662094a72f97ceba6e"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.5/RanukShiftPOS-darwin-arm64",
+      "sha256": "394ee28e9c024d0432889886de22fd03c6069539b9ef3a2d655fc314ab8b8cc4"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.4/RanukShiftPOS-darwin-amd64",
-      "sha256": "6425ac072124827364bd1157a7bb6d62bf8299b1ed48e3c4b326e19f18a3574b"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.5/RanukShiftPOS-darwin-amd64",
+      "sha256": "8828a7d87b46d20b4aeaffd88cff8839ff86323daa65aa41ea4c474cfc7a91a8"
     }
   }
 }
