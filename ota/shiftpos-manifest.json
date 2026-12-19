@@ -1,22 +1,22 @@
 {
-  "version": "3.9.0",
-  "notes": "v3.9.0: Modulo Magazzino & Previsioni riservato esclusivamente agli Amministratori (curva stagionale Heidi+Paradiso, Giro Deposito Mobile 4 celle, ordini fornitori 1-clic WhatsApp/Email, scadenzario FIFO, import multi-Excel POS, aggiornamento rapido da foto/lista e sync Excel 2-way).",
+  "version": "3.9.1",
+  "notes": "v3.9.1: Master Excel completo (7 fogli con palette SkiLagorai, formule dinamiche, grafico curva stagionale, formattazione condizionale e sync 2-way), modulo Magazzino 100% multilingua (IT/EN/ES), esportazione liste in Foto PNG Retina 2x pronte per WhatsApp (Ordina Subito, Questa Settimana, Fornitore, Scadenzario FIFO, Giro Deposito con selettore lingua IT/EN/ES) e nuovi filtri Apple HIG per macro-zone.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.0/RanukShiftPOS-win64.exe",
-      "sha256": "30a0c50eaccda63530699f514c3a2f6e3b7c8d31abbddf1bdb6709313ecda13b"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.1/RanukShiftPOS-win64.exe",
+      "sha256": "2e34996d669cb48461193a0f462598c4b466bc5a393fee514ad8d45fe9c652b7"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.0/RanukShiftPOS-win32.exe",
-      "sha256": "623b81a847218c99873b5d77bbff22c2b982868a0c3ed2ee756583ecc22f6b92"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.1/RanukShiftPOS-win32.exe",
+      "sha256": "58461856cf66f260069f48d5021ee9e4426c2d3ef9287bddfac5188ba9732b84"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.0/RanukShiftPOS-darwin-arm64",
-      "sha256": "d560b1d62d5835b898c9bf7c192ce38f083cb804b6e84454f84e6a8583e71848"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.1/RanukShiftPOS-darwin-arm64",
+      "sha256": "e65b1732bb2810b973e45f4b50a42e486467c3a4cce61067a1cede10da65acbd"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.0/RanukShiftPOS-darwin-amd64",
-      "sha256": "b258c5e3876da7f26ecf5eeb3477dcf902e1f7f48d8677f1b1b98e8bc26ed151"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.1/RanukShiftPOS-darwin-amd64",
+      "sha256": "93721665900ed09d2c44324a336b23aa1cb8658f62cb3a2084fd220577001ea3"
     }
   }
 }
