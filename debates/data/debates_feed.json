@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:30:33.666717+00:00",
+  "updated_at": "2026-12-19T15:30:32.092044+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -400,6 +400,16 @@
       "title": "Is AI Moving Too Fast? 🤖 #Shorts",
       "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_too_fast_episodio.mp4",
       "youtube_url": "https://youtube.com/shorts/Aqw1P3duZuU",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-19T15:30:32.092044+00:00",
+      "slug": "pp_ai_boss",
+      "ui_model": "personaplex",
+      "title": "Would You Rather Have an AI as Your Boss? 🤖 #Shorts",
+      "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_ai_boss_episodio.mp4",
+      "youtube_url": "https://youtube.com/shorts/AOReg5_BZHA",
       "tiktok_published": true,
       "dry_run": false
     }
