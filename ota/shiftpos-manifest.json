@@ -1,22 +1,22 @@
 {
-  "version": "3.8.1",
-  "notes": "Feed di sola lettura per la Direzione (Ranuk Hub): chi \u00e8 in servizio ora, uscite dimenticate, correzioni in attesa e riposi di oggi. Nessun cambio per lo staff.",
+  "version": "3.8.2",
+  "notes": "Alertas visuales autom\u00e1ticas (Rosso Lampone + CAMBIATO + horario anterior) cuando Angela modifica un horario en el d\u00eda o en la semana en Home, link celular y PNG descargable.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-win64.exe",
-      "sha256": "2b3d3f5212858f6949dce3f86193c3a1c966872acc0ac73892999ce9baa87090"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.2/RanukShiftPOS-win64.exe",
+      "sha256": "3f8436d734d88fd9c3213ddf1748b8e1b48357ce153a48d9880822b830baa011"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-win32.exe",
-      "sha256": "bd53d46cc7edeca36729378106b981f7c95029c26d4b160b8ba648d5e8493966"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.2/RanukShiftPOS-win32.exe",
+      "sha256": "b83a91c866b54b5368ee812744a502b1751fc00a85958f4a2f60da6339cba8c7"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-darwin-arm64",
-      "sha256": "bfa7bd29b28438e30df0e2d90a224c5e06dde7cdac2551d9c4cf7bb78f86ee9d"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.2/RanukShiftPOS-darwin-arm64",
+      "sha256": "d2c8c57d8eea4158a9e8cc992f86be933e29133be4f8ba3746aada9572d44ee6"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.1/RanukShiftPOS-darwin-amd64",
-      "sha256": "fe6c6b2d86b1ba7178c2fc0e033c7392017c94bd6f819417d4c11bef9555236f"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.8.2/RanukShiftPOS-darwin-amd64",
+      "sha256": "8c1bb4da44f2be610d5592812bed1ed5b07326f7b3ef48c092582d7f538a831b"
     }
   }
 }
