@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:31:04.326243+00:00",
+  "updated_at": "2026-12-22T15:30:24.208594+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -430,6 +430,16 @@
       "title": "Would You Forgive Love Texts Written by an AI? 🤖 #Shorts",
       "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_ai_love_text_episodio.mp4",
       "youtube_url": "https://youtube.com/shorts/OKu41fTxbdg",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-22T15:30:24.208594+00:00",
+      "slug": "pp_ai_doctor",
+      "ui_model": "personaplex",
+      "title": "Would You Trust an AI Over Your Doctor? 🤖 #Shorts",
+      "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_ai_doctor_episodio.mp4",
+      "youtube_url": "https://youtube.com/shorts/j1HRuv2474U",
       "tiktok_published": true,
       "dry_run": false
     }
