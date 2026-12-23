@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:30:24.208594+00:00",
+  "updated_at": "2026-12-23T15:30:20.436968+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -440,6 +440,16 @@
       "title": "Would You Trust an AI Over Your Doctor? 🤖 #Shorts",
       "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_ai_doctor_episodio.mp4",
       "youtube_url": "https://youtube.com/shorts/j1HRuv2474U",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-23T15:30:20.436968+00:00",
+      "slug": "pp_ai_art",
+      "ui_model": "personaplex",
+      "title": "Would You Still Love a Song if an AI Wrote It? 🤖 #Shorts",
+      "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_ai_art_episodio.mp4",
+      "youtube_url": "https://youtube.com/shorts/B5aJ5j_WPlk",
       "tiktok_published": true,
       "dry_run": false
     }
