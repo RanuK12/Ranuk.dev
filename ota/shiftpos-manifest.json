@@ -1,22 +1,22 @@
 {
-  "version": "3.9.7",
-  "notes": "v3.9.7: Aggiornamento inventario completo 22\u201324/12/2026 (404 righe, 92 lotti FIFO): Banchi Bar/Self Heidi (22/12), consegna Salgris Bevande & Fusti (23/12, +3 lotti scadenza), Bolla Melagorai 1725 (deduplicata), DDT Guarnier B17/0105795 Pag.1-2, meno prelievi Paradiso (23/12). Critici scesi da 27 a 16 (572 -> 457 colli).",
+  "version": "3.9.8",
+  "notes": "v3.9.8: Natale in Home \u2014 cappello di Babbo Natale, neve accumulata sul bordo, cristalli di brina e messaggio augurale Buon Natale! (Light, Dark & Mobile).",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.7/RanukShiftPOS-win64.exe",
-      "sha256": "019f48eaf808902db379db16e3c454b8b545809a0cdb58bcfcc8e7265dad091d"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.8/RanukShiftPOS-win64.exe",
+      "sha256": "45094358d2cee6ee0576c7856705cb9081a2db6528cac4e2de809fbc7f79e65a"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.7/RanukShiftPOS-win32.exe",
-      "sha256": "39d2a658bb04ffb16e5237c8b3a7192f736e0b054d9973599cdc6868cbc2d6a2"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.8/RanukShiftPOS-win32.exe",
+      "sha256": "fc4fb5d78c85bbdb54118c7c1e347c40437892414a8cea1b51da216a0b97abd4"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.7/RanukShiftPOS-darwin-arm64",
-      "sha256": "6865bbb577efd9d8ad9fed02f5f226e4dd2b41c03cc8ca312dc790198aaa0ce8"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.8/RanukShiftPOS-darwin-arm64",
+      "sha256": "fb1c435b83d8b21120ebaecdfa3eeebb1bdf32a83ab1a1551537fa64c81f5505"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.7/RanukShiftPOS-darwin-amd64",
-      "sha256": "a1bfaab8b99ce06fafdd2d795a8695d7ac8176a775cf96ff8bc024333e7b6a26"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.8/RanukShiftPOS-darwin-amd64",
+      "sha256": "a47910fb5f730f431d7b9384d5642b84708160dfc6249462f4c7528238edd4ee"
     }
   }
 }
