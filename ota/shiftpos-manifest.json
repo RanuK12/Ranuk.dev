@@ -1,22 +1,22 @@
 {
-  "version": "3.9.8",
-  "notes": "v3.9.8: Natale in Home \u2014 cappello di Babbo Natale, neve accumulata sul bordo, cristalli di brina e messaggio augurale Buon Natale! (Light, Dark & Mobile).",
+  "version": "3.9.9",
+  "notes": "v3.9.9: Sommato inventario completo Chalet Paradiso 25/12/2026 (Banchi Bar + Magazzino Bar Paradiso, 133 righe aggiunte, pagina 1 duplicata deduplicata).",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.8/RanukShiftPOS-win64.exe",
-      "sha256": "45094358d2cee6ee0576c7856705cb9081a2db6528cac4e2de809fbc7f79e65a"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.9/RanukShiftPOS-win64.exe",
+      "sha256": "ce10c28a9d45c4d6a90b6f14349b5122846b35dc442899eb6bf0963ff3acda1b"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.8/RanukShiftPOS-win32.exe",
-      "sha256": "fc4fb5d78c85bbdb54118c7c1e347c40437892414a8cea1b51da216a0b97abd4"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.9/RanukShiftPOS-win32.exe",
+      "sha256": "c3109f0a874f55b250bc0d4a4719a1964d65164652b41897c2cc30a4b1287844"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.8/RanukShiftPOS-darwin-arm64",
-      "sha256": "fb1c435b83d8b21120ebaecdfa3eeebb1bdf32a83ab1a1551537fa64c81f5505"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.9/RanukShiftPOS-darwin-arm64",
+      "sha256": "c314e622265c09cdb0da8ca4b358f2741d45a4dbb34e8cb656bda05e23d0a40a"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.8/RanukShiftPOS-darwin-amd64",
-      "sha256": "a47910fb5f730f431d7b9384d5642b84708160dfc6249462f4c7528238edd4ee"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.9/RanukShiftPOS-darwin-amd64",
+      "sha256": "b40aa50a195dec0cd0c735c38cb93cc3a68acdbbd54f7719df6ed392afcc1f3d"
     }
   }
 }
