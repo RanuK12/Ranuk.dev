@@ -1,22 +1,22 @@
 {
-  "version": "3.9.10",
-  "notes": "v3.9.10: Registrati prelievi Chalet Paradiso del 25/12 e 27/12/2026 (Patate fritte -20 CT, Mozzarella sticks -1 CT, Piadine -1 CT, salumi, verdure grigliate e ortofrutta).",
+  "version": "3.9.11",
+  "notes": "v3.9.11: Riconteggio completo Deposito Bar centrale 27/12/2026 (7 fogli + 26 righe Detersivi, foto duplicata del 25/12 deduplicata). Allerta critica Latte UHT (4 CT in centrale).",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.10/RanukShiftPOS-win64.exe",
-      "sha256": "effff15ba29010b1b46b0ebb834491bdfc5fb84aad3209b6ec88cc13932589d8"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.11/RanukShiftPOS-win64.exe",
+      "sha256": "2cd984c2822f51732fa9dbfc9b7f24e59d3d06f974df04947e15f05340b65730"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.10/RanukShiftPOS-win32.exe",
-      "sha256": "711b96308856a1d0b3803453ff7f19159e6fe19349b927030371b68b33e04ca9"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.11/RanukShiftPOS-win32.exe",
+      "sha256": "c0b09885df0ff0100d074d946f43c2afc5e9f93a57ddff1e5bb3b0c0f50131bd"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.10/RanukShiftPOS-darwin-arm64",
-      "sha256": "cf411a8e7696a2e4e44e58ee4fd8503672a88a6e705d754caa55e6a7138cfb3b"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.11/RanukShiftPOS-darwin-arm64",
+      "sha256": "dd06df3c38bcda106f8f14ef93cdbf3ca6e65d9d51035ece8ee9b5848d064c21"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.10/RanukShiftPOS-darwin-amd64",
-      "sha256": "c3e14234c1d243aae74c021aa96d24209b06f61e02aa583d5c8edaa59b45f5fb"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.11/RanukShiftPOS-darwin-amd64",
+      "sha256": "e66ab48481da25303849af84069f19ec79f07e9f86dca7f87ec0b50b4925a061"
     }
   }
 }
