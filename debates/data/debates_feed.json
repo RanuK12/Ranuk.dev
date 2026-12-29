@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:30:37.606854+00:00",
+  "updated_at": "2026-12-29T15:30:21.736751+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -500,6 +500,16 @@
       "title": "Would You Want an AI to Predict Your Next Year? 🤖 #Shorts",
       "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_ai_predict_year_episodio.mp4",
       "youtube_url": "https://youtube.com/shorts/3g3epBLvHhs",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2026-12-29T15:30:21.736751+00:00",
+      "slug": "pp_ai_best_friend",
+      "ui_model": "personaplex",
+      "title": "Can an AI Be Your Best Friend? 🤖 #Shorts",
+      "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_ai_best_friend_episodio.mp4",
+      "youtube_url": "https://youtube.com/shorts/5nP9kFu038g",
       "tiktok_published": true,
       "dry_run": false
     }
