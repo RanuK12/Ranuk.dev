@@ -1,22 +1,22 @@
 {
-  "version": "3.9.11",
-  "notes": "v3.9.11: Riconteggio completo Deposito Bar centrale 27/12/2026 (7 fogli + 26 righe Detersivi, foto duplicata del 25/12 deduplicata). Allerta critica Latte UHT (4 CT in centrale).",
+  "version": "3.9.12",
+  "notes": "v3.9.12: Arrivi 29/12 (Salgris, Lona, Adler, RESS) + 24 nuovi lotti scadenza FIFO + prelievi Gatto Bar 29/12.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.11/RanukShiftPOS-win64.exe",
-      "sha256": "2cd984c2822f51732fa9dbfc9b7f24e59d3d06f974df04947e15f05340b65730"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.12/RanukShiftPOS-win64.exe",
+      "sha256": "5d76ae5e25857d27e919f29062c83ae97e632a7039b9e716c35496b5c2c89fd1"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.11/RanukShiftPOS-win32.exe",
-      "sha256": "c0b09885df0ff0100d074d946f43c2afc5e9f93a57ddff1e5bb3b0c0f50131bd"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.12/RanukShiftPOS-win32.exe",
+      "sha256": "ecd043afb817db28adcb09580f38801b643628212f6c5bf8b65bf1de9d3f1ca7"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.11/RanukShiftPOS-darwin-arm64",
-      "sha256": "dd06df3c38bcda106f8f14ef93cdbf3ca6e65d9d51035ece8ee9b5848d064c21"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.12/RanukShiftPOS-darwin-arm64",
+      "sha256": "67672f2945901aad0ea2442b888f82ccbaf0ce28040e66ca4909fb96d603140c"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.11/RanukShiftPOS-darwin-amd64",
-      "sha256": "e66ab48481da25303849af84069f19ec79f07e9f86dca7f87ec0b50b4925a061"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.12/RanukShiftPOS-darwin-amd64",
+      "sha256": "3ec250eb38e326a4547d5b0cf16b68b77afbf3c06c67d5248860ac3838d2ff13"
     }
   }
 }
