@@ -1,22 +1,22 @@
 {
-  "version": "3.9.9",
-  "notes": "v3.9.9: Sommato inventario completo Chalet Paradiso 25/12/2026 (Banchi Bar + Magazzino Bar Paradiso, 133 righe aggiunte, pagina 1 duplicata deduplicata).",
+  "version": "3.9.12",
+  "notes": "v3.9.12: Arrivi 29/12 (Salgris, Lona, Adler, RESS) + 24 nuovi lotti scadenza FIFO + prelievi Gatto Bar 29/12.",
   "assets": {
     "RanukShiftPOS-win64.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.9/RanukShiftPOS-win64.exe",
-      "sha256": "ce10c28a9d45c4d6a90b6f14349b5122846b35dc442899eb6bf0963ff3acda1b"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.12/RanukShiftPOS-win64.exe",
+      "sha256": "5d76ae5e25857d27e919f29062c83ae97e632a7039b9e716c35496b5c2c89fd1"
     },
     "RanukShiftPOS-win32.exe": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.9/RanukShiftPOS-win32.exe",
-      "sha256": "c3109f0a874f55b250bc0d4a4719a1964d65164652b41897c2cc30a4b1287844"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.12/RanukShiftPOS-win32.exe",
+      "sha256": "ecd043afb817db28adcb09580f38801b643628212f6c5bf8b65bf1de9d3f1ca7"
     },
     "RanukShiftPOS-darwin-arm64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.9/RanukShiftPOS-darwin-arm64",
-      "sha256": "c314e622265c09cdb0da8ca4b358f2741d45a4dbb34e8cb656bda05e23d0a40a"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.12/RanukShiftPOS-darwin-arm64",
+      "sha256": "67672f2945901aad0ea2442b888f82ccbaf0ce28040e66ca4909fb96d603140c"
     },
     "RanukShiftPOS-darwin-amd64": {
-      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.9/RanukShiftPOS-darwin-amd64",
-      "sha256": "b40aa50a195dec0cd0c735c38cb93cc3a68acdbbd54f7719df6ed392afcc1f3d"
+      "url": "https://github.com/RanuK12/Ranuk.dev/releases/download/shiftpos-v3.9.12/RanukShiftPOS-darwin-amd64",
+      "sha256": "3ec250eb38e326a4547d5b0cf16b68b77afbf3c06c67d5248860ac3838d2ff13"
     }
   }
 }
