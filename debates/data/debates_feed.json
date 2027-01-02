@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:30:17.652563+00:00",
+  "updated_at": "2027-01-02T15:32:24.292689+00:00",
   "channels": {
     "youtube": {
       "handle": "@AIDebateArenaLive",
@@ -540,6 +540,16 @@
       "title": "Would You Tip a Robot Waiter? 🤖 #Shorts",
       "video_path": "/Users/emilioranucoli/.ranukita/debates_personaplex/pp_tip_robot_episodio.mp4",
       "youtube_url": "https://youtube.com/shorts/YhgYCXROkv0",
+      "tiktok_published": true,
+      "dry_run": false
+    },
+    {
+      "timestamp": "2027-01-02T15:32:24.292689+00:00",
+      "slug": "iphone_vs_android_scam",
+      "ui_model": "model_5_cartoon_clash",
+      "title": "iPhone vs Android: Which One Is Actually a Scam? 🤖⚔️ #Shorts",
+      "video_path": "/Users/emilioranucoli/Desktop/Oficina_Ranuk/Shorts_Listos_Para_Publicar/iphone_vs_android_scam_tiktok_9x16_clash.mp4",
+      "youtube_url": "https://youtube.com/shorts/SzoM6ibdKeI",
       "tiktok_published": true,
       "dry_run": false
     }
